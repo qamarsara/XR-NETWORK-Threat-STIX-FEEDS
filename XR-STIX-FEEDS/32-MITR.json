@@ -1,0 +1,57 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+      {
+        "type": "threat-actor",
+        "id": "threat-actor--metaverse-man-in-the-room",
+        "created": "2025-02-01T12:05:00.000Z",
+        "name": "Man-in-the-Room Attack (Metaverse)",
+        "description": "An adversary intercepts communication within a Metaverse environment to eavesdrop or manipulate transactions.",
+        "primary_motivation": "data theft",
+        "aliases": ["Virtual MITM Attack"],
+        "sophistication": "expert",
+        "confidence": 90,
+        "external_references": [{"source_name": "research-paper", "url": "https://example.com/man-in-room-attack"}]
+      },
+    {
+      "type": "indicator",
+      "id": "indicator--man-in-the-room",
+      "created": "2025-02-01T12:06:00.000Z",
+      "name": "Indicators of Man-in-the-Room Attack",
+      "description": "Indicators related to MITM attacks in Metaverse environments.",
+      "pattern": "[network-traffic:src_ref.value = 'suspicious-ip-address']",
+      "valid_from": "2025-02-01T12:06:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--encrypt-mfa",
+      "created": "2025-02-01T12:07:00.000Z",
+      "name": "Mitigation for Man-in-the-Room Attack",
+      "description": ["Use end-to-end encryption and implement multi-factor authentication (MFA).",
+       "Use strong authentication mechanisms to ensure identity verification.",
+      "Encrypt sessions to protect data integrity and confidentiality.",
+       "Verify the identity of all participants to reduce risk."
+    ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unencrypted-comm",
+      "created": "2025-02-01T12:09:00.000Z",
+      "name": "Unencrypted Communication Channels",
+      "description": "Lack of encrypted communication in Metaverse environments enables MITM attacks."
+    },
+    {
+      "type": "observable",
+      "id": "observable--12345678-1234-1234-1234-1234567890ab",
+      "observable_type": "ConfidenceLevel",
+      "value": "Medium"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--aaaa1111-aaaa-1111-aaaa-111111111111",
+      "impact": "Loss of confidentiality, session disruption",
+      "description": "Assessment of the potential impact on confidentiality and session continuity."
+    }
+    ]
+}  

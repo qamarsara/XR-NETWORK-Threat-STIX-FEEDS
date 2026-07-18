@@ -1,0 +1,32 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [{
+    "type": "threat-actor",
+    "id": "threat-actor--deepfake-perpetrators",
+    "created": "2025-03-02T12:36:00.000Z",
+    "name": "Deepfake Perpetrators",
+    "description": "Adversaries using AI to create hyper-realistic avatars or media to deceive users within XR environments.",
+    "primary_motivation": "deception",
+    "aliases": "Deepfake Artists",
+    "sophistication": "expert",
+    "confidence": 90
+  },
+  {
+    "type": "indicator",
+    "id": "indicator--deepfake-activity",
+    "created": "2025-03-02T12:37:00.000Z",
+    "name": "Indicators of Deepfake Presence",
+    "description": "Anomalies in user behavior or inconsistencies in avatar interactions suggesting deepfake usage.",
+    "pattern": "[user-account:display_name = 'known-person' AND user-account:avatar_hash != 'expected_hash']",
+    "valid_from": "2025-03-02T12:37:00.000Z"
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--detect-deepfakes",
+    "created": "2025-03-02T12:38:00.000Z",
+    "name": "Mitigation for Deepfake Threats",
+    "description": "Deploy AI-based detection tools to identify deepfakes and educate users on verifying the authenticity of virtual interactions."
+  }
+    ]
+}

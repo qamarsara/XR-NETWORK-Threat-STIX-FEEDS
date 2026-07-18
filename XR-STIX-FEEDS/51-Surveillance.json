@@ -1,0 +1,49 @@
+{
+  "type": "bundle",
+  "id": "bundle--f22e6714-71cc-401e-89ad-7a5575fd3103",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--a0f18d11-0d35-41ab-88ee-e0016a64b5a3",
+      "created": "2025-05-21T18:45:00.000Z",
+      "modified": "2025-05-21T18:45:00.000Z",
+      "name": "Surveillance actors",
+      "description": "Entities engaging in covert monitoring of XR user audio data.",
+      "roles": ["listener"],
+      "sophistication": "intermediate",
+      "resource_level": "organization",
+      "primary_motivation": "intelligence-gathering"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--f0c313db-d9a6-464f-b876-1fcdff37dc11",
+      "created": "2025-05-21T18:46:00.000Z",
+      "modified": "2025-05-21T18:46:00.000Z",
+      "name": "Audio Surveillance in XR",
+      "description": "Eavesdropping on user conversations or ambient sound through XR audio interfaces or hidden inputs.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--e8f1ef2d-d14b-4c43-8b36-bd4f4ed304e0",
+      "created": "2025-05-21T18:47:00.000Z",
+      "modified": "2025-05-21T18:47:00.000Z",
+      "name": "Lack of monitoring for unauthorized audio streams",
+      "description": "Failure to detect or restrict hidden or unauthorized audio capture points within XR environments."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--77b05b45-1952-4298-8717-690fdbb73577",
+      "created": "2025-05-21T18:48:00.000Z",
+      "modified": "2025-05-21T18:48:00.000Z",
+      "name": "Monitor Audio Input/Output Channels",
+      "description": "Regularly inspect and restrict unauthorized audio devices or streams in XR systems to protect user privacy."
+    }
+  ]
+}

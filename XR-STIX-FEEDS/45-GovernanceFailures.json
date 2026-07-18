@@ -1,0 +1,49 @@
+{
+  "type": "bundle",
+  "id": "bundle--c0d3cb90-8cf1-4f1f-8c5a-0de387a3f929",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--6f4f59f2-82c7-47fa-86fa-0e4a87b35173",
+      "created": "2025-05-21T17:00:00.000Z",
+      "modified": "2025-05-21T17:00:00.000Z",
+      "name": "Insider Threats",
+      "description": "Actors with authorized access who exploit weak governance to perform unauthorized actions.",
+      "roles": ["insider"],
+      "sophistication": "advanced",
+      "resource_level": "organization",
+      "primary_motivation": "organizational advantage"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--02f7e4c3-8236-4d16-8f65-ecfa82adca56",
+      "created": "2025-05-21T17:01:00.000Z",
+      "modified": "2025-05-21T17:01:00.000Z",
+      "name": "Governance Failures and Insider Threats",
+      "description": "Exploitation of weak governance frameworks or privileged access by insiders, including policy exploitation and unauthorized changes.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--90ef14c7-c01a-474b-a2f4-52bc5b73155e",
+      "created": "2025-05-21T17:02:00.000Z",
+      "modified": "2025-05-21T17:02:00.000Z",
+      "name": "Lack of accountability and weak access control",
+      "description": "Absence of clear accountability and insufficient access control mechanisms increase the risk of insider threats."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--24423bd0-c6cb-4f1f-9c11-e6b80e7d1868",
+      "created": "2025-05-21T17:03:00.000Z",
+      "modified": "2025-05-21T17:03:00.000Z",
+      "name": "Governance Frameworks and Access Controls",
+      "description": "Implement robust governance processes and enforce strict role-based access control mechanisms to prevent unauthorized insider actions."
+    }
+  ]
+}

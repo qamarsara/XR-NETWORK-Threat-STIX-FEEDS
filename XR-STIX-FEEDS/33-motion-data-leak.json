@@ -1,0 +1,28 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [{
+    "type": "vulnerability",
+    "id": "vulnerability--motion-data-exposure",
+    "created": "2025-03-02T12:33:00.000Z",
+    "name": "Motion Data Exposure",
+    "description": "Unprotected motion tracking data in XR devices can lead to profiling and deanonymization of users."
+  },
+  {
+    "type": "indicator",
+    "id": "indicator--motion-data-leak",
+    "created": "2025-03-02T12:34:00.000Z",
+    "name": "Indicators of Motion Data Leakage",
+    "description": "Unusual patterns in motion data transmission that could suggest unauthorized access.",
+    "pattern": "[network-traffic:src_ref.value = 'xr-device' AND network-traffic:bytes_sent > 100000]",
+    "valid_from": "2025-03-02T12:34:00.000Z"
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--secure-motion-data",
+    "created": "2025-03-02T12:35:00.000Z",
+    "name": "Mitigation for Motion Data Exposure",
+    "description": "Implement encryption for motion data and limit access to authorized applications only."
+  }
+]
+}

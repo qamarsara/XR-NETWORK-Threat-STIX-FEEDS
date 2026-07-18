@@ -1,0 +1,50 @@
+{
+  "type": "bundle",
+  "id": "bundle--bb5c5530-0a23-4a75-ae8a-01c1eae2322d",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--08d1ed2e-3ac7-4e2b-a5b2-bce6215e8fa4",
+      "created": "2025-05-21T18:00:00.000Z",
+      "modified": "2025-05-21T18:00:00.000Z",
+      "name": "Malicious Insiders and Cybercriminals",
+      "description": "Actors who exploit authentication weaknesses to impersonate legitimate XR users.",
+      "roles": "identity-thief",
+      "sophistication": "intermediate",
+      "resource_level": "individual",
+      "primary_motivation": "personal-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--a28f32df-fd7a-44f4-b80d-7dcdf3c0caa0",
+      "created": "2025-05-21T18:01:00.000Z",
+      "modified": "2025-05-21T18:01:00.000Z",
+      "name": "Unauthorized Access and Impersonation Attacks",
+      "description": "Exploitation of weak authentication mechanisms to gain access or impersonate users in XR platforms.",
+      "external_references": [
+        {
+          "source_name": "custom-xr-threats",
+          "description": "Mapped from XR-specific threat taxonomy",
+          "url": "https://example.org/xr/unauthorized-access"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--f65b798e-c26a-4eb5-a31d-96e260e97c2d",
+      "created": "2025-05-21T18:02:00.000Z",
+      "modified": "2025-05-21T18:02:00.000Z",
+      "name": "Weak Authentication Policies",
+      "description": "Lack of multi-factor authentication and insufficient verification enable account takeover and impersonation."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--2b670e07-dcb6-4cf2-8984-9a9271e79e8b",
+      "created": "2025-05-21T18:03:00.000Z",
+      "modified": "2025-05-21T18:03:00.000Z",
+      "name": "Strengthen Authentication",
+      "description": "Implement multi-factor authentication and secure identity management systems to prevent impersonation."
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "type": "bundle",
+  "id": "bundle--35b7b237-59fa-4fd5-8e37-d04520b435b1",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--e12c4e3e-b51b-4b2e-8b0e-4ef90dc60a23",
+      "created": "2025-05-21T17:10:00.000Z",
+      "modified": "2025-05-21T17:10:00.000Z",
+      "name": "Espionage Actors",
+      "description": "Actors engaging in surveillance through advanced signal interception techniques targeting XR environments.",
+      "roles": "spy",
+      "sophistication": "expert",
+      "resource_level": "nation-state",
+      "primary_motivation": "espionage"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9d1b7c46-947e-4a4c-8f4d-b6cb4e7c0e90",
+      "created": "2025-05-21T17:11:00.000Z",
+      "modified": "2025-05-21T17:11:00.000Z",
+      "name": "VR Spy and Wi-Fi Signal Exploits",
+      "description": "Using Wi-Fi channel state information (CSI) to infer keystrokes, gestures, or XR-based interactions through passive surveillance.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--8b5c42db-1c31-4b2e-88b1-6c47687f9020",
+      "created": "2025-05-21T17:12:00.000Z",
+      "modified": "2025-05-21T17:12:00.000Z",
+      "name": "Weak Network Encryption",
+      "description": "Insecure Wi-Fi networks allow attackers to passively monitor communication signals and perform side-channel attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--76c62f08-6634-43cb-b82f-df15d92d9f93",
+      "created": "2025-05-21T17:13:00.000Z",
+      "modified": "2025-05-21T17:13:00.000Z",
+      "name": "Encrypt and Monitor Wi-Fi Communications",
+      "description": "Use strong wireless encryption standards (e.g., WPA3) and implement anomaly detection tools to identify suspicious signal patterns."
+    }
+  ]
+}

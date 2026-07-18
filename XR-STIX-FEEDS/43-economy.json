@@ -1,0 +1,37 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--cd04d78f-bf22-4fc0-9984-bf36d1aa654b",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--e1e1f1a7-b3d1-4a78-a8dc-ffe22d994cae",
+      "created": "2025-05-21T16:00:00.000Z",
+      "modified": "2025-05-21T16:00:00.000Z",
+      "name": "Virtual Economy Exploits",
+      "description": "Manipulation of virtual assets and economies for financial gain, including market manipulation, cryptocurrency theft, and exploitation of smart contracts.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--78b9d3a0-8af1-4ef4-9a78-913b95747221",
+      "created": "2025-05-21T16:01:00.000Z",
+      "modified": "2025-05-21T16:01:00.000Z",
+      "name": "Smart Contract and Transaction Weaknesses",
+      "description": "Weak transaction validation mechanisms and insecure smart contract code expose XR-based virtual economies to manipulation and theft."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--a5a18eb7-1430-4022-b186-ff69a774703e",
+      "created": "2025-05-21T16:02:00.000Z",
+      "modified": "2025-05-21T16:02:00.000Z",
+      "name": "Smart Contract Auditing and Transaction Monitoring",
+      "description": "Audit smart contracts for vulnerabilities and monitor transactions continuously to detect anomalies and unauthorized access to virtual economic assets."
+    }
+  ]
+}

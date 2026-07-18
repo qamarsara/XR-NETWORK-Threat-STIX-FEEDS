@@ -1,0 +1,48 @@
+{
+  "type": "bundle",
+  "id": "bundle--d4f36f1e-b2a0-45fc-bd91-018b87e60780",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--d15c419e-cc70-4f0a-9d94-9b772cb8a435",
+      "created": "2025-05-21T19:10:00.000Z",
+      "modified": "2025-05-21T19:10:00.000Z",
+      "name": "Espionage groups and malicious insiders",
+      "description": "Adversaries interested in tracking XR user behavior for surveillance or targeted operations.",
+      "roles": ["observer"],
+      "resource_level": "organization",
+      "primary_motivation": "espionage"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9f5b0dc1-7031-4be3-95cd-758bc7e7a78c",
+      "created": "2025-05-21T19:11:00.000Z",
+      "modified": "2025-05-21T19:11:00.000Z",
+      "name": "Continuous User Position Tracking",
+      "description": "Tracking users’ real-time position data in XR environments and combining it with timestamps to derive behavioral patterns or heatmaps.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--82d9f3c5-6480-4557-b676-ec55e04788a3",
+      "created": "2025-05-21T19:12:00.000Z",
+      "modified": "2025-05-21T19:12:00.000Z",
+      "name": "Lack of location anonymization",
+      "description": "XR systems often fail to obscure or generalize user location data, enabling persistent tracking."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--c27e7c38-c9f7-4721-bd4f-e77f6d2a7b48",
+      "created": "2025-05-21T19:13:00.000Z",
+      "modified": "2025-05-21T19:13:00.000Z",
+      "name": "Mask User Positional Data",
+      "description": "Implement real-time anonymization or obfuscation of positional data shared during XR sessions to mitigate tracking risks."
+    }
+  ]
+}

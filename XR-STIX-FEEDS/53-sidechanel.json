@@ -1,0 +1,58 @@
+{
+  "type": "bundle",
+  "id": "bundle--f4289141-5189-4ed7-b132-37a4538490ad",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--b8f47baf-bd38-4a42-bd84-9f53b647a721",
+      "created": "2025-05-21T19:20:00.000Z",
+      "modified": "2025-05-21T19:20:00.000Z",
+      "name": "Advanced Persistent Threats (APTs)",
+      "description": "Sophisticated attackers leveraging motion-based side channels to infer user keystrokes or gestures.",
+      "roles": ["sponsor", "director"],
+      "primary_motivation": "espionage",
+      "resource_level": "organization"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--33e0a013-d7df-48a2-bf3e-79218131c32b",
+      "created": "2025-05-21T19:21:00.000Z",
+      "modified": "2025-05-21T19:21:00.000Z",
+      "name": "Side-Channel Keystroke Inference Attacks",
+      "description": "Inferring sensitive input (like credentials) by analyzing hand movements or XR motion sensor data.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--19fd194f-2ea4-49d3-8776-3c50b87c7d56",
+      "created": "2025-05-21T19:22:00.000Z",
+      "modified": "2025-05-21T19:22:00.000Z",
+      "name": "Unprotected Motion Data",
+      "description": "Motion sensor data is not adequately secured, allowing inference attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--740cc8c2-4d6e-4050-8132-c00721f2b7c0",
+      "created": "2025-05-21T19:23:00.000Z",
+      "modified": "2025-05-21T19:23:00.000Z",
+      "name": "Encrypt Motion Sensor Data",
+      "description": "Encrypt motion-related telemetry to reduce the feasibility of side-channel inference attacks."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--3c61d9c8-e963-40be-82fa-10e0f1fc4606",
+      "created": "2025-05-21T19:24:00.000Z",
+      "modified": "2025-05-21T19:24:00.000Z",
+      "name": "Unusual Access to Motion Sensor Logs",
+      "description": "Detects unauthorized or excessive access to motion telemetry logs that may be used for inference.",
+      "pattern": "[x-extended-telemetry:motion-sensor-access > 100]",
+      "pattern_type": "stix"
+    }
+  ]
+}

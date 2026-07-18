@@ -1,0 +1,32 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [ {
+    "type": "threat-actor",
+    "id": "threat-actor--metaverse-gazeploit",
+    "created": "2025-02-01T12:35:00.000Z",
+    "name": "Gazeploit Attack (Metaverse)",
+    "description": "An attacker exploits eye-tracking data to infer user behavior and compromise privacy.",
+    "primary_motivation": "data theft",
+    "confidence": 90,
+    "aliases": ["Eye-Tracking Exploit"],
+    "external_references": [{"source_name": "research-paper", "url": "https://example.com/gazeploit-attack"}]
+  },
+  {
+    "type": "indicator",
+    "id": "indicator--gazeploit",
+    "created": "2025-02-01T12:36:00.000Z",
+    "name": "Indicators of Gazeploit Attack",
+    "description": "Unusual patterns in eye-tracking data suggesting unauthorized data extraction.",
+    "pattern": "[x-eye-tracking:unexpected_behavior_detected = 'true']",
+    "valid_from": "2025-02-01T12:36:00.000Z"
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--restrict-eye-data-access",
+    "created": "2025-02-01T12:37:00.000Z",
+    "name": "Mitigation for Gazeploit Attack",
+    "description": "Restrict third-party access to eye-tracking data and implement differential privacy techniques."
+  }
+    ]
+}

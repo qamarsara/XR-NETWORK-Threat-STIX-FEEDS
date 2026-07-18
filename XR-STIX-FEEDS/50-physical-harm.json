@@ -1,0 +1,49 @@
+{
+  "type": "bundle",
+  "id": "bundle--c1f8e2b1-e46a-4890-bbc4-3923a1c7df43",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--b9a812e4-c50c-44ec-9fdf-218e2937d8f9",
+      "created": "2025-05-21T18:25:00.000Z",
+      "modified": "2025-05-21T18:25:00.000Z",
+      "name": "Malicious insiders or developers",
+      "description": "Insiders or rogue developers who exploit XR overlays to induce physical or psychological harm.",
+      "roles": "insider",
+      "sophistication": "intermediate",
+      "resource_level": "individual",
+      "primary_motivation": "personal-satisfaction"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--f8037fcd-71f5-4c77-bcf3-9d80b7e07d35",
+      "created": "2025-05-21T18:26:00.000Z",
+      "modified": "2025-05-21T18:26:00.000Z",
+      "name": "Cyber-Physical Harm in XR",
+      "description": "Exploiting XR overlays to create unsafe physical environments or psychological disorientation.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "delivery"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--cdee70e2-5083-41f2-a53f-2d42f9a23d27",
+      "created": "2025-05-21T18:27:00.000Z",
+      "modified": "2025-05-21T18:27:00.000Z",
+      "name": "Lack of safeguard protocols for XR sensory systems",
+      "description": "Insufficient safety checks for visual or haptic overlays in XR environments can lead to disorientation or physical danger."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--5b7cb006-9a18-4635-8de1-65e3ef4a263c",
+      "created": "2025-05-21T18:28:00.000Z",
+      "modified": "2025-05-21T18:28:00.000Z",
+      "name": "Implement Safety Protocols for Persistent Overlays",
+      "description": "Establish strict safety policies and filtering mechanisms for persistent XR overlays and sensory elements."
+    }
+  ]
+}

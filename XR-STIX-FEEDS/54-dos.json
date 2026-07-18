@@ -1,0 +1,57 @@
+{
+  "type": "bundle",
+  "id": "bundle--d7411b9e-5f10-4eae-90d3-f18819dfec2b",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--9b73834b-fb43-4ef2-85f6-bfd089cd27cc",
+      "created": "2025-05-21T19:30:00.000Z",
+      "modified": "2025-05-21T19:30:00.000Z",
+      "name": "Input Denial-of-Service via Invisible Objects",
+      "description": "Blocking user interactions by using invisible virtual 3D objects to capture all input in XR environments.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--ae0df62b-358e-4d9e-b6c2-3343f5aa6e93",
+      "created": "2025-05-21T19:31:00.000Z",
+      "modified": "2025-05-21T19:31:00.000Z",
+      "name": "Malicious XR Developers",
+      "roles": ["developer"],
+      "primary_motivation": "disruption",
+      "resource_level": "individual"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--9e84c49d-2f7a-4645-95b2-3a6e4d2213fd",
+      "created": "2025-05-21T19:32:00.000Z",
+      "modified": "2025-05-21T19:32:00.000Z",
+      "name": "Support for Invisible Objects Capturing Inputs",
+      "description": "XR systems allow objects that are visually invisible to still register and monopolize input events."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--a561f232-33d3-43db-9e5b-fc676db22756",
+      "created": "2025-05-21T19:34:00.000Z",
+      "modified": "2025-05-21T19:34:00.000Z",
+      "name": "Implement Input Usage Monitoring",
+      "description": "Use runtime monitoring tools to detect abnormal input flow or capture attempts by hidden objects."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--b1f7b4e3-dc10-4b92-a3f2-bc5d40622d5a",
+      "created": "2025-05-21T19:35:00.000Z",
+      "modified": "2025-05-21T19:35:00.000Z",
+      "name": "Persistent Input Failures",
+      "description": "XR interface not responding to user input despite functioning hardware or visual feedback.",
+      "pattern": "[x-xr-app:input_event_count < 1] AND [x-xr-app:object_visibility = 'false']",
+      "pattern_type": "stix"
+    }
+  ]
+}

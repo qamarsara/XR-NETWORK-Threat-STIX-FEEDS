@@ -1,0 +1,39 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+      {
+    "type": "threat-actor",
+    "id": "threat-actor--metaverse-ransomware",
+    "created": "2025-02-01T12:45:00.000Z",
+    "name": "Ransomware Attack (Metaverse)",
+    "description": "An attacker encrypts virtual assets and demands ransom from users.",
+    "primary_motivation": "financial gain",
+    "aliases": ["VR Asset Lockdown"],
+    "sophistication": "advanced",
+    "confidence": 90
+  },
+  {
+    "type": "indicator",
+    "id": "indicator--metaverse-ransomware",
+    "created": "2025-02-01T12:46:00.000Z",
+    "name": "Indicators of Ransomware Attack in Metaverse",
+    "description": "Sudden encryption of virtual assets and access denial.",
+    "pattern": "[x-storage:unexpected_encryption = 'true']",
+    "valid_from": "2025-02-01T12:46:00.000Z"
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--backup-assets",
+    "created": "2025-02-01T12:47:00.000Z",
+    "name": "Mitigation for Metaverse Ransomware Attack",
+    "description": "Regularly back up virtual assets and implement zero-trust access controls."
+  }, 
+  {
+    "type": "impact-assessment",
+    "id": "impact-assessment--xr-service-disruption",
+    "impact": "User lockouts, loss of virtual assets, reputational damage",
+    "description": "XR ransomware attacks can severely impact the availability and integrity of virtual environments."
+  }
+]
+}  

@@ -1,0 +1,26 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+      {
+    "type": "threat-actor",
+    "id": "threat-actor--metaverse-immersive-hijacking",
+    "created": "2025-02-01T12:50:00.000Z",
+    "name": "Immersive Hijacking (Metaverse)",
+    "description": "An attacker forcefully immerses a user into an undesired VR experience, causing distress or disorientation.",
+    "primary_motivation": "harassment",
+    "aliases": ["Forced VR Experience"],
+    "sophistication": "advanced",
+    "external_references": [{"source_name": "research-paper", "url": "https://example.com/immersive-hijacking"}]
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--exit-controls",
+    "created": "2025-02-01T12:51:00.000Z",
+    "name": "Mitigation for Immersive Hijacking Attack",
+    "description": "Provide emergency exit options and implement user-controlled VR session restrictions."
+  }
+]
+}
+
+

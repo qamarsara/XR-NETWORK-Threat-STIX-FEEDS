@@ -1,0 +1,37 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--9b4a2d2d-b06a-4e30-bdf7-fb5e7fd24b79",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ae7cfbd7-8fd3-40d3-ae3f-7814f285a20e",
+      "created": "2025-05-21T16:10:00.000Z",
+      "modified": "2025-05-21T16:10:00.000Z",
+      "name": "Physical and Psychological Manipulation",
+      "description": "Exploiting XR environments to cause harm or distress through sensory manipulation or harassment, including disruptive overlays and immersive harassment scenarios.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--d3f970e2-bf65-45c3-8f8d-faa44c5f7636",
+      "created": "2025-05-21T16:11:00.000Z",
+      "modified": "2025-05-21T16:11:00.000Z",
+      "name": "Lack of Safeguards Against Abuse",
+      "description": "Insufficient mechanisms in XR environments to prevent or mitigate abusive interactions and sensory manipulation that may cause physical or psychological harm."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--6e6e6b9e-d7ad-4c77-bfbd-d3a0869434fd",
+      "created": "2025-05-21T16:12:00.000Z",
+      "modified": "2025-05-21T16:12:00.000Z",
+      "name": "Moderation and Sensory Safety",
+      "description": "Implement robust moderation tools to detect and prevent abuse, and enforce sensory safety protocols to reduce psychological and physical risks in XR environments."
+    }
+  ]
+}

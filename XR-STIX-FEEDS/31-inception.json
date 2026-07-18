@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": 
+    [  
+      {
+        "type": "threat-actor",
+        "id": "threat-actor--metaverse-inception-attack",
+        "created": "2025-02-01T12:30:00.000Z",
+        "name": "Inception Attack (Metaverse)",
+        "description": "An adversary manipulates a user's perception of reality by injecting misleading virtual elements.",
+        "primary_motivation": "manipulation",
+        "aliases": ["VR Perception Hijack"],
+        "external_references": [{"source_name": "research-paper", "url": "https://example.com/inception-attack"}]
+      },
+      {
+        "type": "indicator",
+        "id": "indicator--inception-attack",
+        "created": "2025-02-01T12:31:00.000Z",
+        "name": "Indicators of Inception Attack",
+        "description": "Detection patterns for manipulated virtual elements.",
+        "pattern": "[x-virtual-environment:unexpected_object_detected = 'true']",
+        "valid_from": "2025-02-01T12:31:00.000Z"
+      },
+      {
+        "type": "course-of-action",
+        "id": "course-of-action--verify-virtual-objects",
+        "created": "2025-02-01T12:32:00.000Z",
+        "name": "Mitigation for Inception Attack",
+        "description": "Implement cryptographic verification of virtual assets and real-time integrity checks."
+      },
+      {
+        "type": "vulnerability",
+        "name": "Example Vulnerability",
+        "description": "This is an example vulnerability with multiple CVE IDs.",
+        "external_references": [
+            {
+                "source_name": "cve",
+                "external_id": "CVE-2024-1234"
+            },
+            {
+                "source_name": "cve",
+                "external_id": "CVE-2024-5678"
+            },
+            {
+                "source_name": "cve",
+                "external_id": "CVE-2024-9101"
+            }
+        ]
+    }
+    ]
+}

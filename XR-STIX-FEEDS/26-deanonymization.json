@@ -1,0 +1,23 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [{
+    "type": "threat-actor",
+    "id": "threat-actor--metaverse-data-deanonymization",
+    "created": "2025-02-01T12:40:00.000Z",
+    "name": "Data Deanonymization Attack (Metaverse)",
+    "description": "An attacker correlates various data points to de-anonymize Metaverse users.",
+    "primary_motivation": "data theft",
+    "confidence": 90,
+    "aliases": ["Identity Correlation Attack"]
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--enhance-anonymization",
+    "created": "2025-02-01T12:41:00.000Z",
+    "name": "Mitigation for Data Deanonymization Attack",
+    "description": "Implement differential privacy, encryption, and strict access controls for user metadata."
+  }
+  ]
+}
+

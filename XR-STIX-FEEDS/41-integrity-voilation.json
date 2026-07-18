@@ -1,0 +1,43 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--b091e4c7-6f78-40f4-b899-e9a1fa421d56",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--6310ad8b-e134-4057-88f4-dfb12b9cafe7",
+      "created": "2025-05-21T15:10:00.000Z",
+      "modified": "2025-05-21T15:10:00.000Z",
+      "name": "Integrity Violations in XR Applications",
+      "description": "Manipulation of input and output data streams in XR environments, including crafting malicious inputs to alter stored data or system behavior.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "mitre-attack",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--e4a42e01-18e5-45f2-9f08-efb86c814f89",
+      "created": "2025-05-21T15:11:00.000Z",
+      "modified": "2025-05-21T15:11:00.000Z",
+      "name": "Unity Engine Man-in-the-Room Vulnerability",
+      "description": "Known Unity engine vulnerabilities that enable attackers to manipulate XR data streams, such as man-in-the-room attacks.",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2019-9197"
+        }
+      ]
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--27a6b750-bc7f-4f30-b681-c3ffbffb902b",
+      "created": "2025-05-21T15:12:00.000Z",
+      "modified": "2025-05-21T15:12:00.000Z",
+      "name": "Input Validation and Data Stream Monitoring",
+      "description": "Mitigate integrity violations by enforcing strict input validation and deploying robust monitoring of XR application data streams to detect manipulation."
+    }
+  ]
+}

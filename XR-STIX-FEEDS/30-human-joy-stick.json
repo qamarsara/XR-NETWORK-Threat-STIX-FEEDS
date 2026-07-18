@@ -1,0 +1,40 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [ {
+    "type": "threat-actor",
+    "id": "threat-actor--metaverse-human-joystick",
+    "created": "2025-02-01T12:15:00.000Z",
+    "name": "Human Joystick Attack (Metaverse)",
+    "description": "An adversary forcibly moves users within a virtual space to disorient them or cause harm.",
+    "primary_motivation": "harassment",
+    "aliases": ["Forced Avatar Movement"],
+    "sophistication": "intermediate",
+    "confidence": 90,
+    "external_references": [{"source_name": "research-paper", "url": "https://example.com/human-joystick-attack"}]
+  },
+  {
+    "type": "indicator",
+    "id": "indicator--human-joystick",
+    "created": "2025-02-01T12:16:00.000Z",
+    "name": "Indicators of Human Joystick Attack",
+    "description": "Indicators related to forced movement attacks.",
+    "pattern": "[x-movement:anomaly_detected = 'true']",
+    "valid_from": "2025-02-01T12:16:00.000Z"
+  },
+  {
+    "type": "course-of-action",
+    "id": "course-of-action--anomaly-detection",
+    "created": "2025-02-01T12:17:00.000Z",
+    "name": "Mitigation for Human Joystick Attack",
+    "description": "Implement real-time movement validation and AI-based anomaly detection."
+  },
+  {
+    "type": "vulnerability",
+    "id": "vulnerability--weak-movement-controls",
+    "created": "2025-02-01T12:18:00.000Z",
+    "name": "Weak Avatar Movement Controls",
+    "description": "Lack of access control over movement permissions enables forced movements."
+  }
+]
+}
