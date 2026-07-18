@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--cross-world-identity-collision",
+      "created": "2025-04-06T11:00:00.000Z",
+      "name": "Cross-World Identity Collision Operators",
+      "primary_motivation": "identity disruption",
+      "aliases": [ "Multi-World Spoofers", "Cross-Realm Identity Attackers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--cross-world-identity-collision",
+      "created": "2025-04-06T11:05:00.000Z",
+      "name": "Cross-World Identity Collision Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--avatar-identity-resolution-systems",
+      "created": "2025-04-06T11:06:00.000Z",
+      "assets": [
+        "Avatar identity systems",
+        "Cross-platform account linking modules",
+        "Identity resolution federations"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-identity-federation",
+      "created": "2025-04-06T11:07:00.000Z",
+      "name": "Weak Cross-World Identity Federation Controls"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--duplicate-cross-world-identities",
+      "created": "2025-04-06T11:08:00.000Z",
+      "name": "Duplicate Cross-World Identity Presence",
+      "pattern": "[x-avatar:instance_count > 1 AND x-id:origin_world != x-id:current_world]",
+      "valid_from": "2025-04-06T11:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--identity-federation-hardening",
+      "created": "2025-04-06T11:10:00.000Z",
+      "name": "Identity Federation Hardening"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--identity-collision-confusion",
+      "impact": "Identity collision, user confusion, unauthorized cross-world presence"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--multi-world-identity-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--cross-world-identity-scanning",
+      "created": "2025-04-06T11:12:00.000Z",
+      "name": "Cross-World Identity Scanning"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--forced-gaze",
+      "created": "2025-04-07T12:00:00.000Z",
+      "name": "Forced Gaze Redirection Actor",
+      "description": "Adversaries control or suggest user gaze in XR, exploiting UI elements or haptics to force attention.",
+      "primary_motivation": "manipulation / attention hijacking",
+      "aliases": [ "Gaze Redirectors", "Attention Controllers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--forced-gaze",
+      "created": "2025-04-07T12:05:00.000Z",
+      "name": "Forced Gaze Redirection",
+      "description": "Injects visual or haptic cues to coerce user attention towards specific objects or UI elements, compromising privacy and task focus."
+    },
+    {
+      "type": "target",
+      "id": "target--user-eye-tracking",
+      "created": "2025-04-07T12:06:00.000Z",
+      "assets": [ "Eye-tracking module", "Gaze-sensitive UI", "Attention feedback channels" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--exposed-gaze-channel",
+      "created": "2025-04-07T12:07:00.000Z",
+      "name": "Exposed Gaze Control Channel",
+      "description": "Unprotected access to gaze signals allows attackers to redirect attention without user consent."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--gaze-access-control",
+      "created": "2025-04-07T12:10:00.000Z",
+      "name": "Mitigation for Forced Gaze Redirection",
+      "description": "Restrict access to gaze data, validate UI elements before attention prompts, and use privacy-preserving gaze APIs."
+    }
+  ]
+}

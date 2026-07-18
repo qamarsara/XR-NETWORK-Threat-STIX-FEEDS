@@ -1,0 +1,53 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--human-joystick",
+      "created": "2025-04-05T10:00:00.000Z",
+      "name": "XR Manipulation Actor (Human Joystick Attack)",
+      "description": "Adversaries who covertly manipulate user locomotion using subtle environment distortions, causing users to physically walk into unsafe or attacker-controlled areas.",
+      "primary_motivation": "physical manipulation",
+      "aliases": [ "Locomotion Hijackers", "Redirected Walking Exploiters" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--human-joystick-redirection",
+      "created": "2025-04-05T10:05:00.000Z",
+      "name": "Human Joystick Locomotion Manipulation",
+      "description": "Attackers modify virtual scene rotation or optic flow to steer users without their awareness, enabling physical redirection for surveillance, boundary breaches, or physical harm."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-physical-space-perception",
+      "created": "2025-04-05T10:06:00.000Z",
+      "assets": [ "User locomotion", "Physical space awareness", "Boundary perception" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--redirected-walking-abuse",
+      "created": "2025-04-05T10:07:00.000Z",
+      "name": "Redirected Walking Exploitation",
+      "description": "Vulnerability in XR locomotion algorithms where gradual rotation or scene warping can manipulate user walking direction without detection."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-environment-rotation",
+      "created": "2025-04-05T10:08:00.000Z",
+      "name": "Indicators of Locomotion Manipulation",
+      "description": "Subtle inconsistencies in scene rotation, optic flow drift, or unexpected shifts in perceived forward direction.",
+      "pattern": "[x-environment:rotation-drift > 0.8 OR x-locomotion:unexpected-shift = true]",
+      "valid_from": "2025-04-05T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--locomotion-authenticity-checks",
+      "created": "2025-04-05T10:10:00.000Z",
+      "name": "Mitigation for Human Joystick Attacks",
+      "description": "Use scene integrity verification, real-time path tracing, and local boundary consistency checks to prevent unauthorized manipulation of locomotion redirection algorithms."
+    }
+  ]
+}

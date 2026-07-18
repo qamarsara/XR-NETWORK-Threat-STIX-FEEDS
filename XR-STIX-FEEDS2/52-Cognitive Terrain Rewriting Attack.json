@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--cognitive-terrain-forgers",
+      "created": "2025-04-04T16:00:00.000Z",
+      "name": "Cognitive Terrain Forgers",
+      "description": "Highly adaptive XR adversaries who manipulate environmental semantics and spatial context in real time to redirect user decisions and perception inside immersive worlds.",
+      "primary_motivation": "manipulation",
+      "aliases": [ "Spatial Semantic Attackers", "XR Mindspace Rewriters" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--cognitive-terrain-rewriting",
+      "created": "2025-04-04T16:05:00.000Z",
+      "name": "Cognitive Terrain Rewriting Attack",
+      "description": "An attack where adversaries dynamically rewrite virtual terrain, contextual cues, and environmental semantics to influence user decisions, movement, and emotional response inside XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--immersive-environmental-context-engines",
+      "created": "2025-04-04T16:06:00.000Z",
+      "assets": [
+        "Environmental semantics engines",
+        "XR navigation layers",
+        "Context-aware decision modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unsafeguarded-environmental-context",
+      "created": "2025-04-04T16:07:00.000Z",
+      "name": "Unsafeguarded Environmental Context Pipelines",
+      "description": "Weaknesses in environmental rendering logic, contextual labeling, and semantic anchors allow attackers to rewrite immersive landscapes and cues without raising system alerts."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--semantic-context-shift-anomalies",
+      "created": "2025-04-04T16:08:00.000Z",
+      "name": "Indicators of Cognitive Terrain Rewriting",
+      "description": "Sudden shifts in environment labeling, inconsistent semantic tags, or mismatched navigation prompts.",
+      "pattern": "[x-environment:semantic_tag != x-environment:previous_semantic_tag OR x-navigation:cue_confidence < 0.4]",
+      "valid_from": "2025-04-04T16:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--semantic-anchor-validation",
+      "created": "2025-04-04T16:10:00.000Z",
+      "name": "Mitigation for Cognitive Terrain Rewriting",
+      "description": "Use semantic anchor hashing, environment-state integrity checks, and multi-source cross-validation to prevent undetected rewriting of contextual terrain."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--decision-manipulation-environmental-misdirection",
+      "impact": "Decision manipulation, forced navigation, user disorientation",
+      "description": "Environmental rewriting can manipulate user choices, misdirect movement, create false hazards, or induce psychological stress."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--semantic-terrain-manipulation-history",
+      "source_name": "Historical Context",
+      "description": "Early experiments in XR semantic environment manipulation demonstrate adversarial feasibility of contextual rewriting."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--semantic-integrity-monitoring",
+      "created": "2025-04-04T16:12:00.000Z",
+      "name": "Detection Mechanisms for Cognitive Terrain Rewriting",
+      "description": "Continuously verify semantic consistency across environment states and maintain real-time logs of contextual transitions to detect unauthorized terrain modifications."
+    }
+  ]
+}

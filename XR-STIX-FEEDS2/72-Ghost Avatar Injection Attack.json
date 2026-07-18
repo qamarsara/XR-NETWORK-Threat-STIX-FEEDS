@@ -1,0 +1,26 @@
+{
+  "type": "attack-pattern",
+  "spec_version": "2.1",
+  "id": "attack-pattern--ghost-avatar-injection-001",
+  "created": "2025-11-18T10:00:00Z",
+  "modified": "2025-11-18T10:00:00Z",
+  "name": "Ghost Avatar Injection Attack",
+  "description": "Unauthorized insertion of invisible or semi-visible avatars into XR environments by exploiting presence synchronization and avatar visibility permission flaws.",
+  "x_mitre_domains": [ "metaverse", "xr", "virtual-reality" ],
+  "x_mitre_version": "1.0",
+  "x_mitre_detection": [
+    "Detect mismatched avatar visibility flags",
+    "Monitor for unauthorized or duplicate entity IDs",
+    "Identify abnormal skeletal update patterns"
+  ],
+  "x_mitre_impact": [
+    "Privacy compromise",
+    "Unauthorized surveillance",
+    "Manipulation of interactions"
+  ],
+  "external_references": [
+    {
+      "source_name": "custom-xr-threat-research"
+    }
+  ]
+}

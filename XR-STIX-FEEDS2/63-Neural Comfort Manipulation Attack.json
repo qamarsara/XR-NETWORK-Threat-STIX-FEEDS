@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--neural-comfort-manipulation",
+      "created": "2025-04-06T09:00:00.000Z",
+      "name": "Neural Comfort Manipulation Actors",
+      "primary_motivation": "psychological manipulation",
+      "aliases": [ "Sensory Modulation Attackers", "Comfort-State Exploiters" ],
+      "sophistication": "advanced",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--neural-comfort-manipulation",
+      "created": "2025-04-06T09:05:00.000Z",
+      "name": "Neural Comfort Manipulation Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--xr-sensory-feedback-engines",
+      "created": "2025-04-06T09:06:00.000Z",
+      "assets": [
+        "Haptic feedback systems",
+        "Sensory modulation engines",
+        "Comfort calibration modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-sensory-calibration",
+      "created": "2025-04-06T09:07:00.000Z",
+      "name": "Unprotected Sensory Calibration Pipelines"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--abnormal-sensory-modulation",
+      "created": "2025-04-06T09:08:00.000Z",
+      "name": "Abnormal Sensory Modulation Patterns",
+      "pattern": "[x-sensory:modulation_intensity > 0.9 AND x-haptics:origin != 'trusted']",
+      "valid_from": "2025-04-06T09:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--sensory-integrity-hardening",
+      "created": "2025-04-06T09:10:00.000Z",
+      "name": "Sensory Integrity Hardening"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--sensory-disruption-psychological-effects",
+      "impact": "User discomfort, behavioral disruption, altered emotional state"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--sensory-modulation-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--sensory-anomaly-monitoring",
+      "created": "2025-04-06T09:12:00.000Z",
+      "name": "Sensory Anomaly Monitoring"
+    }
+  ]
+}

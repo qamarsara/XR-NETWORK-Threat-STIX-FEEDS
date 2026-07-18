@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--mr-device-spoofer",
+      "created": "2025-04-07T15:00:00.000Z",
+      "name": "Mixed-Reality Device Spoofing Actor",
+      "description": "Attackers spoof device data to manipulate mixed-reality experiences or inject false sensor readings.",
+      "primary_motivation": "data manipulation / deception",
+      "aliases": [ "MR Spoofers", "Device Impersonators" ],
+      "sophistication": "advanced",
+      "confidence": 88
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--mr-device-spoofing",
+      "created": "2025-04-07T15:05:00.000Z",
+      "name": "Mixed-Reality Device Spoofing",
+      "description": "Falsifying device input data such as camera, motion sensors, or depth sensors to mislead XR applications and users."
+    },
+    {
+      "type": "target",
+      "id": "target--mr-device-sensors",
+      "created": "2025-04-07T15:06:00.000Z",
+      "assets": [ "MR cameras", "Depth sensors", "Motion sensors" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-sensor-input",
+      "created": "2025-04-07T15:07:00.000Z",
+      "name": "Unprotected Sensor Input",
+      "description": "Devices accepting sensor input without verification can be spoofed to inject malicious or misleading data."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--mr-device-security",
+      "created": "2025-04-07T15:10:00.000Z",
+      "name": "Mitigation for Mixed-Reality Device Spoofing",
+      "description": "Implement device authentication, input validation, and anomaly detection for sensor streams."
+    }
+  ]
+}

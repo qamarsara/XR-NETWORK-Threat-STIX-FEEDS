@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--depth-warpers",
+      "created": "2025-04-05T13:00:00.000Z",
+      "name": "Depth-Map Warpers",
+      "description": "Attackers manipulating depth-map pipelines to distort user depth perception.",
+      "primary_motivation": "manipulation",
+      "aliases": [ "Depth Deformation Actors", "XR Space Warpers" ],
+      "sophistication": "intermediate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--depth-map-warping",
+      "created": "2025-04-05T13:02:00.000Z",
+      "name": "Depth-Map Warping Attack",
+      "description": "An attack that injects modified depth-map frames into XR rendering pipelines."
+    },
+    {
+      "type": "target",
+      "id": "target--depth-perception-modules",
+      "created": "2025-04-05T13:04:00.000Z",
+      "assets": [
+        "Depth-map cameras",
+        "SLAM systems",
+        "3D scene reconstruction engines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-depth-map-frames",
+      "created": "2025-04-05T13:06:00.000Z",
+      "name": "Unprotected Depth-Map Frames",
+      "description": "Lack of integrity checks allows insertion of warped depth data."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--disparity-anomalies",
+      "created": "2025-04-05T13:07:00.000Z",
+      "name": "Indicators of Depth-Map Warping",
+      "description": "Sudden disparity or inconsistent parallax values.",
+      "pattern": "[x-depth:disparity_delta > 0.3 AND x-scene:reconstruction_error > 0.2]",
+      "valid_from": "2025-04-05T13:07:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--depth-map-integrity-check",
+      "created": "2025-04-05T13:10:00.000Z",
+      "name": "Mitigation for Depth-Map Warping",
+      "description": "Apply depth-frame hashing and consistency validation."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--depth-perception-distortion",
+      "impact": "Depth distortion, spatial misjudgment",
+      "description": "User misinterprets the location of objects or hazards."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--depth-map-vulnerabilities",
+      "source_name": "Historical Context",
+      "description": "Depth-map vulnerabilities have been widely exploited in 3D reconstruction systems."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--depth-consistency-scanner",
+      "created": "2025-04-05T13:12:00.000Z",
+      "name": "Detection of Depth-Map Warping",
+      "description": "Scan for reconstruction inconsistencies between consecutive frames."
+    }
+  ]
+}

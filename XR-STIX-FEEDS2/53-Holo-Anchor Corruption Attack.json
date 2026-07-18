@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--anchor-corruption-operators",
+      "created": "2025-04-05T12:20:00.000Z",
+      "name": "Anchor Corruption Operators",
+      "description": "Actors who tamper with spatial anchors to destabilize virtual object placement.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Spatial Anchor Attackers", "Environment Corruptors" ],
+      "sophistication": "intermediate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--holo-anchor-corruption",
+      "created": "2025-04-05T12:25:00.000Z",
+      "name": "Holo-Anchor Corruption Attack",
+      "description": "Tampering with virtual spatial anchors to cause drift, collapse, or misalignment of persistent holographic objects."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-spatial-anchors",
+      "created": "2025-04-05T12:27:00.000Z",
+      "assets": [
+        "Persistent spatial anchors",
+        "SLAM-based anchor maps",
+        "Virtual object placement engines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-spatial-anchor-integrity",
+      "created": "2025-04-05T12:28:00.000Z",
+      "name": "Weak Spatial Anchor Integrity",
+      "description": "Lack of cryptographic protection for spatial anchors enables tampering."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--anchor-position-anomalies",
+      "created": "2025-04-05T12:30:00.000Z",
+      "name": "Indicators of Anchor Corruption",
+      "description": "Anchor coordinates shift unexpectedly.",
+      "pattern": "[x-anchor:position_delta > 0.25 AND x-anchor:stability_score < 0.5]",
+      "valid_from": "2025-04-05T12:30:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--anchor-integrity-validation",
+      "created": "2025-04-05T12:33:00.000Z",
+      "name": "Mitigation for Anchor Corruption",
+      "description": "Add hashing and environment-to-anchor cross-verification."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--environment-instability",
+      "impact": "Object misplacement, environmental instability",
+      "description": "Spatial anchors become unreliable and cause drift of virtual assets."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--anchor-cyberattacks",
+      "source_name": "Historical Context",
+      "description": "Spatial anchor vulnerabilities have been previously identified in MR systems."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--anchor-stability-monitor",
+      "created": "2025-04-05T12:35:00.000Z",
+      "name": "Detection of Anchor Corruption",
+      "description": "Monitor anchor movement patterns and stability score fluctuations."
+    }
+  ]
+}

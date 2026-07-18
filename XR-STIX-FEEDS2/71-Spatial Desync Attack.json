@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-desync",
+      "created": "2025-04-04T16:00:00.000Z",
+      "name": "Spatial Desynchronization Operators",
+      "description": "Adversaries manipulating spatial alignment across XR systems.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Desync Agents", "Spatial Offset Attackers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--spatial-desync",
+      "created": "2025-04-04T16:02:00.000Z",
+      "name": "Spatial Desync Attack",
+      "description": "Forcing XR coordinate systems to desynchronize between clients."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-coordinate-systems",
+      "created": "2025-04-04T16:03:00.000Z",
+      "assets": [
+        "XR coordinate frames",
+        "Multi-user spatial maps",
+        "Shared world anchors"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unsynced-anchor-updates",
+      "created": "2025-04-04T16:04:00.000Z",
+      "name": "Unsynced Spatial Anchor Updates",
+      "description": "Improperly synchronized world anchors enabling spatial offsets."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--spatial-desync-patterns",
+      "created": "2025-04-04T16:05:00.000Z",
+      "name": "Indicators of Spatial Desync Attacks",
+      "description": "Mismatch in world-space alignment.",
+      "pattern": "[x-spatial:alignment != expected OR x-anchor:sync-error > 0.2]",
+      "valid_from": "2025-04-04T16:05:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--synchronization-hardening",
+      "created": "2025-04-04T16:07:00.000Z",
+      "name": "Mitigation for Spatial Desync",
+      "description": "Reinforce spatial synchronization protocols and anchor integrity."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--misalignment-confusion",
+      "impact": "Scene misalignment, user confusion, safety risks",
+      "description": "Assessment of spatial desync impacts."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--spatial-desync-history",
+      "source_name": "Historical Context",
+      "description": "Past occurrences of multi-user spatial desynchronization issues."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--alignment-monitoring",
+      "created": "2025-04-04T16:09:00.000Z",
+      "name": "Detection Mechanisms for Spatial Desync",
+      "description": "Monitor alignment deviation metrics between XR clients."
+    }
+  ]
+}

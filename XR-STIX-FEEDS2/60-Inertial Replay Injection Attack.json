@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--inertial-replay-injection",
+      "created": "2025-04-06T12:00:00.000Z",
+      "name": "Inertial Replay Injection Adversaries",
+      "primary_motivation": "motion spoofing",
+      "aliases": [ "IMU Replayers", "Motion Signal Injectors" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--inertial-replay-injection",
+      "created": "2025-04-06T12:05:00.000Z",
+      "name": "Inertial Replay Injection Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--inertial-motion-units",
+      "created": "2025-04-06T12:06:00.000Z",
+      "assets": [
+        "IMU motion sensors",
+        "Pose-estimation systems",
+        "Motion synchronization pipelines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--imu-replay-exposure",
+      "created": "2025-04-06T12:07:00.000Z",
+      "name": "IMU Replay Injection Exposure"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--replayed-inertial-data",
+      "created": "2025-04-06T12:08:00.000Z",
+      "name": "Replayed Inertial Motion Data",
+      "pattern": "[x-motion:timestamp DELTA < 1 AND x-motion:signature MATCHES 'replay']",
+      "valid_from": "2025-04-06T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--imu-signal-authentication",
+      "created": "2025-04-06T12:10:00.000Z",
+      "name": "IMU Signal Authentication Controls"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--motion-spoofing-pose-errors",
+      "impact": "Motion spoofing, pose errors, XR interaction faults"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--imu-replay-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--inertial-signal-integrity-analysis",
+      "created": "2025-04-06T12:12:00.000Z",
+      "name": "Inertial Signal Integrity Analysis"
+    }
+  ]
+}

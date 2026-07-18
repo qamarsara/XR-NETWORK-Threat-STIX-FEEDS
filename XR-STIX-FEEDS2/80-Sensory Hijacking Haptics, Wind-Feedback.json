@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--sensory-hijacker",
+      "created": "2025-04-07T10:00:00.000Z",
+      "name": "Sensory Hijacking Actor",
+      "description": "Adversaries manipulate haptic devices, wind feedback, or force-feedback mechanisms to trick or harm users.",
+      "primary_motivation": "disruption / harassment",
+      "aliases": [ "Haptic Exploiters", "Force Feedback Attackers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--sensory-hijacking",
+      "created": "2025-04-07T10:05:00.000Z",
+      "name": "Sensory Hijacking",
+      "description": "Attackers inject unauthorized haptic, wind, or force-feedback signals to induce physical discomfort or manipulate user actions in XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--haptic-devices",
+      "created": "2025-04-07T10:06:00.000Z",
+      "assets": [ "Haptic controllers", "Force-feedback devices", "Environmental wind simulation units" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-haptic-input",
+      "created": "2025-04-07T10:07:00.000Z",
+      "name": "Unprotected Haptic Input Channels",
+      "description": "Devices exposing control channels without authentication or encryption allow attackers to send malicious feedback signals."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--haptic-security",
+      "created": "2025-04-07T10:10:00.000Z",
+      "name": "Mitigation for Sensory Hijacking",
+      "description": "Authenticate and encrypt all haptic and environmental control signals, monitor abnormal feedback patterns, and limit external device access."
+    }
+  ]
+}

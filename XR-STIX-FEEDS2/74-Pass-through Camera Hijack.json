@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--pass-through-hijacker",
+      "created": "2025-04-07T16:00:00.000Z",
+      "name": "Pass-through Camera Hijack Actor",
+      "description": "Adversaries hijack pass-through cameras to manipulate the user's real-world view and overlay malicious virtual content.",
+      "primary_motivation": "deception / privacy breach",
+      "aliases": [ "Camera Hijackers", "Reality Overlay Attackers" ],
+      "sophistication": "advanced",
+      "confidence": 92
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--pass-through-camera-hijack",
+      "created": "2025-04-07T16:05:00.000Z",
+      "name": "Pass-through Camera Hijack",
+      "description": "Intercepting or altering real-world video feed to inject malicious or misleading virtual elements in mixed-reality experiences."
+    },
+    {
+      "type": "target",
+      "id": "target--pass-through-camera",
+      "created": "2025-04-07T16:06:00.000Z",
+      "assets": [ "Pass-through camera module", "Rendering pipeline", "XR display engine" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--camera-feed-exposure",
+      "created": "2025-04-07T16:07:00.000Z",
+      "name": "Unsecured Camera Feed",
+      "description": "Pass-through feeds without authentication or encryption are susceptible to hijacking and malicious overlays."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--camera-feed-security",
+      "created": "2025-04-07T16:10:00.000Z",
+      "name": "Mitigation for Pass-through Camera Hijack",
+      "description": "Encrypt camera streams, authenticate access, and monitor for unexpected overlays or feed manipulation."
+    }
+  ]
+}

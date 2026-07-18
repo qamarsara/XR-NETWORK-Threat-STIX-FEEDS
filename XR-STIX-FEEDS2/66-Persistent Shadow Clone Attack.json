@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--shadow-clone-attackers",
+      "created": "2025-04-05T12:00:00.000Z",
+      "name": "Persistent Shadow Clone Operators",
+      "primary_motivation": "impersonation",
+      "aliases": [ "Ghost Avatar Forgers", "Identity Duplication Units" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--persistent-shadow-clone",
+      "created": "2025-04-05T12:05:00.000Z",
+      "name": "Persistent Shadow Clone Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--avatar-identity-presence",
+      "created": "2025-04-05T12:06:00.000Z",
+      "assets": [
+        "Avatar identity models",
+        "Presence replication engines",
+        "Behavioral mapping modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-avatar-authentication",
+      "created": "2025-04-05T12:07:00.000Z",
+      "name": "Weak Avatar Authentication"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--duplicate-behavior-signatures",
+      "created": "2025-04-05T12:08:00.000Z",
+      "name": "Duplicate Behavior Signatures",
+      "pattern": "[x-avatar:motion_signature MATCHES .*(duplicated|mirrored).*]",
+      "valid_from": "2025-04-05T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--multi-factor-avatar-validation",
+      "created": "2025-04-05T12:10:00.000Z",
+      "name": "Multi-Factor Avatar Validation"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--identity-spoofing-avatar-abuse",
+      "impact": "Identity spoofing, avatar abuse, unauthorized digital actions"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--identity-duplication-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--behavioral-anomaly-mapping",
+      "created": "2025-04-05T12:12:00.000Z",
+      "name": "Behavioral Anomaly Mapping"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--neuro-latency-manipulators",
+      "created": "2025-04-05T12:00:00.000Z",
+      "name": "Neuro-Latency Manipulators",
+      "description": "Adversaries exploiting neural synchronization gaps between user perception and XR processing latency.",
+      "primary_motivation": "manipulation",
+      "aliases": [ "Cognitive Lag Attackers", "Neuro-Desync Actors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--neuro-latency-drift",
+      "created": "2025-04-05T12:05:00.000Z",
+      "name": "Neuro-Latency Drift Attack",
+      "description": "An attack that manipulates neural feedback timing to distort user perception inside XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--sensory-feedback-loop-engines",
+      "created": "2025-04-05T12:06:00.000Z",
+      "assets": [
+        "Neural feedback modules",
+        "XR input-response loops",
+        "Sensor fusion processors"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--temporal-desync-gaps",
+      "created": "2025-04-05T12:07:00.000Z",
+      "name": "Temporal Desync Gaps",
+      "description": "Weaknesses in latency compensation mechanisms allow drifting delays to influence perception."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--irregular-sensory-latency-patterns",
+      "created": "2025-04-05T12:08:00.000Z",
+      "name": "Indicators of Neuro-Latency Drift",
+      "description": "Inconsistent sensory response timing or unexplained delay spikes.",
+      "pattern": "[x-sensory:response_delay > 25 AND x-feedback:sync_state = 'unstable']",
+      "valid_from": "2025-04-05T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--latency-stabilization",
+      "created": "2025-04-05T12:10:00.000Z",
+      "name": "Mitigation for Neuro-Latency Drift",
+      "description": "Apply real-time latency equalization and neural sync recalibration to ensure stable sensory timing."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--perception-distortion-cognitive-load",
+      "impact": "Perception distortion, cognitive overload",
+      "description": "Latency drift can distort environment perception and induce cognitive stress."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--latency-drift-research",
+      "source_name": "Historical Context",
+      "description": "Early XR research shows perception heavily depends on stable neural-latency synchronization."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--latency-fluctuation-monitoring",
+      "created": "2025-04-05T12:12:00.000Z",
+      "name": "Detection of Neuro-Latency Drift",
+      "description": "Monitor sensory timing consistency and detect abnormal fluctuation patterns."
+    }
+  ]
+}

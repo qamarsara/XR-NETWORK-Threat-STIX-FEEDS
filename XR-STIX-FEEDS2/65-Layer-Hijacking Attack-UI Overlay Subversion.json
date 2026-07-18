@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--ui-layer-hijackers",
+      "created": "2025-04-05T13:00:00.000Z",
+      "name": "Layer-Hijacking UI Subversion Actors",
+      "primary_motivation": "manipulation",
+      "aliases": [ "UI Overlay Attackers", "Interface Subverters" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--layer-hijacking-overlay-subversion",
+      "created": "2025-04-05T13:05:00.000Z",
+      "name": "Layer-Hijacking Attack (UI Overlay Subversion)"
+    },
+    {
+      "type": "target",
+      "id": "target--xr-ui-interface-layers",
+      "created": "2025-04-05T13:06:00.000Z",
+      "assets": [
+        "UI overlay layers",
+        "HUD rendering surfaces",
+        "Interaction panels"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-ui-layer-stack",
+      "created": "2025-04-05T13:07:00.000Z",
+      "name": "Unprotected UI Layer Stack"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unauthorized-ui-overlay",
+      "created": "2025-04-05T13:08:00.000Z",
+      "name": "Unauthorized UI Overlay Injection",
+      "pattern": "[x-ui:layer_origin != 'system' AND x-ui:opacity > 0.1]",
+      "valid_from": "2025-04-05T13:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--secure-ui-layer-verification",
+      "created": "2025-04-05T13:10:00.000Z",
+      "name": "Secure UI Layer Verification Controls"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--ui-manipulation-user-misdirection",
+      "impact": "UI manipulation, user misdirection, command spoofing"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--ui-overlay-attack-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--overlay-integrity-scanning",
+      "created": "2025-04-05T13:12:00.000Z",
+      "name": "Overlay Integrity Scanning"
+    }
+  ]
+}

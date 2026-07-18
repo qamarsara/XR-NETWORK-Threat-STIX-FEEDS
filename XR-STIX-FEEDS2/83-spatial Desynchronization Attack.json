@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-desync",
+      "created": "2025-04-06T10:00:00.000Z",
+      "name": "Spatial Desynchronization Actor",
+      "description": "Attackers desynchronize spatial mapping and shared coordinates across users, causing misalignment between virtual and physical objects.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Reality Drift Manipulators", "Spatial Desync Operators" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--spatial-desync",
+      "created": "2025-04-06T10:05:00.000Z",
+      "name": "Spatial Coordinate Desynchronization",
+      "description": "An attack pattern where adversaries manipulate shared spatial anchors, causing users to see misaligned objects or avatars in collaborative XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--shared-spatial-mapping",
+      "created": "2025-04-06T10:06:00.000Z",
+      "assets": [ "Shared spatial anchors", "Multi-user coordinate systems", "Collaborative XR scenes" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--insecure-anchor-sync",
+      "created": "2025-04-06T10:07:00.000Z",
+      "name": "Insecure Spatial Anchor Synchronization",
+      "description": "Weak cryptographic binding of shared spatial anchors allows attackers to insert manipulated coordinate frames."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--anchor-authentication",
+      "created": "2025-04-06T10:10:00.000Z",
+      "name": "Mitigation for Spatial Desync Attacks",
+      "description": "Cryptographically verify spatial anchors, enforce consistency checks, and ensure multi-user map alignment integrity."
+    }
+  ]
+}

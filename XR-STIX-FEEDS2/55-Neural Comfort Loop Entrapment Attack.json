@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--neural-comfort-loop-injector",
+      "created": "2025-04-10T10:00:00.000Z",
+      "name": "Adaptive Neuro-Manipulation Adversaries",
+      "description": "Threat actors manipulating XR comfort algorithms to influence user perception, suppress motion-discomfort signals, and reduce situational awareness.",
+      "primary_motivation": "influence",
+      "aliases": [ "Neuro-Loop Exploiters", "Adaptive Feedback Manipulators" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--neural-comfort-loop-entrapment",
+      "created": "2025-04-10T10:05:00.000Z",
+      "name": "Neural Comfort Loop Entrapment Attack",
+      "description": "An attack pattern where adversaries exploit XR comfort algorithms to trap users in artificially soothing immersive states, reducing critical awareness."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-comfort-systems",
+      "created": "2025-04-10T10:06:00.000Z",
+      "assets": [
+        "Adaptive comfort algorithms",
+        "Motion sickness reduction modules",
+        "Neuro-feedback comfort loops"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unprotected-comfort-algorithms",
+      "created": "2025-04-10T10:07:00.000Z",
+      "name": "Unprotected Adaptive Comfort Algorithms",
+      "description": "Weaknesses in neuro-adaptive comfort systems that allow attackers to inject manipulated telemetry and influence user perception."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--comfort-loop-anomalies",
+      "created": "2025-04-10T10:08:00.000Z",
+      "name": "Indicators of Neural Comfort Manipulation",
+      "description": "Unusual stabilization of comfort metrics, prolonged comfort loop activation, and suppressed discomfort signals.",
+      "pattern": "[x-comfort-module:stabilization_time > 300 AND x-telemetry:discomfort_signal = 'suppressed']",
+      "valid_from": "2025-04-10T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--comfort-loop-hardening",
+      "created": "2025-04-10T10:10:00.000Z",
+      "name": "Mitigation for Neural Comfort Loop Entrapment",
+      "description": "Enforce validation of telemetry inputs, implement tamper-resistant comfort algorithm logic, and monitor neuro-adaptive feedback loops for suspicious stabilization."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--reduced-awareness-emotional-influence",
+      "impact": "Situational awareness degradation, emotional manipulation, susceptibility to persuasion",
+      "description": "Assessment of potential impacts including reduced vigilance, impaired judgment, and increased vulnerability to influence attacks."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--neuro-adaptive-feedback-history",
+      "source_name": "Historical Context",
+      "description": "Previous observations of manipulation attempts targeting neuro-adaptive comfort systems in immersive XR environments."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--comfort-loop-monitoring",
+      "created": "2025-04-10T10:12:00.000Z",
+      "name": "Detection Mechanisms for Comfort Loop Exploitation",
+      "description": "Monitor comfort-loop activation frequency, detect abnormal suppression of discomfort signals, and validate integrity of neuro-feedback telemetry."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--neural-echo-forgers",
+      "created": "2025-04-05T12:40:00.000Z",
+      "name": "Neural Echo Forgers",
+      "description": "Threat actors injecting synthetic micro-movements into avatar output channels.",
+      "primary_motivation": "deception",
+      "aliases": [ "Neuro-Mimic Actors", "Avatar Echo Injectors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--neural-echo-injection",
+      "created": "2025-04-05T12:42:00.000Z",
+      "name": "Avatar Neural-Echo Injection",
+      "description": "Injection of fake neural patterns into avatar animation pipelines to mimic intent or emotion."
+    },
+    {
+      "type": "target",
+      "id": "target--avatar-behavioral-channels",
+      "created": "2025-04-05T12:44:00.000Z",
+      "assets": [
+        "Avatar micro-expressions",
+        "Neural-input animation layers",
+        "Behavioral prediction systems"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unsanitized-neural-microinput",
+      "created": "2025-04-05T12:46:00.000Z",
+      "name": "Unsanitized Neural Micro-Input Streams",
+      "description": "Weak filtering of neural micro-signals enables injected patterns."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--avatar-expression-inconsistency",
+      "created": "2025-04-05T12:47:00.000Z",
+      "name": "Indicators of Neural-Echo Injection",
+      "description": "Avatar micro-expressions do not match user movement.",
+      "pattern": "[x-avatar:microexpression != x-user:expected_state]",
+      "valid_from": "2025-04-05T12:47:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--neural-stream-validation",
+      "created": "2025-04-05T12:48:00.000Z",
+      "name": "Mitigation for Neural-Echo Injection",
+      "description": "Use input attestation and neural-signal integrity checks."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--identity-deception",
+      "impact": "Identity deception, behavior falsification",
+      "description": "Injected expressions can misrepresent intent."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--avatar-signal-research",
+      "source_name": "Historical Context",
+      "description": "Avatar behavior research shows susceptibility to micro-signal interference."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--neural-signature-diff-check",
+      "created": "2025-04-05T12:50:00.000Z",
+      "name": "Detection of Neural-Echo Injection",
+      "description": "Compare neural input signatures with avatar output signatures."
+    }
+  ]
+}

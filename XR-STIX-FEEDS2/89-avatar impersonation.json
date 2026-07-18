@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--avatar-impersonators",
+      "created": "2025-11-18T10:00:00.000Z",
+      "name": "Avatar Impersonators",
+      "description": "Attackers impersonate other users' avatars to manipulate, harass, or steal sensitive information in XR environments.",
+      "primary_motivation": "espionage and social engineering",
+      "aliases": [ "Identity Thieves", "Avatar Spoofers" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--avatar-identity-theft",
+      "created": "2025-11-18T10:05:00.000Z",
+      "name": "Avatar Identity Theft",
+      "description": "Adversaries create avatars mimicking legitimate users to gain trust and exploit social interactions for malicious purposes."
+    },
+    {
+      "type": "target",
+      "id": "target--user-profiles-and-social-interactions",
+      "created": "2025-11-18T10:06:00.000Z",
+      "assets": [
+        "User profiles",
+        "Social interactions",
+        "Virtual identity"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--lack-avatar-verification",
+      "created": "2025-11-18T10:07:00.000Z",
+      "name": "Lack of Avatar Verification Mechanisms",
+      "description": "Absence of secure verification mechanisms allowing attackers to impersonate legitimate users’ avatars."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--suspicious-avatar-behavior",
+      "created": "2025-11-18T10:08:00.000Z",
+      "name": "Indicators of Avatar Impersonation",
+      "description": "Unusual login patterns, duplicate avatar appearance, and sudden changes in user behavior.",
+      "pattern": "[x-avatar:duplicate_detected = true OR x-avatar:login_location_anomaly = true]",
+      "valid_from": "2025-11-18T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--avatar-verification",
+      "created": "2025-11-18T10:30:00.000Z",
+      "name": "Mitigation for Avatar Impersonation",
+      "description": "Implement avatar verification mechanisms, enforce multi-factor authentication, and monitor unusual behavior for potential avatar spoofing."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--identity-theft-and-social-engineering",
+      "impact": "Identity theft, loss of user trust, social engineering exploitation",
+      "description": "Assessment of potential impact from avatar impersonation including social manipulation and sensitive information disclosure."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--avatar-impersonation-history",
+      "source_name": "Historical Context",
+      "description": "Recent cases of avatar impersonation in virtual worlds leading to social engineering attacks."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--avatar-behavior-monitoring",
+      "created": "2025-11-18T10:35:00.000Z",
+      "name": "Detection Mechanism for Avatar Impersonation",
+      "description": "Monitor avatar login patterns, virtual interactions, and behavior anomalies to detect impersonation attempts."
+    }
+  ]
+}

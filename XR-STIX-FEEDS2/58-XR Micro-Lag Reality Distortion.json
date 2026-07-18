@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-micro-lag-distortion",
+      "created": "2025-04-04T15:00:00.000Z",
+      "name": "Latency Manipulators (XR Micro-Lag Attacks)",
+      "description": "Adversaries who subtly manipulate frame timing, motion-to-photon latency, or network synchronization to distort user perception in immersive XR environments.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Lag Injectors", "Temporal Desync Operators" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-micro-lag-reality-distortion",
+      "created": "2025-04-04T15:05:00.000Z",
+      "name": "XR Micro-Lag Reality Distortion",
+      "description": "An attack pattern where adversaries introduce imperceptible but cumulative micro-latency variations causing misalignment of visual, spatial, or motion perception in XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-rendering-and-tracking-systems",
+      "created": "2025-04-04T15:06:00.000Z",
+      "assets": [
+        "XR rendering pipelines",
+        "Motion tracking modules",
+        "Network synchronization systems"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--inconsistent-frame-timing",
+      "created": "2025-04-04T15:07:00.000Z",
+      "name": "Inconsistent Frame Timing and Unprotected Latency Channels",
+      "description": "Weaknesses in frame timing regulation, motion prediction algorithms, and latency channels that allow adversaries to introduce micro-lags without detection."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--temporal-desync-anomalies",
+      "created": "2025-04-04T15:08:00.000Z",
+      "name": "Indicators of Micro-Lag Distortion",
+      "description": "Detection signs include fluctuating frame pacing, inconsistent motion prediction behavior, and abnormal motion-to-photon latency spikes.",
+      "pattern": "[x-render:frame_variance > 5 OR x-latency:mtp_latency > 25]",
+      "valid_from": "2025-04-04T15:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--latency-normalization",
+      "created": "2025-04-04T15:10:00.000Z",
+      "name": "Mitigation for XR Micro-Lag Distortion",
+      "description": "Deploy latency normalization, authoritative timing beacons, and prediction-validation models to detect, isolate, and correct micro-lag injections."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--perception-distortion-cognitive-fatigue",
+      "impact": "Perceptual distortion, motion sickness, cognitive overload",
+      "description": "Micro-lag distortions can cause persistent discomfort, spatial confusion, and degraded user experience in XR systems."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--latency-manipulation-history",
+      "source_name": "Historical Context",
+      "description": "Documented incidents where micro-lag injections caused XR desync, motion prediction failure, or partial rendering inconsistencies."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--latency-monitoring-profiling",
+      "created": "2025-04-04T15:12:00.000Z",
+      "name": "Detection Mechanisms for Micro-Lag Distortion",
+      "description": "Monitor rendering metrics, motion-to-photon latency stability, and runtime prediction variances to detect unauthorized timing manipulation."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-acoustics-deception",
+      "created": "2025-04-06T13:00:00.000Z",
+      "name": "Spatial Acoustics Deception Actors",
+      "primary_motivation": "manipulation",
+      "aliases": [ "Acoustic Spoofing Units", "Spatial Sound Attackers" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--virtual-spatial-acoustics-deception",
+      "created": "2025-04-06T13:05:00.000Z",
+      "name": "Virtual Spatial Acoustics Deception"
+    },
+    {
+      "type": "target",
+      "id": "target--xr-spatial-audio-engines",
+      "created": "2025-04-06T13:06:00.000Z",
+      "assets": [
+        "Spatial audio systems",
+        "Sound localization modules",
+        "Environmental acoustics models"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unverified-spatial-audio-sources",
+      "created": "2025-04-06T13:07:00.000Z",
+      "name": "Unverified Spatial Audio Sources"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--audio-source-inconsistency",
+      "created": "2025-04-06T13:08:00.000Z",
+      "name": "Inconsistent Spatial Audio Sources",
+      "pattern": "[x-audio:direction != x-audio:expected_direction]",
+      "valid_from": "2025-04-06T13:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--source-authenticated-audio",
+      "created": "2025-04-06T13:10:00.000Z",
+      "name": "Source-Authenticated Audio Validation"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--audio-misdirection-confusion",
+      "impact": "Sound misdirection, confusion, environmental perception errors"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--acoustic-attack-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--spatial-audio-consistency-checking",
+      "created": "2025-04-06T13:12:00.000Z",
+      "name": "Spatial Audio Consistency Checking"
+    }
+  ]
+}

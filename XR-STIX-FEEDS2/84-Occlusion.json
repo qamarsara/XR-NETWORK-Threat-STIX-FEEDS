@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--occlusion-injector",
+      "created": "2025-04-05T13:00:00.000Z",
+      "name": "Occlusion Injection Actor",
+      "description": "Attackers inject false occlusion layers to hide objects, avatars, or environmental hazards from the user.",
+      "primary_motivation": "deception",
+      "aliases": [ "Blindspot Creators", "Visual Obfuscation Actors" ],
+      "sophistication": "intermediate",
+      "confidence": 80
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--occlusion-layer-manipulation",
+      "created": "2025-04-05T13:05:00.000Z",
+      "name": "Occlusion Layer Injection",
+      "description": "Adversaries add fake depth/occlusion surfaces to hide important virtual or real-world objects such as avatars, warnings, obstacles, or threats."
+    },
+    {
+      "type": "target",
+      "id": "target--depth-perception",
+      "created": "2025-04-05T13:06:00.000Z",
+      "assets": [ "Depth perception", "XR occlusion system", "Real-world hazard detection" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unverified-depth-data",
+      "created": "2025-04-05T13:07:00.000Z",
+      "name": "Unverified Depth & Object Layers",
+      "description": "Depth and occlusion systems do not authenticate their source, allowing malicious virtual objects to obscure real hazards."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--depth-authentication",
+      "created": "2025-04-05T13:10:00.000Z",
+      "name": "Mitigation for Occlusion Attacks",
+      "description": "Authenticate virtual layers, cross-check occlusions using multi-sensor fusion, and prevent untrusted applications from injecting depth masks."
+    }
+  ]
+}

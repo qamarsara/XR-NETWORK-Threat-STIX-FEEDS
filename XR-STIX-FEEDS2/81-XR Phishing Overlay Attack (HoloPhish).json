@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--holophish",
+      "created": "2025-04-06T14:00:00.000Z",
+      "name": "HoloPhish Campaign Actor",
+      "description": "Attackers deploy deceptive holographic overlays inside XR environments to steal credentials or impersonate system notifications.",
+      "primary_motivation": "credential theft",
+      "aliases": [ "XR Phishers", "HoloOverlay Exploiters" ],
+      "sophistication": "intermediate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-overlay-phishing",
+      "created": "2025-04-06T14:05:00.000Z",
+      "name": "XR Overlay Phishing (HoloPhish)",
+      "description": "Attackers inject holographic interface elements mimicking trusted UI components to trick users into providing sensitive information."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-ui-layer",
+      "created": "2025-04-06T14:06:00.000Z",
+      "assets": [ "UI overlays", "Authentication prompts", "System notifications" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--untrusted-ui-injection",
+      "created": "2025-04-06T14:07:00.000Z",
+      "name": "Untrusted UI Layer Injection",
+      "description": "XR systems that fail to authenticate UI elements are vulnerable to overlay spoofing attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--trusted-ui-verification",
+      "created": "2025-04-06T14:10:00.000Z",
+      "name": "Mitigation for XR Phishing Overlay Attacks",
+      "description": "Authenticate UI origin, enforce transparency rules for overlays, and implement anti-spoof UI boundaries."
+    }
+  ]
+}

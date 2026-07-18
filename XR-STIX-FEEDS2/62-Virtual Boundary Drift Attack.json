@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--virtual-boundary-drift",
+      "created": "2025-04-06T10:00:00.000Z",
+      "name": "Virtual Boundary Drift Operators",
+      "primary_motivation": "sabotage",
+      "aliases": [ "Spatial Boundary Shifters", "Guardian Manipulators" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--virtual-boundary-drift",
+      "created": "2025-04-06T10:05:00.000Z",
+      "name": "Virtual Boundary Drift Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--xr-guardian-boundary-systems",
+      "created": "2025-04-06T10:06:00.000Z",
+      "assets": [
+        "Guardian boundaries",
+        "Physical safety perimeter models",
+        "Spatial safety mapping engines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--inaccurate-boundary-calibration",
+      "created": "2025-04-06T10:07:00.000Z",
+      "name": "Inaccurate Virtual Boundary Calibration"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-boundary-shift",
+      "created": "2025-04-06T10:08:00.000Z",
+      "name": "Unexpected Boundary Shift",
+      "pattern": "[x-boundary:shift_distance > 0.5 AND x-boundary:source != 'system']",
+      "valid_from": "2025-04-06T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--boundary-authentication",
+      "created": "2025-04-06T10:10:00.000Z",
+      "name": "Boundary Authentication and Locking"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--physical-risk-boundary-failure",
+      "impact": "Physical harm risk, user disorientation, safety perimeter compromise"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--boundary-manipulation-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--boundary-change-monitoring",
+      "created": "2025-04-06T10:12:00.000Z",
+      "name": "Boundary Change Monitoring Sensors"
+    }
+  ]
+}

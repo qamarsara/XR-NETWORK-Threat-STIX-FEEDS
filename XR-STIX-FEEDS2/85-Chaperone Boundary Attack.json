@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--chaperone-boundary-manipulator",
+      "created": "2025-04-05T12:00:00.000Z",
+      "name": "Boundary Manipulation Actor (Chaperone Attack)",
+      "description": "Attackers modify the XR safety boundary (chaperone/guardian system) to mislead users into nearby hazards or restricted zones.",
+      "primary_motivation": "physical harm",
+      "aliases": [ "Guardian Spoofers", "Boundary Tamperers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--boundary-spoofing",
+      "created": "2025-04-05T12:05:00.000Z",
+      "name": "Chaperone Boundary Spoofing",
+      "description": "Attackers spoof or remove safety boundaries, causing users to unknowingly approach walls, objects, or unsafe areas in the real environment."
+    },
+    {
+      "type": "target",
+      "id": "target--physical-safety-systems",
+      "created": "2025-04-05T12:06:00.000Z",
+      "assets": [ "Guardian boundaries", "Room-scale safety grid", "XR collision alerts" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--insecure-boundary-calibration",
+      "created": "2025-04-05T12:07:00.000Z",
+      "name": "Insecure Boundary Calibration",
+      "description": "Weak access control or unprotected calibration pipelines allow attackers to modify or disable XR guardian systems."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--boundary-authentication",
+      "created": "2025-04-05T12:10:00.000Z",
+      "name": "Mitigation for Chaperone Boundary Attacks",
+      "description": "Implement cryptographic signing for boundary maps, mandatory user confirmation for recalibration, and real-world obstacle detection using depth sensors."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-poisoner",
+      "created": "2025-04-07T14:00:00.000Z",
+      "name": "Spatial Persistence Poisoning Actor",
+      "description": "Adversaries inject persistent malicious virtual objects into XR spaces to interfere with user experience or navigation.",
+      "primary_motivation": "disruption / sabotage",
+      "aliases": [ "Spatial Poisoners", "XR Space Manipulators" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--spatial-persistence-poisoning",
+      "created": "2025-04-07T14:05:00.000Z",
+      "name": "Spatial Persistence Poisoning",
+      "description": "Insertion of virtual objects with abnormal persistence, misleading or obstructing user actions across sessions."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-spatial-mapping",
+      "created": "2025-04-07T14:06:00.000Z",
+      "assets": [ "Spatial mapping engine", "Persistent object database", "XR rendering pipeline" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unvalidated-persistent-objects",
+      "created": "2025-04-07T14:07:00.000Z",
+      "name": "Unvalidated Persistent Objects",
+      "description": "XR systems that allow unverified objects to persist in shared spaces are vulnerable to poisoning attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--spatial-validation",
+      "created": "2025-04-07T14:10:00.000Z",
+      "name": "Mitigation for Spatial Persistence Poisoning",
+      "description": "Validate persistence of virtual objects, restrict unauthorized insertions, and monitor for abnormal object behavior."
+    }
+  ]
+}

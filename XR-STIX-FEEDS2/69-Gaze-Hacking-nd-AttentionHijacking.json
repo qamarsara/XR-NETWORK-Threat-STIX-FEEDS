@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--gaze-hacking",
+      "created": "2025-04-04T16:40:00.000Z",
+      "name": "Gaze Manipulation Attackers",
+      "description": "Threat actors manipulating or hijacking user gaze data.",
+      "primary_motivation": "surveillance",
+      "aliases": [ "Gaze Hackers", "Attention Hijackers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--gaze-hacking",
+      "created": "2025-04-04T16:42:00.000Z",
+      "name": "Gaze-Hacking & Attention Hijacking",
+      "description": "Manipulating gaze inputs or redirecting user attention."
+    },
+    {
+      "type": "target",
+      "id": "target--eye-tracking-systems",
+      "created": "2025-04-04T16:43:00.000Z",
+      "assets": [
+        "Eye-tracking modules",
+        "Gaze-based interaction systems",
+        "Attention-mapping engines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--insecure-gaze-streams",
+      "created": "2025-04-04T16:44:00.000Z",
+      "name": "Insecure Gaze Data Streams",
+      "description": "Lack of integrity validation on gaze tracking feeds."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--gaze-hacking-patterns",
+      "created": "2025-04-04T16:45:00.000Z",
+      "name": "Indicators of Gaze-Hacking",
+      "description": "Abnormal gaze jumps or forced directional shifts.",
+      "pattern": "[x-gaze:forced-shift = true OR x-attention:vector != expected]",
+      "valid_from": "2025-04-04T16:45:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--gaze-integrity-checks",
+      "created": "2025-04-04T16:47:00.000Z",
+      "name": "Mitigation for Gaze-Hacking",
+      "description": "Apply secure gaze-data integrity and anomaly detection."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--attention-manipulation",
+      "impact": "Attention manipulation, interaction hijacking, privacy leakage",
+      "description": "Assessment of gaze manipulation impacts."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--gaze-hacking-history",
+      "source_name": "Historical Context",
+      "description": "Past experiments revealing gaze-based system weaknesses."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--gaze-anomaly-detection",
+      "created": "2025-04-04T16:49:00.000Z",
+      "name": "Detection Mechanisms for Gaze-Hacking",
+      "description": "Monitor gaze-vector deviations and force-aligned eye movement patterns."
+    }
+  ]
+}

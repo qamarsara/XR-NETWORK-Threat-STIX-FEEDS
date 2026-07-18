@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-spoofers",
+      "created": "2025-11-18T11:00:00.000Z",
+      "name": "Spatial Spoofers",
+      "description": "Attackers manipulate spatial positioning in XR environments to mislead users or gain unfair advantage.",
+      "primary_motivation": "disruption and theft",
+      "aliases": [ "Location Manipulators", "XR Position Hackers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-location-manipulation",
+      "created": "2025-11-18T11:05:00.000Z",
+      "name": "XR Location Manipulation",
+      "description": "Attackers falsify spatial data to cause disorientation, gain access to restricted virtual areas, or spoof other players' positions."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-environment-spatial-data",
+      "created": "2025-11-18T11:06:00.000Z",
+      "assets": [
+        "XR environment",
+        "Spatial coordinates",
+        "Positioning data"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--insufficient-location-verification",
+      "created": "2025-11-18T11:07:00.000Z",
+      "name": "Insufficient Location Verification",
+      "description": "Lack of mechanisms to authenticate or verify spatial data within XR platforms."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-position-changes",
+      "created": "2025-11-18T11:08:00.000Z",
+      "name": "Indicators of Spatial Spoofing",
+      "description": "Rapid or unexpected changes in user positions, collisions in virtual space, or impossible movement patterns.",
+      "pattern": "[x-xr:position_change_speed > 5m/s OR x-xr:collision_with_virtual_object = true]",
+      "valid_from": "2025-11-18T11:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--spatial-validation",
+      "created": "2025-11-18T11:30:00.000Z",
+      "name": "Mitigation for Spatial Spoofing",
+      "description": "Use secure spatial verification algorithms, validate XR positional data, and flag unusual movement patterns to prevent manipulation."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--disorientation-and-access-breach",
+      "impact": "User disorientation, unfair game/experience advantage, access breach",
+      "description": "Assessment of potential impacts from spatial spoofing including manipulation of XR experiences and virtual asset theft."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--spatial-spoofing-history",
+      "source_name": "Historical Context",
+      "description": "Documented cases of spatial spoofing in XR gaming and collaborative virtual environments."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--spatial-anomaly-monitoring",
+      "created": "2025-11-18T11:35:00.000Z",
+      "name": "Detection Mechanisms for Spatial Spoofing",
+      "description": "Monitor position data, detect rapid/unrealistic movements, and correlate multiple users' positions for anomaly detection."
+    }
+  ]
+}

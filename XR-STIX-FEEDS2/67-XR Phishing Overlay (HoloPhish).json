@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-phishing-overlay",
+      "created": "2025-04-04T17:20:00.000Z",
+      "name": "XR Phishing Operators",
+      "description": "Threat actors deploying phishing overlays inside immersive environments.",
+      "primary_motivation": "credential-theft",
+      "aliases": ["HoloPhish Actors", "Immersive Phishers"],
+      "sophistication": "moderate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-phishing-overlay",
+      "created": "2025-04-04T17:22:00.000Z",
+      "name": "XR Phishing Overlay (HoloPhish)",
+      "description": "Injecting fake holographic UI or prompts to deceive users."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-ui-systems",
+      "created": "2025-04-04T17:23:00.000Z",
+      "assets": [
+        "Immersive UI layers",
+        "Holographic interaction panels",
+        "User credential interfaces"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unverified-ui-overlays",
+      "created": "2025-04-04T17:24:00.000Z",
+      "name": "Unverified UI Overlay Mechanisms",
+      "description": "Lack of authentication for injected XR UI layers."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--xr-phishing-patterns",
+      "created": "2025-04-04T17:25:00.000Z",
+      "name": "Indicators of XR Phishing Overlays",
+      "description": "Unauthorized UI overlays or mismatched panel origins.",
+      "pattern": "[x-ui:source != trusted OR x-panel:auth = 'unknown']",
+      "valid_from": "2025-04-04T17:25:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--ui-authentication",
+      "created": "2025-04-04T17:27:00.000Z",
+      "name": "Mitigation for XR Phishing Overlays",
+      "description": "Authenticate all holographic UI sources and user prompts."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--credential-theft-deception",
+      "impact": "Credential theft, user deception, unauthorized access",
+      "description": "Assessment of phishing overlay impacts."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--xr-phishing-history",
+      "source_name": "Historical Context",
+      "description": "Documented XR phishing attempts and UI spoofing incidents."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--overlay-monitoring",
+      "created": "2025-04-04T17:29:00.000Z",
+      "name": "Detection Mechanisms for XR Phishing Overlays",
+      "description": "Monitor UI overlay origins and unexpected interface injections."
+    }
+  ]
+}

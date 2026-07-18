@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--perspective-distorter",
+      "created": "2025-04-07T11:00:00.000Z",
+      "name": "Perspective Distortion Actor",
+      "description": "Adversaries manipulate virtual camera parameters to distort user perception and navigation in XR.",
+      "primary_motivation": "disorientation",
+      "aliases": [ "Vision Manipulators", "XR Perspective Attackers" ],
+      "sophistication": "advanced",
+      "confidence": 88
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--perspective-distortion",
+      "created": "2025-04-07T11:05:00.000Z",
+      "name": "Perspective Distortion",
+      "description": "Attackers modify camera projection, scaling, or depth cues to make objects appear closer, farther, or in different spatial relationships than reality."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-camera-system",
+      "created": "2025-04-07T11:06:00.000Z",
+      "assets": [ "XR camera", "Rendering pipeline", "Depth-mapping modules" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unvalidated-camera-feed",
+      "created": "2025-04-07T11:07:00.000Z",
+      "name": "Unvalidated Camera Feed Manipulation",
+      "description": "Rendering systems that do not validate camera or projection parameters are vulnerable to perspective distortion attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--camera-validation",
+      "created": "2025-04-07T11:10:00.000Z",
+      "name": "Mitigation for Perspective Distortion",
+      "description": "Validate camera parameters, enforce rendering integrity, and implement anomaly detection for projection inconsistencies."
+    }
+  ]
+}

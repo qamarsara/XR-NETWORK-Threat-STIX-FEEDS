@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--virtual-object-poisoning",
+      "created": "2025-04-04T17:00:00.000Z",
+      "name": "Object Injection Attackers",
+      "description": "Threat actors inserting or modifying virtual objects maliciously.",
+      "primary_motivation": "manipulation",
+      "aliases": [ "Object Spoofers", "Asset Poisoners" ],
+      "sophistication": "intermediate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--virtual-object-poisoning",
+      "created": "2025-04-04T17:02:00.000Z",
+      "name": "Virtual Object Poisoning",
+      "description": "Injecting tampered or malicious virtual objects into XR worlds."
+    },
+    {
+      "type": "target",
+      "id": "target--virtual-object-pipelines",
+      "created": "2025-04-04T17:03:00.000Z",
+      "assets": [
+        "3D asset pipelines",
+        "Shared world objects",
+        "Object synchronization systems"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unvalidated-object-sources",
+      "created": "2025-04-04T17:04:00.000Z",
+      "name": "Unvalidated Object Sources",
+      "description": "Lack of verification for added or modified virtual objects."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--object-poisoning-patterns",
+      "created": "2025-04-04T17:05:00.000Z",
+      "name": "Indicators of Object Poisoning",
+      "description": "Unexpected or mismatching object identifiers.",
+      "pattern": "[x-object:id-mismatch = true OR x-asset:integrity = 'tampered']",
+      "valid_from": "2025-04-04T17:05:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--object-validation",
+      "created": "2025-04-04T17:07:00.000Z",
+      "name": "Mitigation for Object Poisoning",
+      "description": "Apply strict asset validation and tamper-detection mechanisms."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--misguidance-manipulation",
+      "impact": "User misguidance, manipulated environments, trust erosion",
+      "description": "Assessment of object poisoning impacts."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--object-poisoning-history",
+      "source_name": "Historical Context",
+      "description": "Earlier incidents of virtual asset injection issues."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--object-integrity-monitoring",
+      "created": "2025-04-04T17:09:00.000Z",
+      "name": "Detection Mechanisms for Object Poisoning",
+      "description": "Monitor object integrity and unauthorized asset modification."
+    }
+  ]
+}

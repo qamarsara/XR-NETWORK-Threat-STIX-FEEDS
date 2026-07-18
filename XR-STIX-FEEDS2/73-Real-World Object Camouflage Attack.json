@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--real-world-camouflage",
+      "created": "2025-04-07T17:00:00.000Z",
+      "name": "Real-World Object Camouflage Actor",
+      "description": "Adversaries manipulate real-world objects or textures to interfere with XR device perception and recognition.",
+      "primary_motivation": "deception / safety compromise",
+      "aliases": [ "Camouflage Attackers", "Reality Manipulators" ],
+      "sophistication": "advanced",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--real-world-object-camouflage",
+      "created": "2025-04-07T17:05:00.000Z",
+      "name": "Real-World Object Camouflage",
+      "description": "Altering real-world object appearance or textures to confuse XR perception algorithms and virtual overlays."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-vision-sensors",
+      "created": "2025-04-07T17:06:00.000Z",
+      "assets": [ "XR cameras", "Depth sensors", "Object recognition modules" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--misinterpreted-object-data",
+      "created": "2025-04-07T17:07:00.000Z",
+      "name": "Misinterpreted Object Data",
+      "description": "Vision sensors without robust recognition and cross-validation are vulnerable to camouflage attacks."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--real-world-obj-security",
+      "created": "2025-04-07T17:10:00.000Z",
+      "name": "Mitigation for Real-World Object Camouflage",
+      "description": "Implement multi-sensor validation, anomaly detection, and robust object recognition to prevent misinterpretation of real-world objects."
+    }
+  ]
+}

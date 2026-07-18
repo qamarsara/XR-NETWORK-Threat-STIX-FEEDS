@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--avatar-shadow",
+      "created": "2025-04-04T16:20:00.000Z",
+      "name": "Avatar Shadow Manipulators",
+      "description": "Threat actors injecting shadow avatars to mimic users.",
+      "primary_motivation": "impersonation",
+      "aliases": [ "Shadow Doppelgangers", "Ghost Avatar Actors" ],
+      "sophistication": "intermediate",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--avatar-shadow",
+      "created": "2025-04-04T16:22:00.000Z",
+      "name": "Avatar Shadow Attack",
+      "description": "Injecting phantom or shadow avatars resembling real users."
+    },
+    {
+      "type": "target",
+      "id": "target--avatar-rendering-engine",
+      "created": "2025-04-04T16:23:00.000Z",
+      "assets": [
+        "Avatar rendering systems",
+        "Identity-linked avatar models",
+        "User presence indicators"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-avatar-authentication",
+      "created": "2025-04-04T16:24:00.000Z",
+      "name": "Weak Avatar Authentication",
+      "description": "Lack of validation between avatar presence and real user session."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--shadow-avatar-detection",
+      "created": "2025-04-04T16:25:00.000Z",
+      "name": "Indicators of Avatar Shadow Attacks",
+      "description": "Duplicate or unlinked avatar session identifiers.",
+      "pattern": "[x-avatar:duplicate = true OR x-presence:unlinked-session = true]",
+      "valid_from": "2025-04-04T16:25:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--avatar-validation",
+      "created": "2025-04-04T16:27:00.000Z",
+      "name": "Mitigation for Avatar Shadow Attack",
+      "description": "Implement robust avatar identity-session binding mechanisms."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--impersonation-confusion",
+      "impact": "Impersonation, confusion, presence spoofing",
+      "description": "Assessment of avatar shadow impacts."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--avatar-shadow-history",
+      "source_name": "Historical Context",
+      "description": "Past issues involving ghost or duplicated avatars."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--avatar-session-monitoring",
+      "created": "2025-04-04T16:29:00.000Z",
+      "name": "Detection Mechanisms for Avatar Shadow",
+      "description": "Monitor synchronization between avatar presence and real user session."
+    }
+  ]
+}

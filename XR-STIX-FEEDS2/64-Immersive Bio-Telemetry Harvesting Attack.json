@@ -1,0 +1,68 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--bio-telemetry-harvesters",
+      "created": "2025-04-05T14:00:00.000Z",
+      "name": "Immersive Bio-Telemetry Harvesting Operators",
+      "primary_motivation": "surveillance",
+      "aliases": [ "Physiological Data Miners", "Bio-Metric Extractors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--immersive-bio-telemetry-harvesting",
+      "created": "2025-04-05T14:05:00.000Z",
+      "name": "Immersive Bio-Telemetry Harvesting Attack"
+    },
+    {
+      "type": "target",
+      "id": "target--bio-sensor-streams",
+      "created": "2025-04-05T14:06:00.000Z",
+      "assets": [
+        "Heart-rate stream",
+        "Gaze-tracking data",
+        "Skin conductivity signals"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unencrypted-bio-streams",
+      "created": "2025-04-05T14:07:00.000Z",
+      "name": "Unencrypted Bio-Telemetry Streams"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-bio-stream-access",
+      "created": "2025-04-05T14:08:00.000Z",
+      "name": "Unexpected Bio Stream Access",
+      "pattern": "[x-bio:stream_request.origin != 'authorized']",
+      "valid_from": "2025-04-05T14:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--bio-stream-encryption",
+      "created": "2025-04-05T14:10:00.000Z",
+      "name": "Bio-Telemetry Encryption & Access Control"
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--physiological-data-leak",
+      "impact": "Physiological data exposure, behavioral profiling, privacy loss"
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--bio-metric-harvest-history",
+      "source_name": "Historical Context"
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--bio-stream-monitoring",
+      "created": "2025-04-05T14:12:00.000Z",
+      "name": "Bio-Stream Access Monitoring"
+    }
+  ]
+}

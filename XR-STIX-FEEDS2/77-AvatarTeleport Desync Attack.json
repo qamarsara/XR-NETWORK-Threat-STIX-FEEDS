@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--avatar-teleport-desync",
+      "created": "2025-04-07T13:00:00.000Z",
+      "name": "Avatar Teleport Desync Actor",
+      "description": "Adversaries exploit avatar position updates to create desynchronization between user actions and avatar movement.",
+      "primary_motivation": "disruption / harassment",
+      "aliases": [ "Desync Exploiters", "Teleport Hackers" ],
+      "sophistication": "advanced",
+      "confidence": 88
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--avatar-teleport-desync",
+      "created": "2025-04-07T13:05:00.000Z",
+      "name": "Avatar Teleport Desynchronization",
+      "description": "Manipulating network updates or teleport commands to make avatars appear in unintended locations, confusing users and breaking immersion."
+    },
+    {
+      "type": "target",
+      "id": "target--avatar-positioning",
+      "created": "2025-04-07T13:06:00.000Z",
+      "assets": [ "Avatar state module", "Networking engine", "Position synchronization service" ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unsynced-avatar-state",
+      "created": "2025-04-07T13:07:00.000Z",
+      "name": "Unsynchronized Avatar State",
+      "description": "Weak or delayed synchronization allows attackers to exploit teleport commands or state updates."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--avatar-sync-security",
+      "created": "2025-04-07T13:10:00.000Z",
+      "name": "Mitigation for Avatar Teleport Desync",
+      "description": "Enforce secure and validated state updates, implement anti-lag desync checks, and monitor abnormal teleport events."
+    }
+  ]
+}

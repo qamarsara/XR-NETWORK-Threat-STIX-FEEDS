@@ -1,0 +1,79 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--gesture-substitution-agents",
+      "created": "2025-04-05T13:20:00.000Z",
+      "name": "Gesture Substitution Agents",
+      "description": "Adversaries capable of replacing user gestures with synthetic or misleading input signals.",
+      "primary_motivation": "sabotage",
+      "aliases": [ "Gesture Hijackers", "Motion Subversion Actors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--neural-gesture-substitution",
+      "created": "2025-04-05T13:22:00.000Z",
+      "name": "Neural Gesture Substitution Attack",
+      "description": "Substitution of genuine user gestures with forged ones inside XR interaction channels."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-gesture-recognition-engines",
+      "created": "2025-04-05T13:24:00.000Z",
+      "assets": [
+        "Hand tracking systems",
+        "Gesture-input engines",
+        "Neural intent prediction modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--gesture-intent-desync",
+      "created": "2025-04-05T13:26:00.000Z",
+      "name": "Gesture-Intent Desynchronization",
+      "description": "Weak linking between gesture sensors and intent classifiers."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--gesture-mismatch-events",
+      "created": ": "
+      "2025-04-05T13",
+      : null,
+      27: "00.000Z\",",
+      "name": "Indicators of Gesture Substitution",
+      "description": "Gesture events not matching expected neural activity.",
+      "pattern": "[x-gesture:motion_vector != x-neural:intent_pattern]",
+      "valid_from": "2025-04-05T13:27:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--gesture-intent-binding",
+      "created": "2025-04-05T13:30:00.000Z",
+      "name": "Mitigation for Gesture Substitution",
+      "description": "Bind gesture recognition with neural-intent validation to prevent substitution."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--forced-action-manipulation",
+      "impact": "Forced actions, UI manipulation",
+      "description": "Attackers can trigger unintended or harmful actions in XR."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--gesture-injection-history",
+      "source_name": "Historical Context",
+      "description": "Gesture injection research shows risk of motion spoofing in XR."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--gesture-neural-correlation-analysis",
+      "created": "2025-04-05T13:32:00.000Z",
+      "name": "Detection of Gesture Substitution",
+      "description": "Analyze correlation between neural activity and gesture motion vectors."
+    }
+  ]
+}
