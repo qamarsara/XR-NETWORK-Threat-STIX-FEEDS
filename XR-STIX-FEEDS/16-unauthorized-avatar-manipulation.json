@@ -1,0 +1,52 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--unauthorized-avatar-manipulation-2025",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--rogue-developers-social-engineers",
+      "created": "2025-05-20T14:10:00.000Z",
+      "name": "Rogue Developers and Social Engineers",
+      "description": "Actors exploiting avatar systems to impersonate users or perform unauthorized changes.",
+      "roles": ["developer", "social-engineer"],
+      "primary_motivation": "impersonation"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--unauthorized-avatar-change",
+      "created": "2025-05-20T14:11:00.000Z",
+      "name": "Unauthorized Avatar Modification",
+      "description": "Exploiting avatar customization APIs or hijacking sessions to alter user avatars without consent.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unauthorized-avatar-change",
+      "created": "2025-05-20T14:12:00.000Z",
+      "name": "Unauthorized Avatar Modification Indicator",
+      "description": "Logs indicating avatar changes made without proper authorization.",
+      "pattern": "[avatar:modification.unauthorized = true]",
+      "valid_from": "2025-05-20T14:12:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--avatar-api-authentication-flaws",
+      "created": "2025-05-20T14:13:00.000Z",
+      "name": "Weak Avatar Customization Controls",
+      "description": "APIs lack sufficient authentication and there’s inadequate monitoring for real-time avatar changes."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--avatar-protection-controls",
+      "created": "2025-05-20T14:14:00.000Z",
+      "name": "Avatar Integrity Enforcement",
+      "description": "Validate all avatar change requests, alert users to unauthorized changes, and enforce strict API authentication."
+    }
+  ]
+}

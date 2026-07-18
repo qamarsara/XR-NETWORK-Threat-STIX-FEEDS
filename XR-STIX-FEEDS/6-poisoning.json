@@ -1,0 +1,43 @@
+{
+  "type": "bundle",
+  "id": "bundle--0b86f7e3-ef88-41c0-bbc2-0d113d061426",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--6e776dd7-8a8a-4d93-b2b7-e99c7e4451d4",
+      "created": "2025-05-21T18:10:00.000Z",
+      "modified": "2025-05-21T18:10:00.000Z",
+      "name": "Advanced Persistent Threats and Hacktivists",
+      "description": "Actors aiming to poison or tamper with data used in XR environments, especially targeting AI and ML systems.",
+      "roles": "data-saboteur",
+      "sophistication": "advanced",
+      "resource_level": "organization",
+      "primary_motivation": "ideological"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--a5c4f7d2-6cf3-4d9d-99a4-3f2ebf5877a2",
+      "created": "2025-05-21T18:11:00.000Z",
+      "modified": "2025-05-21T18:11:00.000Z",
+      "name": "Data Tampering and Poisoning",
+      "description": "Manipulation or corruption of data to mislead or disrupt XR systems and AI models."
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--c014867f-969e-44fc-94a7-6f3a0629a6d3",
+      "created": "2025-05-21T18:12:00.000Z",
+      "modified": "2025-05-21T18:12:00.000Z",
+      "name": "Lack of Input Validation and Insecure Data Handling",
+      "description": "Failure to validate or secure incoming data allows adversaries to inject false or adversarial inputs."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--3e2018f1-69f3-49ec-9f7c-0c5f8795dd47",
+      "created": "2025-05-21T18:13:00.000Z",
+      "modified": "2025-05-21T18:13:00.000Z",
+      "name": "Defensive Measures Against Data Poisoning",
+      "description": "Use input validation, secure data pipelines, and anomaly detection to prevent data tampering or poisoning in XR systems."
+    }
+  ]
+}

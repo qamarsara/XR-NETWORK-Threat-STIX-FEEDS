@@ -1,0 +1,75 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--apt-side-channel",
+      "created": "2025-04-04T12:00:00.000Z",
+      "name": "Advanced Persistent Threats (Side-Channel Attacks)",
+      "description": "APTs exploiting motion sensors or Wi-Fi signals to extract sensitive data from XR environments.",
+      "primary_motivation": "espionage",
+      "aliases": ["Side-Channel Exploiters", "Signal Interceptors"],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--signal-analysis-motion-tracking",
+      "created": "2025-04-04T12:05:00.000Z",
+      "name": "Signal Analysis and Motion Tracking",
+      "description": "An attack pattern where adversaries use signal analysis and motion tracking to extract sensitive data from motion sensors and Wi-Fi signals."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-motion-sensors-input-devices",
+      "created": "2025-04-04T12:06:00.000Z",
+      "assets": [
+        "XR motion sensors",
+        "Input devices"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--lack-side-channel-protections",
+      "created": "2025-04-04T12:07:00.000Z",
+      "name": "Lack of Side-Channel Protections",
+      "description": "Vulnerabilities arising from the lack of protection against side-channel attacks that allow adversaries to exploit sensor data or Wi-Fi signals."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unusual-motion-data-patterns",
+      "created": "2025-04-04T12:08:00.000Z",
+      "name": "Indicators of Side-Channel Attacks",
+      "description": "Unusual motion data patterns or inconsistencies in sensor readings indicating potential side-channel attacks.",
+      "pattern": "[x-motion-sensor:data-pattern = 'unusual' OR x-wifi-signal:noise-level > 50]",
+      "valid_from": "2025-04-04T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--secure-signal-protocols",
+      "created": "2025-04-04T12:10:00.000Z",
+      "name": "Mitigation for Side-Channel Attacks",
+      "description": "Implement secure signal protocols and encryption techniques to protect against motion sensor and Wi-Fi signal interception by adversaries."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--data-theft-sensor-manipulation",
+      "impact": "Data theft, sensor manipulation, unauthorized data access",
+      "description": "Assessment of potential impacts from side-channel attacks including data theft, manipulation of XR device behavior, and unauthorized data access."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--side-channel-attack-history",
+      "source_name": "Historical Context",
+      "description": "Examples of previous side-channel attacks targeting motion sensors and wireless signals in XR and IoT environments."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--motion-anomaly-monitoring",
+      "created": "2025-04-04T12:12:00.000Z",
+      "name": "Detection Mechanisms for Side-Channel Attacks",
+      "description": "Monitor motion sensor data for anomalies and irregularities, and assess Wi-Fi signal behavior to detect possible side-channel exploitation."
+    }
+  ]
+}

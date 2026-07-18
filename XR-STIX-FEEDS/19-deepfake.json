@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--deepfake-avatar-threat-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--social-engineers-cybercriminals",
+      "created": "2025-05-20T15:00:00.000Z",
+      "name": "Social Engineers and Cybercriminals",
+      "roles": ["social-engineer", "criminal"],
+      "primary_motivation": "identity-theft"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--deepfake-avatar-impersonation",
+      "created": "2025-05-20T15:01:00.000Z",
+      "name": "Deepfake Avatar Impersonation",
+      "description": "Creation and use of hyper-realistic deepfake avatars to mimic individuals for impersonation and social engineering.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "reconnaissance"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--avatar-inconsistencies-logs",
+      "created": "2025-05-20T15:02:00.000Z",
+      "name": "Deepfake Avatar Detection Indicators",
+      "description": "Behavioral mismatches and unauthorized avatar creation logs indicating potential impersonation.",
+      "pattern": "[avatar:behavior.inconsistent = true OR avatar:creation.unapproved = true]",
+      "valid_from": "2025-05-20T15:02:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--lack-avatar-auth-deepfake",
+      "created": "2025-05-20T15:03:00.000Z",
+      "name": "Insufficient Safeguards Against Deepfake Avatars",
+      "description": "Absence of real-time avatar authentication and protection against AI-generated impersonation."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--deepfake-avatar-mitigation",
+      "created": "2025-05-20T15:04:00.000Z",
+      "name": "Deepfake Avatar Detection and Identity Verification",
+      "description": "Use AI-based detection for deepfakes and implement strict identity verification during avatar creation."
+    }
+  ]
+}

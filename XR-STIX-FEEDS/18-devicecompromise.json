@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--device-compromise-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--cybercriminals-rogue-insiders",
+      "created": "2025-05-20T14:40:00.000Z",
+      "name": "Cybercriminals and Rogue Insiders",
+      "roles": ["malicious-insider", "criminal"],
+      "primary_motivation": "unauthorized-access"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-device-takeover",
+      "created": "2025-05-20T14:41:00.000Z",
+      "name": "XR Device Compromise",
+      "description": "Gaining control of XR devices by exploiting software or hardware vulnerabilities.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "initial-access"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--xr-device-anomalies",
+      "created": "2025-05-20T14:42:00.000Z",
+      "name": "XR Device Compromise Indicators",
+      "description": "Detection of malware, abnormal behavior, or unauthorized connections on XR devices.",
+      "pattern": "[device:malware.detected = true OR device:behavior.anomalous = true OR network-traffic:connection.to_untrusted_ip = true]",
+      "valid_from": "2025-05-20T14:42:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--xr-device-weak-configs",
+      "created": "2025-05-20T14:43:00.000Z",
+      "name": "Weak XR Device Security Configurations",
+      "description": "Improperly secured device settings and insecure communication channels."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--xr-device-hardening",
+      "created": "2025-05-20T14:44:00.000Z",
+      "name": "XR Device Hardening and Monitoring",
+      "description": "Conduct integrity checks, encrypt communication, and use malware detection on XR devices."
+    }
+  ]
+}

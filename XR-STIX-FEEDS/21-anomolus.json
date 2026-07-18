@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--anomalous-interactions-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--malicious-users-bots",
+      "created": "2025-05-20T15:25:00.000Z",
+      "name": "Malicious Users and Automated Bots",
+      "roles": ["spoofing", "disruption"],
+      "primary_motivation": "disruption"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--avatar-bot-activity",
+      "created": "2025-05-20T15:26:00.000Z",
+      "name": "Anomalous Avatar and Interaction Behavior",
+      "description": "Erratic, repetitive, or bot-like interaction patterns in XR environments, such as rapid teleportation or non-human movement cycles.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unusual-avatar-behavior",
+      "created": "2025-05-20T15:27:00.000Z",
+      "name": "Unusual Avatar Behavior Patterns",
+      "description": "Behavior inconsistent with human-controlled avatars such as rapid location changes or repeated movements.",
+      "pattern": "[avatar:movement.frequency > threshold OR avatar:teleportation.count > threshold]",
+      "valid_from": "2025-05-20T15:27:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--interaction-anomaly-monitoring-deficiency",
+      "created": "2025-05-20T15:28:00.000Z",
+      "name": "Lack of User Behavior Monitoring and Bot Detection",
+      "description": "XR platforms failing to detect or analyze non-human behavior in avatar interactions."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--bot-detection-xr",
+      "created": "2025-05-20T15:29:00.000Z",
+      "name": "Implement Bot Detection and Behavioral Analysis",
+      "description": "Apply bot detection algorithms and analyze interaction logs to flag anomalous behaviors in XR environments."
+    }
+  ]
+}

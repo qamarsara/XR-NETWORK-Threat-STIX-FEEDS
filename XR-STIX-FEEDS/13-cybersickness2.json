@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--cyber-sickness-actors",
+      "created": "2025-02-01T16:00:00.000Z",
+      "name": "Malicious Insiders and Rogue Developers",
+      "description": "Actors who intentionally manipulate XR motion settings to induce cyber sickness in users.",
+      "primary_motivation": "harassment",
+      "aliases": ["Motion Exploiters", "XR Disruptors"]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--cyber-sickness-exploit",
+      "created": "2025-02-01T16:01:00.000Z",
+      "name": "Cyber Sickness via Motion Manipulation",
+      "description": "Inducing user discomfort by exploiting XR motion settings or calibration flaws.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--cyber-sickness-pattern",
+      "created": "2025-02-01T16:02:00.000Z",
+      "name": "Cyber Sickness Trigger Pattern",
+      "description": "Sudden and irregular XR display or motion data patterns that can lead to user discomfort.",
+      "pattern": "[device:sensor.motion_data.change_rate > threshold]",
+      "valid_from": "2025-02-01T16:02:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--motion-safety-controls",
+      "created": "2025-02-01T16:03:00.000Z",
+      "name": "Lack of Motion Safety Controls",
+      "description": "Insufficient control mechanisms for monitoring or adjusting motion data and calibration settings in XR devices."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--motion-thresholds",
+      "created": "2025-02-01T16:04:00.000Z",
+      "name": "Enforce Motion Thresholds and User Overrides",
+      "description": "Set enforced thresholds for motion changes and allow users to override or customize XR display settings to reduce sickness risk."
+    }
+  ]
+}

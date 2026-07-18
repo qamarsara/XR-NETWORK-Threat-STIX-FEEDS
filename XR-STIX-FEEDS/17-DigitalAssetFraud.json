@@ -1,0 +1,52 @@
+{
+  "type": "bundle",
+  "id": "bundle--digital-asset-fraud-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--fraudsters-blockchain-devs",
+      "created": "2025-05-20T14:20:00.000Z",
+      "name": "Fraudsters and Malicious Blockchain Developers",
+      "description": "Adversaries exploiting blockchain technologies to conduct asset theft or fraud.",
+      "roles": ["developer", "fraudster"],
+      "primary_motivation": "financial-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--digital-asset-theft",
+      "created": "2025-05-20T14:21:00.000Z",
+      "name": "Digital Asset Theft via Blockchain Exploitation",
+      "description": "Manipulation of smart contracts or unauthorized transactions to misappropriate digital assets.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "monetization"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unauthorized-blockchain-activity",
+      "created": "2025-05-20T14:22:00.000Z",
+      "name": "Unauthorized Blockchain Activity",
+      "description": "Abnormal blockchain behaviors including irregular transactions and smart contract executions.",
+      "pattern": "[blockchain:transaction.irregular = true OR blockchain:ownership.conflict = true OR blockchain:smart_contract.unauthorized_execution = true]",
+      "valid_from": "2025-05-20T14:22:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--insecure-blockchain-logic",
+      "created": "2025-05-20T14:23:00.000Z",
+      "name": "Insecure Smart Contracts and Transaction Validation",
+      "description": "Poorly audited smart contracts and weak validation logic in blockchain environments."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--blockchain-validation-ops",
+      "created": "2025-05-20T14:24:00.000Z",
+      "name": "Secure Blockchain Operations",
+      "description": "Audit blockchain transactions, monitor logs for anomalies, and verify contract logic regularly."
+    }
+  ]
+}

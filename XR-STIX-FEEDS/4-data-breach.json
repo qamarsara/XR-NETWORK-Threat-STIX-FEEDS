@@ -1,0 +1,79 @@
+{
+    "type": "bundle",
+    "id": "bundle--601cee35-6b16-4e68-a3e7-9ec7d755b4c3",
+    "objects": [
+        {
+
+        "type": "threat-actor",
+        "id": "threat-actor--data-breach",
+        "created": "2025-03-02T12:07:00.000Z",
+        "name": "Data Breaches",
+        "description": "Unauthorized access to user data stored in cloud systems or transmitted over unencrypted networks.",
+        "primary_motivation": "financial gain",
+        "aliases": ["Cybercriminals", "Malicious Insiders"],
+        "sophistication": "advanced",
+        "confidence": 90
+      },
+      {
+        "type": "attack-pattern",
+        "id": "attack-pattern--exploitation-exfiltration",
+        "created": "2025-03-02T12:08:00.000Z",
+        "name": "Exploitation and Exfiltration",
+        "description": "Phase of the attack involving data exploitation and exfiltration."
+      },
+      {
+        "type": "target",
+        "id": "target--user-communications-location-data",
+        "created": "2025-03-02T12:09:00.000Z",
+        "assets": [
+          "User communications",
+          "Location data"
+        ]
+      },
+      {
+        "type": "vulnerability",
+        "id": "vulnerability--weak-encryption-access-controls",
+        "created": "2025-03-02T12:10:00.000Z",
+        "name": "Weak Access Controls and Insufficient Encryption",
+        "description": "Lack of strong encryption and access controls leading to data breaches."
+      },
+      {
+        "type": "indicator",
+        "id": "indicator--abnormal-logins-data-exfiltration",
+        "created": "2025-03-02T12:11:00.000Z",
+        "name": "Indicators of Data Breaches",
+        "description": "Observed indicators like abnormal login patterns and sudden data exfiltration.",
+        "pattern": "[network-traffic:src_ref.value = 'suspicious-login' OR file:action = 'sudden-data-exfiltration']",
+        "valid_from": "2025-03-02T12:11:00.000Z"
+      },
+      {
+        "type": "course-of-action",
+        "id": "course-of-action--encryption-mfa",
+        "created": "2025-03-02T12:12:00.000Z",
+        "name": "Mitigation Strategies",
+        "description": [
+          "Use end-to-end encryption",
+          "Enforce multi-factor authentication (MFA)"
+        ]
+      },
+      {
+        "type": "impact-assessment",
+        "id": "impact-assessment--privacy-reputation-loss",
+        "impact": "Privacy violations, reputational damage",
+        "description": "Assessment of potential impacts resulting from data breaches."
+      },
+      {
+        "type": "external-reference",
+        "id": "external-reference--iot-xr-breaches",
+        "source_name": "Historical Context",
+        "description": "Frequent breaches in IoT and XR systems."
+      },
+      {
+        "type": "detection-method",
+        "id": "detection-method--network-monitoring",
+        "created": "2025-03-02T12:13:00.000Z",
+        "name": "Detection Mechanisms",
+        "description": "Network traffic monitoring for suspicious activities."
+      }
+    ]
+}

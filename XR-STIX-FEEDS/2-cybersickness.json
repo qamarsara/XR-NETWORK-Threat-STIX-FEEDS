@@ -1,0 +1,40 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [  {
+        "type": "threat-actor",
+        "id": "threat-actor--metaverse-cyber-sickness",
+        "created": "2025-02-01T12:20:00.000Z",
+        "name": "Cyber Sickness Attack (Metaverse)",
+        "description": "An attack that induces nausea, dizziness, or discomfort by manipulating visual stimuli or motion cues in VR environments.",
+        "primary_motivation": "harassment",
+        "aliases": ["VR Motion Sickness Exploit"],
+        "external_references": [{"source_name": "research-paper", "url": "https://example.com/cyber-sickness-attack"}]
+      },
+      {
+        "type": "indicator",
+        "id": "indicator--cyber-sickness",
+        "created": "2025-02-01T12:21:00.000Z",
+        "name": "Indicators of Cyber Sickness Attack",
+        "description": "Indicators related to forced motion-based attacks in VR environments.",
+        "pattern": "[x-visual:frame_rate = 'low' AND x-motion:unexpected_jitter = 'true']",
+        "valid_from": "2025-02-01T12:21:00.000Z"
+      },
+      {
+        "type": "course-of-action",
+        "id": "course-of-action--stabilize-motion",
+        "created": "2025-02-01T12:22:00.000Z",
+        "name": "Mitigation for Cyber Sickness Attack",
+        "description": "Implement frame rate stabilization, adaptive motion blur, and customizable user movement settings."
+      },
+      {
+        "type": "vulnerability",
+        "id": "vulnerability--unregulated-visual-inputs",
+        "created": "2025-02-01T12:23:00.000Z",
+        "name": "Unregulated Visual Inputs",
+        "description": "Lack of user control over VR motion settings allows attackers to induce sickness."
+      }
+    ]
+}
+  
+  

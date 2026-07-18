@@ -1,0 +1,44 @@
+{
+  "type": "bundle",
+  "id": "bundle--sensor-spoofing-xr-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--sensor-spoofing-xr",
+      "created": "2025-05-20T16:00:00.000Z",
+      "name": "Sensor Spoofing in XR Devices",
+      "description": "Tampering with XR device sensors to manipulate user experience or virtual environments by injecting false data.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--apts-rogue-developers",
+      "created": "2025-05-20T16:01:00.000Z",
+      "name": "Advanced Persistent Threats (APTs) and Rogue Developers",
+      "roles": ["adversary"],
+      "primary_motivation": "disruption"
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--sensor-spoofing-anomaly",
+      "created": "2025-05-20T16:02:00.000Z",
+      "name": "Sensor Spoofing Anomaly Detection",
+      "description": "Detection of anomalous sensor data patterns and unauthorized firmware updates in XR devices.",
+      "pattern": "[device:sensor.data.variance > threshold OR device:firmware.update.status = 'unauthorized']",
+      "valid_from": "2025-05-20T16:02:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--sensor-spoofing-mitigation",
+      "created": "2025-05-20T16:03:00.000Z",
+      "name": "Mitigation for Sensor Spoofing",
+      "description": "Enforce cryptographic firmware validation, monitor sensor data in real-time, and restrict firmware updates to trusted sources."
+    }
+  ]
+}

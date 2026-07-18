@@ -1,0 +1,28 @@
+{
+  "type": "bundle",
+  "id": "bundle--insufficient-privacy-policies-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--insufficient-privacy-policies",
+      "created": "2025-05-20T17:00:00.000Z",
+      "name": "Insufficient Privacy Policies in VR Applications",
+      "description": "Privacy policies failing to address the unique features and data collected by VR applications, leading to exploitation and unauthorized data collection.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "privacy-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--malicious-developers-regulatory-violators",
+      "created": "2025-05-20T17:01:00.000Z",
+      "name": "Malicious Developers and Regulatory Violators",
+      "roles": ["adversary"],
+      "primary_motivation": "financial gain"
+    }
+  ]
+}

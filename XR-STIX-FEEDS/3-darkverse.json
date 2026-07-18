@@ -1,0 +1,33 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+      {
+        "type": "threat-actor",
+        "id": "threat-actor--darkverse-entities",
+        "created": "2025-03-02T12:30:00.000Z",
+        "name": "Darkverse Entities",
+        "description": "Malicious actors operating within unindexed areas of the Metaverse, similar to the dark web, facilitating illegal activities.",
+        "primary_motivation": "criminal",
+        "aliases": "Darkverse Operators",
+        "sophistication": "advanced",
+        "confidence": 85
+      },
+      {
+        "type": "indicator",
+        "id": "indicator--darkverse-activity",
+        "created": "2025-03-02T12:31:00.000Z",
+        "name": "Indicators of Darkverse Activity",
+        "description": "Signs of user engagement in unindexed Metaverse areas facilitating illicit activities.",
+        "pattern": "[network-traffic:dst_ref.value = 'darkverse-domain']",
+        "valid_from": "2025-03-02T12:31:00.000Z"
+      },
+      {
+        "type": "course-of-action",
+        "id": "course-of-action--monitor-darkverse",
+        "created": "2025-03-02T12:32:00.000Z",
+        "name": "Mitigation for Darkverse Activities",
+        "description": "Monitor network traffic for access to unindexed Metaverse areas and educate users about the risks of engaging in such environments."
+      }
+    ]
+}  

@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--immersive-harassment",
+      "created": "2025-02-01T15:00:00.000Z",
+      "name": "Malicious Users and Cyberbullies (XR)",
+      "description": "Malicious users engaging in repeated abusive behavior or psychological harassment in immersive XR environments.",
+      "primary_motivation": "harassment",
+      "aliases": ["XR Cyberbullying"]
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--immersive-abuse",
+      "created": "2025-02-01T15:01:00.000Z",
+      "name": "Immersive Harassment in Virtual Environments",
+      "description": "Repeated unwanted or abusive interactions in XR environments, often enabled by anonymity or weak moderation.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "actions-on-objectives"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--xr-harassment-pattern",
+      "created": "2025-02-01T15:02:00.000Z",
+      "name": "Patterns of Immersive Harassment",
+      "description": "Repeated abusive interactions in XR environments detected through user interaction patterns.",
+      "pattern": "[user:interaction.type = 'harassment']",
+      "valid_from": "2025-02-01T15:02:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--moderation-gap",
+      "created": "2025-02-01T15:03:00.000Z",
+      "name": "Weak Moderation and Behavior Monitoring",
+      "description": "Lack of real-time moderation capabilities and insufficient user behavior monitoring allows harassment to persist."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--real-time-moderation",
+      "created": "2025-02-01T15:04:00.000Z",
+      "name": "Real-Time Moderation and Abuse Detection",
+      "description": "Deploy real-time behavior monitoring, user reporting mechanisms, and automated abuse detection to counter immersive harassment."
+    }
+  ]
+}

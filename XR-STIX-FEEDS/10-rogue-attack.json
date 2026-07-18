@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--inter-app-protocol-manipulation",
+      "created": "2025-02-01T14:20:00.000Z",
+      "name": "Manipulation of App Communication Protocols",
+      "description": "Manipulation of app communication protocols to execute malicious actions without user awareness.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "exploitation"
+        }
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-app-auth-shell-validation",
+      "created": "2025-02-01T14:21:00.000Z",
+      "name": "Weak Inter-App Authentication and Shell Script Validation",
+      "description": "Lack of robust authentication for inter-app communication and insufficient validation of shell script-triggered app calls."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unauthorized-inter-app-activity",
+      "created": "2025-02-01T14:22:00.000Z",
+      "name": "Indicators of Inter-App Exploitation",
+      "description": "Observable signs include unexpected inter-app transitions and anomalous shell script activity.",
+      "pattern": "[x-app:unauthorized_transition = true OR x-script:unexpected_execution = true]",
+      "valid_from": "2025-02-01T14:22:00.000Z"
+    },
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--rogue-devs-insider-threats",
+      "created": "2025-02-01T14:23:00.000Z",
+      "name": "Rogue Developers and Insider Threats",
+      "description": "Threat actors manipulating inter-app protocols, including developers and insiders with knowledge of internal communication mechanisms.",
+      "roles": ["developer", "insider"],
+      "goals": ["execute unauthorized commands", "expand attack surface"]
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--secure-app-protocols",
+      "created": "2025-02-01T14:24:00.000Z",
+      "name": "Secure App Communication Protocols",
+      "description": "Authenticate app communications, monitor transitions, and restrict inter-app messaging to verified sources."
+    }
+  ]
+}

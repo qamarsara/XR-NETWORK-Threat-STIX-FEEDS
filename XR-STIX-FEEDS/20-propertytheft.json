@@ -1,0 +1,51 @@
+{
+  "type": "bundle",
+  "id": "bundle--virtual-property-theft-2025",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--fraudsters-platform-devs",
+      "created": "2025-05-20T15:10:00.000Z",
+      "name": "Fraudsters and Rogue Platform Developers",
+      "roles": ["criminal"],
+      "primary_motivation": "financial-gain"
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--counterfeit-nfts-fraudulent-transfers",
+      "created": "2025-05-20T15:11:00.000Z",
+      "name": "Counterfeit NFTs and Fraudulent Blockchain Manipulation",
+      "description": "Stealing or forging virtual assets by counterfeiting NFTs or exploiting blockchain transaction weaknesses.",
+      "kill_chain_phases": [
+        {
+          "kill_chain_name": "metaverse-threat-lifecycle",
+          "phase_name": "monetization"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--irregular-asset-transfers",
+      "created": "2025-05-20T15:12:00.000Z",
+      "name": "Irregular Virtual Asset Transfer Patterns",
+      "description": "Detection of unusual or duplicated asset records and unexpected ownership changes.",
+      "pattern": "[asset:ownership.conflict = true OR asset:transfer.irregular = true]",
+      "valid_from": "2025-05-20T15:12:00.000Z"
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-blockchain-validation-fraud-controls",
+      "created": "2025-05-20T15:13:00.000Z",
+      "name": "Weak Blockchain Validation and Anti-Fraud Controls",
+      "description": "Lack of effective verification for virtual transactions and insufficient anti-fraud systems."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--strengthen-virtual-economy-integrity",
+      "created": "2025-05-20T15:14:00.000Z",
+      "name": "Strengthen Virtual Economy Integrity",
+      "description": "Enforce blockchain validation protocols and require multi-factor authentication for high-value asset transfers."
+    }
+  ]
+}

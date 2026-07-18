@@ -1,0 +1,20 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--developer-mode-abuse",
+      "created": "2025-02-01T14:10:00.000Z",
+      "name": "Abuse of Developer Mode and App Store Trust",
+      "description": "User-enabled developer mode and over-reliance on app store validation allow malicious apps to bypass standard protections."
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--prevent-installation",
+      "created": "2025-02-01T14:12:00.000Z",
+      "name": "Prevent Installation of Malicious XR Apps",
+      "description": "Mitigate risk by restricting developer mode, enhancing user education, and implementing strict app validation protocols."
+    }
+  ]
+}

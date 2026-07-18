@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--cybercriminal-groups",
+      "created": "2025-04-04T10:00:00.000Z",
+      "name": "Cybercriminal Groups (Financial & Cryptocurrency Scams)",
+      "description": "Cybercriminal groups targeting virtual currencies and NFTs in XR platforms for financial gain.",
+      "primary_motivation": "financial gain",
+      "aliases": ["Fraudulent Actors", "Cryptocurrency Scammers"],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--fake-nft-sale",
+      "created": "2025-04-04T10:05:00.000Z",
+      "name": "Fake NFT Sale in XR",
+      "description": "An attack pattern where cybercriminals create fake NFT listings to trick users into purchasing non-existent or worthless virtual assets."
+    },
+    {
+      "type": "target",
+      "id": "target--virtual-wallets-digital-assets",
+      "created": "2025-04-04T10:06:00.000Z",
+      "assets": [
+        "Virtual wallets",
+        "Digital assets",
+        "NFTs"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-blockchain-implementation",
+      "created": "2025-04-04T10:07:00.000Z",
+      "name": "Weak Blockchain Implementations",
+      "description": "Weaknesses in blockchain protocols and NFT platforms that allow exploitation by cybercriminal groups for fraudulent activities."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--fake-marketplace-activity",
+      "created": "2025-04-04T10:08:00.000Z",
+      "name": "Indicators of Fake Marketplace Activity",
+      "description": "Signs of fraudulent marketplace listings and fake NFT sales, such as sudden unlisted assets and suspicious wallet activity.",
+      "pattern": "[x-marketplace:listing_status = 'suspicious' AND x-nft:asset_value = 'unrealistic']",
+      "valid_from": "2025-04-04T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--secure-wallet-verification",
+      "created": "2025-04-04T10:30:00.000Z",
+      "name": "Mitigation for Financial and Cryptocurrency Scams in XR",
+      "description": "Use secure and vetted digital wallets, enforce strict user identity verification during transactions, and validate NFT marketplace authenticity to prevent fraudulent activities involving virtual currencies and NFTs within XR environments."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--financial-loss-reputation-damage",
+      "impact": "Financial loss, asset theft, user trust erosion",
+      "description": "Assessment of potential impacts resulting from cryptocurrency scams, including financial losses and damage to platform reputation."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--xr-crypto-fraud-history",
+      "source_name": "Historical Context",
+      "description": "Frequent instances of cryptocurrency fraud in XR environments, particularly targeting virtual assets and NFTs."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--wallet-monitoring",
+      "created": "2025-04-04T10:35:00.000Z",
+      "name": "Detection Mechanism for Cryptocurrency Scams",
+      "description": "Monitor wallet transactions for suspicious activity, including rapid transfers and involvement in known fraudulent marketplaces."
+    }
+  ]
+}
