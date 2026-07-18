@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--parallax-disruptor",
+      "created": "2025-04-13T10:00:00.000Z",
+      "name": "Parallax Rendering Disruptors",
+      "description": "Threat actors who manipulate motion parallax calculations to distort depth perception in XR environments.",
+      "primary_motivation": "disorientation",
+      "aliases": [ "Depth Perception Saboteurs", "Visual Disruption Agents" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--motion-parallax-collapse",
+      "created": "2025-04-13T10:05:00.000Z",
+      "name": "Motion Parallax Collapse Attack",
+      "description": "Attackers interfere with motion parallax rendering pipelines, causing inconsistent or flattened depth cues that disrupt the user’s ability to accurately perceive object distances and spatial relationships."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-parallax-engines-depth-rendering",
+      "created": "2025-04-13T10:06:00.000Z",
+      "assets": [
+        "Parallax rendering engines",
+        "Depth calculation modules",
+        "Head-tracking sensors"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-parallax-validation",
+      "created": "2025-04-13T10:07:00.000Z",
+      "name": "Weak Motion Parallax Validation",
+      "description": "XR systems lacking redundancy or integrity checks for parallax computation allow adversaries to inject or modify depth data, breaking spatial consistency."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--parallax-depth-inconsistencies",
+      "created": "2025-04-13T10:08:00.000Z",
+      "name": "Indicators of Motion Parallax Collapse",
+      "description": "Depth perception anomalies, inconsistent relative motion between near and far objects, or sudden flattening of visual layers.",
+      "pattern": "[x-render:depth-error > 0.2 OR x-parallax:displacement-mismatch = true]",
+      "valid_from": "2025-04-13T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--parallax-integrity-hardening",
+      "created": "2025-04-13T10:12:00.000Z",
+      "name": "Mitigation for Motion Parallax Collapse",
+      "description": "Implement cross-frame parallax validation, verify depth calculations with multi-sensor input, and detect abnormal parallax deviations to prevent user disorientation."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--depth-perception-disruption",
+      "impact": "User disorientation, spatial navigation errors, impaired interaction",
+      "description": "Manipulated motion parallax can cause users to misjudge distances, collide with objects, or experience motion sickness in XR environments."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--parallax-attack-history",
+      "source_name": "Historical Context",
+      "description": "Previous XR and VR research demonstrates that adversarial modification of depth rendering or motion parallax can disrupt user spatial perception."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--parallax-anomaly-monitoring",
+      "created": "2025-04-13T10:15:00.000Z",
+      "name": "Detection Mechanisms for Motion Parallax Collapse",
+      "description": "Monitor depth buffer outputs for inconsistencies, track relative motion of object layers, and correlate user head movements with expected parallax displacements."
+    }
+  ]
+}

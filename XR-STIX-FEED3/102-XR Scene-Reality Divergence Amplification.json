@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--scene-reality-divergence-amplifier",
+      "created": "2025-04-13T12:00:00.000Z",
+      "name": "Scene-Reality Divergence Manipulators",
+      "description": "Threat actors who subtly increase the differences between real-world and simulated XR environments beyond the user’s perceptual detectability.",
+      "primary_motivation": "disorientation and deception",
+      "aliases": [ "XR Environment Distortion Agents", "Perceptual Divergence Amplifiers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--xr-scene-reality-divergence-amplification",
+      "created": "2025-04-13T12:05:00.000Z",
+      "name": "XR Scene-Reality Divergence Amplification",
+      "description": "Attackers gradually introduce discrepancies in geometry, lighting, or physics between the real world and XR simulation to create imperceptible divergence that accumulates over time, causing subtle user disorientation or misjudged interactions."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-scene-simulation-engines",
+      "created": "2025-04-13T12:06:00.000Z",
+      "assets": [
+        "XR scene rendering engines",
+        "Environmental simulation modules",
+        "Physics and lighting pipelines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--lack-of-reality-consistency-checks",
+      "created": "2025-04-13T12:07:00.000Z",
+      "name": "Lack of Reality Consistency Checks",
+      "description": "XR systems without continuous consistency verification between real-world sensors and simulated environments are susceptible to gradual divergence attacks."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--cumulative-scene-discrepancies",
+      "created": "2025-04-13T12:08:00.000Z",
+      "name": "Indicators of Scene-Reality Divergence Amplification",
+      "description": "Subtle inconsistencies in object placement, shadow alignment, or physics behavior that accumulate over time beyond the threshold of perceptual detection.",
+      "pattern": "[x-scene:alignment-delta > 0.05 OR x-physics:position-drift > 0.05]",
+      "valid_from": "2025-04-13T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--scene-reality-consistency-monitoring",
+      "created": "2025-04-13T12:12:00.000Z",
+      "name": "Mitigation for XR Scene-Reality Divergence",
+      "description": "Implement continuous sensor-to-scene consistency checks, enforce periodic environment calibration, and apply thresholds for gradual drift detection in geometry, lighting, and physics."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--perceptual-drift-disorientation",
+      "impact": "User disorientation, misjudged interactions, perceptual fatigue",
+      "description": "Accumulated divergence between the real and simulated environment can subtly degrade spatial awareness, causing users to misjudge positions, interact incorrectly, or experience discomfort."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--scene-reality-divergence-research",
+      "source_name": "Historical Context",
+      "description": "Experimental studies on mixed-reality systems show that incremental divergence in simulation fidelity can lead to unnoticed user misperception."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--scene-reality-coherence-monitoring",
+      "created": "2025-04-13T12:15:00.000Z",
+      "name": "Detection Mechanisms for Scene-Reality Divergence",
+      "description": "Monitor alignment of physical and virtual objects, track accumulated positional drift, and detect deviations in lighting, shadows, and physics compared to sensor input."
+    }
+  ]
+}

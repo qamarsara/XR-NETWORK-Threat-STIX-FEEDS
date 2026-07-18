@@ -1,0 +1,61 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--reality-boundary-inversion-014",
+  "created": "2025-11-20T11:00:00.000Z",
+  "modified": "2025-11-20T11:00:00.000Z",
+  "name": "Reality Boundary Inversion Attack",
+  "description": "An attack where adversaries invert the logic of XR boundary detection systems, causing previously safe zones to be interpreted as unsafe and unsafe physical regions to be rendered as safe. This misguides users in navigating XR environments, posing physical safety risks.",
+  "attack_layers": [
+    "Safety Boundary Detection Layer",
+    "Environment Awareness Layer",
+    "Motion Tracking Layer",
+    "User Protection Zone Logic"
+  ],
+  "capabilities": [
+    "Reversing safe/unsafe boundary classification",
+    "Corrupting guardian or chaperone systems",
+    "Injecting false threat/safety region data",
+    "Modifying proximity-triggered alerts",
+    "Manipulating real–virtual spatial mapping thresholds"
+  ],
+  "impact": {
+    "primary": [
+      "Misleading user safety navigation",
+      "Conversion of safe areas into hazard zones",
+      "Potential physical collisions or falls",
+      "Failure of XR protective boundary systems"
+    ],
+    "secondary": [
+      "User distrust in XR safety features",
+      "Compromised physical situational awareness"
+    ]
+  },
+  "detection": [
+    "Monitoring abnormal boundary reclassifications",
+    "Detecting sudden flips in guardian zone states",
+    "Cross-checking real-world geometry sensors",
+    "Verifying consistency of spatial hazard maps",
+    "Flagging inconsistencies between redundant tracking inputs"
+  ],
+  "mitigations": [
+    "Dual-sensor redundancy for boundary detection",
+    "Integrity checks on zone-classification logic",
+    "Hardware-level lock for safety boundary rules",
+    "Tamper-resistant guardian systems",
+    "Cryptographic signing of boundary telemetry"
+  ],
+  "source": "Model-generated XR safety system research",
+  "x_mitre_platforms": [
+    "VR",
+    "AR",
+    "MR",
+    "Metaverse"
+  ],
+  "external_references": [
+    {
+      "source_name": "xr-boundary-protection-studies",
+      "description": "Studies on XR safety boundary manipulation vulnerabilities."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

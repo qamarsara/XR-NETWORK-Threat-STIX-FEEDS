@@ -1,0 +1,55 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--consciousness-mapping-harvest-002",
+  "created": "2025-11-20T10:00:00.000Z",
+  "modified": "2025-11-20T10:00:00.000Z",
+  "name": "Consciousness Mapping Harvest Attack",
+  "description": "An advanced surveillance attack that harvests indicators of mental state, cognitive load, attention patterns, and subconscious reactions by analyzing micro-motions, foveated rendering data, gaze fixation timing, and subtle head/hand micro-tremors. The attacker builds a cognitive fingerprint or 'consciousness map' of the user without explicit permission.",
+  "attack_layers": [
+    "Cognitive Telemetry Layer",
+    "Interaction Behavior Layer",
+    "Perception & Gaze Layer",
+    "XR Device Sensor Layer"
+  ],
+  "capabilities": [
+    "Extracting mental workload indicators",
+    "Harvesting gaze path and foveation data to infer attention",
+    "Analyzing micro-tremor locomotion for emotional cues",
+    "Reconstructing preference patterns from interaction timing",
+    "Building long-term consciousness or cognitive maps"
+  ],
+  "impact": {
+    "primary": [
+      "Severe privacy invasion at cognitive and psychological levels",
+      "Behavioral prediction profiling",
+      "Exploitation of subconscious triggers",
+      "Targeted manipulation based on cognitive fingerprints"
+    ],
+    "secondary": [
+      "Unauthorized biometric data harvesting",
+      "Potential misuse for persuasion or coercion"
+    ]
+  },
+  "detection": [
+    "Monitoring access to foveated rendering streams",
+    "Detecting abnormal queries to micro-motion telemetry",
+    "Spotting unusually high-frequency gaze sampling requests",
+    "XR-level alerts for unregistered analytics modules"
+  ],
+  "mitigations": [
+    "Restricting access to cognition-sensitive telemetry",
+    "Differential privacy for gaze and micro-motion data",
+    "Encrypting foveated rendering pipelines",
+    "User-consent-based gating for behavioral analytics",
+    "Zero-trust policy for XR telemetry consumers"
+  ],
+  "source": "Model-generated XR security research",
+  "x_mitre_platforms": [ "VR", "AR", "MR", "Metaverse" ],
+  "external_references": [
+    {
+      "source_name": "neuro-xr-security",
+      "description": "Emerging literature on cognitive inference risks in neural and immersive systems."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

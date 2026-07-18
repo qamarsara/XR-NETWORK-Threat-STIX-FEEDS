@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--haptic-signal-injector",
+      "created": "2025-04-11T10:00:00.000Z",
+      "name": "Haptic Signal Injection Adversaries",
+      "description": "Threat actors capable of injecting synthetic haptic patterns into XR devices by exploiting tracker-side micro?vibration channels.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Haptic Spoofers", "Vibration Channel Injectors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--latent-haptic-signature-injection",
+      "created": "2025-04-11T10:05:00.000Z",
+      "name": "Latent Haptic Signature Injection",
+      "description": "Attackers inject synthetic haptic signatures encoded through subtle device-side micro?vibrations that override, mimic, or distort legitimate tactile feedback in XR environments."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-haptic-systems-trackers",
+      "created": "2025-04-11T10:06:00.000Z",
+      "assets": [
+        "XR haptic feedback systems",
+        "Controller vibration motors",
+        "Tracker-side micro-vibration channels"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unvalidated-haptic-input-channel",
+      "created": "2025-04-11T10:07:00.000Z",
+      "name": "Unvalidated Haptic Input Channels",
+      "description": "XR devices with unprotected or poorly filtered vibration motors allow adversaries to introduce micro?vibrations that encode malicious haptic signals."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--anomalous-micro-vibration-patterns",
+      "created": "2025-04-11T10:08:00.000Z",
+      "name": "Indicators of Haptic Signature Injection",
+      "description": "Unexpected micro?vibration bursts, unregistered haptic triggers, or low?frequency pulses not linked to system events.",
+      "pattern": "[x-haptic:micro-vibration-amplitude < 0.10 AND x-haptic:frequency-pattern = 'non-systemic']",
+      "valid_from": "2025-04-11T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--haptic-feedback-hardening",
+      "created": "2025-04-11T10:12:00.000Z",
+      "name": "Mitigation for Haptic Signature Injection",
+      "description": "Apply motor signal validation, enforce hardware-level vibration filtering, disable unauthorized low-level haptic channels, and monitor vibration drivers for anomalous micro?pulse sequences."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--tactile-misleading-physical-risk",
+      "impact": "Tactile deception, user disorientation, physical interaction mistakes",
+      "description": "Injected haptic signatures may mislead users during object interaction, create false collision cues, or interfere with motor coordination in XR experiences."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--haptic-signal-spoofing-history",
+      "source_name": "Historical Context",
+      "description": "Research shows that vibration motors can encode covert signals used for spoofing tactile feedback in VR and gaming devices."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--haptic-signal-anomaly-analysis",
+      "created": "2025-04-11T10:15:00.000Z",
+      "name": "Detection Mechanisms for Haptic Signature Injection",
+      "description": "Monitor vibration driver logs, detect abnormal amplitude-frequency combinations, and correlate haptic outputs with expected system events."
+    }
+  ]
+}

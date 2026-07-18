@@ -1,0 +1,77 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--avatar-residue-manipulator",
+      "created": "2025-04-12T10:00:00.000Z",
+      "name": "Avatar Residue Manipulation Actors",
+      "description": "Adversaries who exploit XR session caching systems to revive inactive digital traces created by users during previous virtual interactions.",
+      "primary_motivation": "data exploitation",
+      "aliases": [ "Session Trace Hijackers", "Residual Avatar Reconstructors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--avatar-memory-residue-attack",
+      "created": "2025-04-12T10:05:00.000Z",
+      "name": "Avatar Memory Residue Attack",
+      "description": "Attackers reactivate dormant avatar metadata, old interaction logs, and historical behavioral traces left within XR platforms to impersonate or reconstruct a user's past sessions."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-identity-caches-session-artifacts",
+      "created": "2025-04-12T10:06:00.000Z",
+      "assets": [
+        "XR identity caches",
+        "Avatar state logs",
+        "Session residue storage",
+        "Historical interaction traces"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--persistent-avatar-cache-retention",
+      "created": "2025-04-12T10:07:00.000Z",
+      "name": "Persistent Avatar Cache Retention",
+      "description": "XR systems often retain historical avatar data for performance or continuity purposes, allowing attackers to revive forgotten or inactive session traces."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-avatar-state-restoration",
+      "created": "2025-04-12T10:08:00.000Z",
+      "name": "Indicators of Avatar Memory Residue Misuse",
+      "description": "Unusual reactivation of stale avatar states, unexpected restoration of prior session metadata, or orphaned user movement profiles becoming active.",
+      "pattern": "[x-avatar:state-age > 86400 AND x-avatar:reactivation-flag = true]",
+      "valid_from": "2025-04-12T10:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--secure-avatar-cache-management",
+      "created": "2025-04-12T10:12:00.000Z",
+      "name": "Mitigation for Avatar Memory Residue Attacks",
+      "description": "Enforce strict expiration policies for avatar data, cryptographically link session artifacts to active user authentication, and monitor residual caches for unauthorized restoration attempts."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--identity-hijack-behavior-replay",
+      "impact": "Identity reconstruction, behavioral replay, impersonation",
+      "description": "Residual avatar traces can be used to recreate or impersonate past user behaviors, leading to identity compromise and unauthorized activity in XR environments."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--avatar-cache-retention-history",
+      "source_name": "Historical Context",
+      "description": "Studies highlight that residual metadata in VR social platforms can unintentionally reveal past sessions, enabling reconstruction attacks."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--avatar-cache-anomaly-monitoring",
+      "created": "2025-04-12T10:15:00.000Z",
+      "name": "Detection Mechanisms for Avatar Memory Residue Attacks",
+      "description": "Monitor cache read-access frequency, validate restoration requests with live sessions, and identify unusual reactivation of long-expired avatar states."
+    }
+  ]
+}

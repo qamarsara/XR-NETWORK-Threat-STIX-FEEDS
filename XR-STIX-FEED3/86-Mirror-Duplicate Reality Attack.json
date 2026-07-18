@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--mirror-duplicate-reality-001",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--mirror-reality-manipulators",
+      "created": "2025-11-20T12:20:00.000Z",
+      "name": "Reality Manipulation Actors",
+      "description": "Threat actors who manipulate XR rendering pipelines to replace real scenes with mirrored duplicates, destabilizing spatial orientation and causing misperception.",
+      "primary_motivation": "disorientation",
+      "aliases": [ "Mirrored Scene Forcers", "Spatial Confusers" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--mirror-duplicate-reality",
+      "created": "2025-11-20T12:25:00.000Z",
+      "name": "Mirror-Duplicate Reality Attack",
+      "description": "An attack pattern where adversaries replace the live XR visual stream with a mirrored symmetrical version of the environment, creating perception mismatch, directional confusion, and impaired spatial navigation."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-rendering-pipeline-visual-streams",
+      "created": "2025-11-20T12:26:00.000Z",
+      "assets": [
+        "XR rendering pipeline",
+        "Pass-through camera feed",
+        "Scene construction buffers",
+        "Spatial orientation cues"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unvalidated-render-transformations",
+      "created": "2025-11-20T12:27:00.000Z",
+      "name": "Unvalidated Scene Transformation Paths",
+      "description": "Rendering layers allow transformation overrides without integrity checks, enabling mirrored scene injection."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--mirror-reality-activity",
+      "created": "2025-11-20T12:28:00.000Z",
+      "name": "Indicators of Mirror-Duplicate Reality Injection",
+      "description": "Detection of mirrored frame patterns, flipped coordinate grids, or invalid scene transformation calls.",
+      "pattern": "[x-render:transformation = 'mirror-horizontal' OR x-render:coord-grid-flip = true]",
+      "valid_from": "2025-11-20T12:28:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--mirror-reality-mitigation",
+      "created": "2025-11-20T12:30:00.000Z",
+      "name": "Mitigation for Mirror-Duplicate Reality Attacks",
+      "description": "Enable integrity validation for rendering transformations, lock scene pipelines, apply mirrored-frame detection models, and enforce pass-through authenticity verification."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--mirror-reality-impact",
+      "impact": "Severe disorientation, motion sickness, spatial navigation failure",
+      "description": "Users may misinterpret distances, directions, or object placement, potentially leading to harmful physical movements."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--mirror-reality-history",
+      "source_name": "Historical Context",
+      "description": "Prior research in VR disorientation through mirrored scene presentation and symmetry-based visual illusions."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--mirror-render-anomaly-detection",
+      "created": "2025-11-20T12:32:00.000Z",
+      "name": "Detection Mechanisms for Mirror-Duplicate Reality",
+      "description": "Analyze frame buffers for mirrored pixel clusters, check coordinate consistency, and monitor unauthorized rendering overrides."
+    }
+  ]
+}

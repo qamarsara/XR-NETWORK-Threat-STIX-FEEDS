@@ -1,0 +1,58 @@
+{
+  "type": "bundle",
+  "id": "bundle--spi-002",
+  "objects": [
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--sensory-phase-interference-002",
+      "created": "2025-11-20T10:00:00Z",
+      "modified": "2025-11-20T10:00:00Z",
+      "name": "Sensory Phase-Interference Attack",
+      "description": "Attackers introduce micro-phase shifts across sensory outputs (haptics, audio, visual pulses), causing neurological discomfort, motion imbalance, cognitive overload, or altered perception of object speed and proximity within immersive environments.",
+      "x_mitre_is_subtechnique": false,
+      "x_mitre_platforms": [ "AR", "VR", "MR", "Metaverse" ],
+      "x_mitre_domains": [ "immersive-reality" ],
+      "x_mitre_attack_type": [ "Sensory Manipulation", "Perception Interference", "Cognitive Disruption" ],
+      "external_references": [
+        {
+          "source_name": "custom-xr-threat-model",
+          "external_id": "XR-AP-402"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--spi-002-ind",
+      "created": "2025-11-20T10:00:00Z",
+      "modified": "2025-11-20T10:00:00Z",
+      "name": "Indicator: Sensory Phase Shift Patterns",
+      "pattern": "[x-sensory:signal-phase-offset > 15 OR x-sensory:haptic-latency-jitter > 25]",
+      "valid_from": "2025-11-20T10:00:00Z"
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--spi-002-coa",
+      "created": "2025-11-20T10:00:00Z",
+      "modified": "2025-11-20T10:00:00Z",
+      "name": "COA: Sensory Phase Normalization & Hardening",
+      "description": "Deploy synchronized sensory timing validators, real-time jitter correction algorithms, anti-desync phase locking, and device-level sensory signal integrity checks. Implement secure sensory drivers resistant to timing injection."
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--spi-rel-01",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--spi-002-ind",
+      "target_ref": "attack-pattern--sensory-phase-interference-002"
+    },
+    {
+      "type": "relationship",
+      "id": "relationship--spi-rel-02",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--spi-002-coa",
+      "target_ref": "attack-pattern--sensory-phase-interference-002"
+    }
+  ]
+}

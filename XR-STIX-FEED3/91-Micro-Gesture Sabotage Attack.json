@@ -1,0 +1,56 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--micro-gesture-sabotage-011",
+  "created": "2025-11-20T10:30:00.000Z",
+  "modified": "2025-11-20T10:30:00.000Z",
+  "name": "Micro-Gesture Sabotage Attack",
+  "description": "An attack that manipulates micro-gesture recognition models in XR systems so that subtle finger, wrist, or micro-movement gestures are interpreted incorrectly. This causes innocent or unintended gestures to trigger harmful, disruptive, or unintended in-world actions, enabling covert control manipulation or interaction sabotage.",
+  "attack_layers": [
+    "Gesture Recognition Layer",
+    "Interaction Input Layer",
+    "XR Motion Sensor Layer",
+    "Cognitive-Motor Interaction Layer"
+  ],
+  "capabilities": [
+    "Poisoning gesture recognition ML models",
+    "Remapping micro-gestures to incorrect commands",
+    "Triggering unintended actions with minimal user motion",
+    "Embedding invisible adversarial perturbations in gesture data",
+    "Hijacking high-precision finger tracking signals"
+  ],
+  "impact": {
+    "primary": [
+      "Loss of user control in interaction systems",
+      "Unintended activation of XR actions or UI triggers",
+      "Interaction sabotage during collaborative sessions",
+      "Covert manipulation of high-precision motor inputs"
+    ],
+    "secondary": [
+      "Breakdown in trust for gesture-based interfaces",
+      "Increased risk of motion-induced discomfort or confusion"
+    ]
+  },
+  "detection": [
+    "Anomaly detection on gesture-class mapping frequencies",
+    "Monitoring rapid gesture remapping events",
+    "Detecting ML model integrity deviations",
+    "Flagging unusual micro-gesture misclassification spikes",
+    "Cross-validating gesture logs with expected behavior patterns"
+  ],
+  "mitigations": [
+    "Model-hardening against adversarial gesture inputs",
+    "Gesture recognition integrity verification",
+    "Whitelisting stable gesture-class associations",
+    "Encrypted sensor-to-model input pipeline",
+    "Continuous calibration authentication"
+  ],
+  "source": "Model-generated XR security research",
+  "x_mitre_platforms": [ "Virtual Reality", "Augmented Reality", "Metaverse", "Mixed Reality" ],
+  "external_references": [
+    {
+      "source_name": "xr-gesture-security-lab",
+      "description": "Research on micro-gesture model vulnerabilities in immersive systems."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

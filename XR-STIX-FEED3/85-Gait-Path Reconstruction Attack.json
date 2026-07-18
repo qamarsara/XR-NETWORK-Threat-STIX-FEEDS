@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--gait-path-reconstruction-001",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--gait-path-reconstruction",
+      "created": "2025-11-20T12:00:00.000Z",
+      "name": "Adversarial Spatial Analysts",
+      "description": "Threat actors who analyze XR locomotion and gait metadata to reconstruct the user's real-world walking paths and physical room layout.",
+      "primary_motivation": "surveillance",
+      "aliases": [ "Spatial Profilers", "Locomotion Analysts" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--gait-path-reconstruction",
+      "created": "2025-11-20T12:05:00.000Z",
+      "name": "Gait-Path Reconstruction Attack",
+      "description": "An attack where adversaries harvest XR locomotion vectors, inertial measurements, stride length estimates, and orientation drifts to reconstruct the user's physical walking path and infer real-world room geometry."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-locomotion-tracking-systems",
+      "created": "2025-11-20T12:06:00.000Z",
+      "assets": [
+        "XR locomotion data",
+        "IMU movement logs",
+        "Gait tracking metadata",
+        "Spatial mapping buffers"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--exposed-locomotion-signals",
+      "created": "2025-11-20T12:07:00.000Z",
+      "name": "Unprotected XR Locomotion Signals",
+      "description": "Lack of encryption, aggregation, or obfuscation on XR locomotion metadata, allowing adversaries to reconstruct walking paths and infer room layouts."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--gait-path-reconstruction",
+      "created": "2025-11-20T12:08:00.000Z",
+      "name": "Indicators of Gait-Path Reconstruction Attempts",
+      "description": "Unusual high-frequency reads of locomotion vectors, repeated sampling of gait patterns, or suspicious access to movement logs.",
+      "pattern": "[x-motion:stride-pattern = 'high-frequency-sampling' OR x-locomotion:vector-capture-rate > 120]",
+      "valid_from": "2025-11-20T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--gait-path-protection",
+      "created": "2025-11-20T12:10:00.000Z",
+      "name": "Mitigation for Gait-Path Reconstruction Attacks",
+      "description": "Implement locomotion data obfuscation, quantization, and adaptive noise injection. Restrict access to raw movement logs and apply on-device aggregation to reduce reconstructability."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--gait-reconstruction",
+      "impact": "Real-world layout inference, privacy invasion, environmental profiling",
+      "description": "Attackers can reconstruct the physical environment, infer room shape, identify obstacles, and map personal movement routines."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--gait-path-history",
+      "source_name": "Historical Context",
+      "description": "Research on gait analysis and environment reconstruction using inertial measurement units and XR locomotion datasets."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--gait-anomaly-monitoring",
+      "created": "2025-11-20T12:12:00.000Z",
+      "name": "Detection Mechanisms for Gait-Path Reconstruction",
+      "description": "Monitor access patterns to locomotion data, detect abnormal sampling rates, and verify gait metadata request behavior."
+    }
+  ]
+}

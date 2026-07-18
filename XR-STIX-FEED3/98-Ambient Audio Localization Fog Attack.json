@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--audio-spatial-fogger",
+      "created": "2025-04-11T12:00:00.000Z",
+      "name": "Audio Spatialization Disruptors",
+      "description": "Threat actors who degrade or manipulate 3D positional audio cues in XR environments by flattening spatialization layers.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Spatial Audio Scramblers", "Sound Localization Attackers" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--ambient-audio-localization-fog",
+      "created": "2025-04-11T12:05:00.000Z",
+      "name": "Ambient Audio Localization Fog Attack",
+      "description": "Adversaries destroy directional hearing cues by flattening or overriding 3D audio spatialization layers, making sound sources appear directionless or diffused."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-audio-engines-spatialization",
+      "created": "2025-04-11T12:06:00.000Z",
+      "assets": [
+        "Spatial audio engines",
+        "3D audio localization pipelines",
+        "Binaural processing subsystems"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-spatial-audio-validation",
+      "created": "2025-04-11T12:07:00.000Z",
+      "name": "Weak Spatial Audio Validation",
+      "description": "XR platforms lacking directional audio integrity checks allow attackers to inject non-directional sound layers that suppress true spatial cues."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--flattened-spatial-audio-spectrum",
+      "created": "2025-04-11T12:08:00.000Z",
+      "name": "Indicators of Audio Localization Fog",
+      "description": "Loss of interaural time differences, uniform sound intensity across both channels, or disappearance of directional cues.",
+      "pattern": "[x-audio:directional-variance = 0 AND x-audio:interaural-delta < 0.01]",
+      "valid_from": "2025-04-11T12:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--spatial-audio-hardening",
+      "created": "2025-04-11T12:12:00.000Z",
+      "name": "Mitigation for Audio Localization Fog",
+      "description": "Implement spatial audio integrity scoring, enforce directional metadata validation, prevent mixed-channel audio overrides, and apply anomaly filters to binaural cues."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--disorientation-situational-awareness-loss",
+      "impact": "Loss of spatial awareness, confusion, navigation errors",
+      "description": "Flattened audio cues can impair a user's ability to detect approaching objects or avatars, causing significant disorientation and reducing situational awareness in XR environments."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--3d-audio-attack-research",
+      "source_name": "Historical Context",
+      "description": "Research on audio spoofing and 3D spatial manipulation shows how adversaries can override binaural cues to obscure sound localization."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--spatial-audio-spectrum-monitoring",
+      "created": "2025-04-11T12:15:00.000Z",
+      "name": "Detection Mechanisms for Audio Localization Fog",
+      "description": "Analyze interaural intensity differences, monitor directional cue coherence, and detect anomalies in spatial audio rendering pipelines."
+    }
+  ]
+}

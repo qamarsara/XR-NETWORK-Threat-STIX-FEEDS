@@ -1,0 +1,61 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--multi-user-spatial-integrity-spoofing-013",
+  "created": "2025-11-20T11:00:00.000Z",
+  "modified": "2025-11-20T11:00:00.000Z",
+  "name": "Multi-User Spatial Integrity Spoofing",
+  "description": "An attack where adversaries forge or manipulate authoritative multi-user spatial map updates, causing shared XR environments to be rewritten with incorrect geometry, object placement, or anchor states. This disrupts collaborative XR experiences and can mislead multiple participants simultaneously.",
+  "attack_layers": [
+    "Shared Spatial Mapping Layer",
+    "SLAM Synchronization Layer",
+    "Multi-User Collaboration Layer",
+    "Environment Anchoring Layer"
+  ],
+  "capabilities": [
+    "Injecting forged spatial map updates",
+    "Poisoning shared anchors or reference points",
+    "Desynchronizing multi-user scene understanding",
+    "Overriding authoritative map broadcasts",
+    "Manipulating collaborative geometry reconstruction"
+  ],
+  "impact": {
+    "primary": [
+      "Breakdown of multi-user spatial consistency",
+      "Misalignment of shared objects and collaborative tools",
+      "False environment perception for multiple users",
+      "Desynchronization of SLAM meshes"
+    ],
+    "secondary": [
+      "Reduced trust in shared spatial mapping systems",
+      "Potential physical risk from incorrect environment cues"
+    ]
+  },
+  "detection": [
+    "Cross-user SLAM map consistency verification",
+    "Detection of conflicting anchor authority updates",
+    "Monitoring sudden spatial mesh divergence",
+    "Sanity checks on shared reference geometry",
+    "Flagging unauthorized map-broadcast sources"
+  ],
+  "mitigations": [
+    "Cryptographic signing of spatial map updates",
+    "Authority validation for anchor propagation",
+    "Redundant spatial coherence cross-checks",
+    "Secure multi-user SLAM synchronization protocols",
+    "Strict update provenance verification"
+  ],
+  "source": "Model-generated XR security research",
+  "x_mitre_platforms": [
+    "Virtual Reality",
+    "Augmented Reality",
+    "Mixed Reality",
+    "Metaverse"
+  ],
+  "external_references": [
+    {
+      "source_name": "xr-spatial-mapping-security",
+      "description": "Research on vulnerabilities in shared spatial mapping ecosystems."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

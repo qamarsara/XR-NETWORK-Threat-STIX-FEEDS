@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-render-plane-manipulators",
+      "created": "2025-04-04T14:00:00.000Z",
+      "name": "XR Render Plane Manipulators",
+      "description": "Adversaries manipulating XR rendering planes to misalign virtual and real-world overlays.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Plane Desync Operators", "Spatial Distortion Actors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--reality-plane-misalignment",
+      "created": "2025-04-04T14:05:00.000Z",
+      "name": "Reality Plane Misalignment Attack",
+      "description": "An attack where adversaries shift the XR rendering plane, causing virtual and real-world objects to misalign."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-rendering-engine-depth-mapping",
+      "created": "2025-04-04T14:06:00.000Z",
+      "assets": [
+        "XR rendering engine",
+        "Depth-mapping systems",
+        "Virtual-real alignment modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--unstable-render-plane-calibration",
+      "created": "2025-04-04T14:07:00.000Z",
+      "name": "Unstable Render Plane Calibration",
+      "description": "Weaknesses in calibration and alignment logic that allow shifting of the XR rendering plane."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--render-plane-drift",
+      "created": "2025-04-04T14:08:00.000Z",
+      "name": "Indicators of Render Plane Misalignment",
+      "description": "Inconsistent depth perception and drifting alignment between virtual and physical objects.",
+      "pattern": "[x-render:alignment_offset > 0.25 AND x-depthmap:stability = 'unstable']",
+      "valid_from": "2025-04-04T14:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--render-plane-hardening",
+      "created": "2025-04-04T14:10:00.000Z",
+      "name": "Mitigation for Render Plane Misalignment",
+      "description": "Enhance calibration routines, enforce real-time plane validation, and lock render planes to verified depth anchors."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--spatial-confusion-user-disorientation",
+      "impact": "User disorientation, navigation errors, interaction failures",
+      "description": "Misalignment between real and virtual objects can cause confusion, collisions, and impaired task performance."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--render-plane-distortion-history",
+      "source_name": "Historical Context",
+      "description": "Research on XR rendering instability and alignment drift incidents."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--alignment-anomaly-monitoring",
+      "created": "2025-04-04T14:12:00.000Z",
+      "name": "Detection Mechanisms for Render Plane Misalignment",
+      "description": "Monitor alignment offsets and validate depth-map consistency to detect plane manipulation attempts."
+    }
+  ]
+}

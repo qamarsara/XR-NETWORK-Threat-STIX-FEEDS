@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-spatial-map-forger",
+      "created": "2025-04-10T11:00:00.000Z",
+      "name": "Spatial Map Forgers",
+      "description": "Threat actors capable of forging or injecting spatial map updates to manipulate multi-user XR environments.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Spatial Impersonators", "Environment Spoofers" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--multi-user-spatial-integrity-spoofing",
+      "created": "2025-04-10T11:05:00.000Z",
+      "name": "Multi-User Spatial Integrity Spoofing",
+      "description": "Attackers forge or manipulate authoritative spatial map updates, causing other users to perceive distorted room geometry, misplaced virtual objects, or altered shared environment boundaries."
+    },
+    {
+      "type": "target",
+      "id": "target--shared-xr-spatial-mapping-systems",
+      "created": "2025-04-10T11:06:00.000Z",
+      "assets": [
+        "Spatial mapping engines",
+        "Shared environment anchors",
+        "Multi-user synchronization protocols"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-anchor-authentication",
+      "created": "2025-04-10T11:07:00.000Z",
+      "name": "Weak Spatial Anchor Authentication",
+      "description": "Failure to cryptographically validate spatial anchors allows malicious clients to inject false geometry or override environment boundaries."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--spatial-map-desync-anomalies",
+      "created": "2025-04-10T11:08:00.000Z",
+      "name": "Indicators of Spatial Integrity Spoofing",
+      "description": "Frequent anchor desynchronization, mismatched geometry between clients, or sudden changes in shared room boundaries.",
+      "pattern": "[x-spatial:anchor-sync = 'conflict' OR x-environment:geometry-shift > 0.25]",
+      "valid_from": "2025-04-10T11:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--spatial-anchor-hardening",
+      "created": "2025-04-10T11:15:00.000Z",
+      "name": "Mitigation for Spatial Integrity Spoofing",
+      "description": "Use authenticated spatial anchors, cryptographically signed map updates, quorum-based validation in multi-user rooms, and periodic environment checksum verification."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--environment-manipulation-user-risk",
+      "impact": "Disorientation, unsafe physical navigation, collaborative disruption",
+      "description": "Malicious spatial map changes can cause physical safety risks, conflicting environmental interactions, and compromised shared experiences in XR."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--spatial-tampering-research",
+      "source_name": "Historical Context",
+      "description": "Studies on adversarial spatial map manipulation demonstrate the risk of falsified anchors in AR cloud systems and collaborative XR experiences."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--spatial-consistency-monitoring",
+      "created": "2025-04-10T11:18:00.000Z",
+      "name": "Detection Mechanisms for Spatial Spoofing",
+      "description": "Monitor for inconsistent anchor positions across clients, validate geometry checksums, and detect unauthorized map update sources."
+    }
+  ]
+}

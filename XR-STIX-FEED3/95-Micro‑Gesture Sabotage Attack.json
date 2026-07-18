@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-gesture-adversary",
+      "created": "2025-04-10T09:00:00.000Z",
+      "name": "Gesture Manipulation Adversaries",
+      "description": "Threat actors exploiting micro-gesture recognition systems in XR to trigger unintended or malicious user actions.",
+      "primary_motivation": "disruption",
+      "aliases": [ "Gesture Spoofers", "Motion Injection Actors" ],
+      "sophistication": "intermediate",
+      "confidence": 85
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--micro-gesture-sabotage",
+      "created": "2025-04-10T09:05:00.000Z",
+      "name": "Micro-Gesture Sabotage Attack",
+      "description": "Adversaries manipulate micro-gesture detection models by injecting subtle motion cues that cause the XR system to register unintended gestures, leading to unintended actions such as forced purchases, UI manipulation, or avatar misbehavior."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-gesture-engines-hand-tracking",
+      "created": "2025-04-10T09:06:00.000Z",
+      "assets": [
+        "Hand-tracking engines",
+        "Gesture recognition models",
+        "Avatar motion systems"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--gesture-model-drift",
+      "created": "2025-04-10T09:07:00.000Z",
+      "name": "Gesture Model Drift and Weak Calibration",
+      "description": "XR systems relying on poorly calibrated gesture recognition models allow attackers to exploit drift or noise, enabling injection of subtle signals that misclassify gestures or actions."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--unexpected-gesture-transitions",
+      "created": "2025-04-10T09:08:00.000Z",
+      "name": "Indicators of Micro-Gesture Manipulation",
+      "description": "Sudden gesture transitions, micro-motions inconsistent with user biomechanics, or repeated sub-threshold motion spikes triggering system actions.",
+      "pattern": "[x-gesture:model-confidence < 0.40 AND x-motion:micro-movement = 'inconsistent']",
+      "valid_from": "2025-04-10T09:08:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--gesture-model-hardening",
+      "created": "2025-04-10T09:20:00.000Z",
+      "name": "Mitigation for Micro?Gesture Sabotage",
+      "description": "Apply biomechanical validation layers, enforce stronger calibration protocols, implement temporal smoothing filters, and restrict sensitive XR interactions behind multi-modal verification such as gaze + gesture or voice + gesture authentication."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--forced-actions-avatar-misbehavior",
+      "impact": "Unintended system actions, avatar misbehavior, unauthorized interactions, user frustration",
+      "description": "Manipulating micro-gesture detection may cause forced actions, embarrassing avatar motions, or accidental purchases, harming user trust and platform integrity."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--gesture-research-history",
+      "source_name": "Historical Context",
+      "description": "Documented failures of gesture classifiers in XR and gaming systems where noise-induced gestures caused unintentional UI interactions."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--gesture-anomaly-monitoring",
+      "created": "2025-04-10T09:25:00.000Z",
+      "name": "Detection Mechanisms for Gesture Manipulation",
+      "description": "Monitor gesture confidence distributions, detect inconsistent micro-motion patterns, and compare gesture logs with biomechanical limits to identify injected or spoofed gestures."
+    }
+  ]
+}

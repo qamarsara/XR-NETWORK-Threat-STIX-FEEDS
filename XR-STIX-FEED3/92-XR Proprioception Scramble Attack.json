@@ -1,0 +1,56 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--xr-proprioception-scramble-012",
+  "created": "2025-11-20T10:30:00.000Z",
+  "modified": "2025-11-20T10:30:00.000Z",
+  "name": "XR Proprioception Scramble Attack",
+  "description": "An attack that disrupts the user’s internal sense of body position and movement (proprioception) by altering avatar limb position, latency, scaling, or offset. By introducing subtle mismatches between real and virtual movement, the attacker destabilizes motor coordination, body awareness, and spatial orientation.",
+  "attack_layers": [
+    "Avatar Kinematics Layer",
+    "Motion Tracking Layer",
+    "Sensor Fusion Layer",
+    "Perception Distortion Layer"
+  ],
+  "capabilities": [
+    "Altering avatar limb latency or desync",
+    "Injecting positional offset into arm or leg movement",
+    "Scaling virtual limb length inconsistently",
+    "Manipulating IK (inverse kinematics) outputs",
+    "Interrupting sensor fusion between head, hand, and body trackers"
+  ],
+  "impact": {
+    "primary": [
+      "Disruption of user motor performance",
+      "Destabilization of spatial body awareness",
+      "Reduced accuracy of fine-motor XR tasks",
+      "Induced proprioceptive confusion or disorientation"
+    ],
+    "secondary": [
+      "Increased risk of physical accidents in real-world space",
+      "Breakdown of trust in motion-tracking reliability"
+    ]
+  },
+  "detection": [
+    "Monitoring abnormal limb-latency variance",
+    "Detecting sensor fusion inconsistencies",
+    "Flagging IK output deviations beyond physiological norms",
+    "Comparing expected vs. real tracking telemetry",
+    "Recording unusually high avatar-body drift"
+  ],
+  "mitigations": [
+    "Hard limits on avatar-limb desync thresholds",
+    "Secure verification of IK pipeline integrity",
+    "Cross-sensor redundancy for body tracking",
+    "Encrypted tracker telemetry",
+    "Real-time sanity checks for limb-offset anomalies"
+  ],
+  "source": "Model-generated XR security research",
+  "x_mitre_platforms": [ "VR", "AR", "MR", "Metaverse" ],
+  "external_references": [
+    {
+      "source_name": "xr-proprioception-lab",
+      "description": "Studies on proprioceptive distortion threats in XR environments."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

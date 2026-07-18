@@ -1,0 +1,56 @@
+{
+  "type": "attack-pattern",
+  "id": "attack-pattern--reactive-avatar-skin-injection-001",
+  "created": "2025-11-20T10:00:00.000Z",
+  "modified": "2025-11-20T10:00:00.000Z",
+  "name": "Reactive Avatar Skin Injection Attack",
+  "description": "An attack where adversaries inject dynamic avatar skin effects (color shifts, flickering textures, micro-animations) to covertly transmit signals or influence user perception. The dynamic visual patterns allow attackers to exchange hidden messages between compromised avatars or modulate victim attention without being detected.",
+  "attack_layers": [
+    "Metaverse Interaction Layer",
+    "Avatar Rendering Layer",
+    "Social Presence Layer",
+    "Perception Manipulation Layer"
+  ],
+  "capabilities": [
+    "Injecting real-time avatar texture modifications",
+    "Triggering color or pattern flickers to encode signals",
+    "Bypassing standard avatar appearance validation",
+    "Embedding covert communication in skin shaders",
+    "Redirecting user attention through reactive visual cues"
+  ],
+  "impact": {
+    "primary": [
+      "Covert data exchange between malicious avatars",
+      "Psychological influence through reactive stimuli",
+      "Breaking content authenticity and visual trust",
+      "Interference with social decision-making in XR"
+    ],
+    "secondary": [
+      "Potential triggering of discomfort or sensory overload",
+      "Manipulation of avatar-based identity markers"
+    ]
+  },
+  "detection": [
+    "Monitoring abnormal shader refresh frequencies",
+    "Tracking unusual per-frame texture updates",
+    "Detecting off-pattern color oscillations",
+    "Analyzing avatar appearance logs for rapid variations",
+    "XR server-side verification of skin-change rate limits"
+  ],
+  "mitigations": [
+    "Rate-limiting skin or texture changes per avatar",
+    "Server-side shader integrity checks",
+    "Disallowing unverified dynamic skin effects",
+    "Enforcing cryptographic signatures for avatar assets",
+    "Applying anomaly detection to avatar rendering telemetry"
+  ],
+  "source": "Model-generated XR security research",
+  "x_mitre_platforms": [ "Metaverse", "Virtual Reality", "Augmented Reality", "Mixed Reality" ],
+  "external_references": [
+    {
+      "source_name": "xr-threat-lab",
+      "description": "Research on avatar-based covert communication channels in immersive environments."
+    }
+  ],
+  "object_marking_refs": [ "marking-definition--public" ]
+}

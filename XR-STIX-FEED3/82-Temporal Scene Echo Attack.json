@@ -1,0 +1,76 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--xr-temporal-desync-operators",
+      "created": "2025-04-04T14:20:00.000Z",
+      "name": "Temporal Desynchronization Operators",
+      "description": "Adversaries exploiting XR update cycles to create delayed, looping, or time-shifted environment responses.",
+      "primary_motivation": "psychological manipulation",
+      "aliases": [ "Scene Echo Injectors", "Temporal Loop Actors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--temporal-scene-echo",
+      "created": "2025-04-04T14:25:00.000Z",
+      "name": "Temporal Scene Echo Attack",
+      "description": "An attack where world updates are delayed or echoed, creating time-shifted feedback loops for the user."
+    },
+    {
+      "type": "target",
+      "id": "target--xr-world-update-engine",
+      "created": "2025-04-04T14:26:00.000Z",
+      "assets": [
+        "World update engine",
+        "Temporal rendering scheduler",
+        "Scene synchronization modules"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--temporal-buffer-overflow",
+      "created": "2025-04-04T14:27:00.000Z",
+      "name": "Temporal Buffer Overflow",
+      "description": "Weaknesses in XR temporal buffering and synchronization allow delayed scene replay or echo injection."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--temporal-desync-patterns",
+      "created": "2025-04-04T14:28:00.000Z",
+      "name": "Indicators of Temporal Scene Echoing",
+      "description": "Repeated scene frames or abnormal delays between spatial updates.",
+      "pattern": "[x-render:frame_delay > 150 AND x-timing:echo_count >= 1]",
+      "valid_from": "2025-04-04T14:28:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--temporal-sync-hardening",
+      "created": "2025-04-04T14:30:00.000Z",
+      "name": "Mitigation for Temporal Scene Echo",
+      "description": "Apply strict temporal synchronization, enforce bounded update delays, and monitor for repeated buffer outputs."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--temporal-disorientation-performance-loss",
+      "impact": "Temporal disorientation, task performance degradation, impaired spatial awareness",
+      "description": "Echoing or delayed updates destabilize user perception and reduce accuracy in immersive tasks."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--temporal-desync-history",
+      "source_name": "Historical Context",
+      "description": "Documented studies of time-based desynchronization in VR/AR rendering pipelines."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--timing-anomaly-detection",
+      "created": "2025-04-04T14:32:00.000Z",
+      "name": "Detection Mechanisms for Temporal Scene Echo",
+      "description": "Monitor frame timing irregularities and echo-loop artifacts to detect temporal desynchronization attacks."
+    }
+  ]
+}

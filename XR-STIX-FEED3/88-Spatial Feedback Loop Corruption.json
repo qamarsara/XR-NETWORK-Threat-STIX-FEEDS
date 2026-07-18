@@ -1,0 +1,78 @@
+{
+  "type": "bundle",
+  "spec_version": "2.1",
+  "id": "bundle--spatial-feedback-loop-corruption-001",
+  "objects": [
+    {
+      "type": "threat-actor",
+      "id": "threat-actor--spatial-feedback-loop",
+      "created": "2025-11-20T13:20:00.000Z",
+      "name": "SLAM Feedback Loop Corruptors",
+      "description": "Threat actors who inject errors into XR spatial feedback loops (SLAM), causing drifting meshes, collapsing geometry, or self-colliding world reconstructions.",
+      "primary_motivation": "environmental disruption",
+      "aliases": [ "Spatial Loop Saboteurs", "Mesh Distortion Actors" ],
+      "sophistication": "advanced",
+      "confidence": 90
+    },
+    {
+      "type": "attack-pattern",
+      "id": "attack-pattern--spatial-feedback-loop-corruption",
+      "created": "2025-11-20T13:25:00.000Z",
+      "name": "Spatial Feedback Loop Corruption",
+      "description": "An attack pattern where adversaries corrupt SLAM feedback loops, causing drifting meshes, looping geometry, or unstable world reconstruction."
+    },
+    {
+      "type": "target",
+      "id": "target--slam-feedback-system",
+      "created": "2025-11-20T13:26:00.000Z",
+      "assets": [
+        "SLAM feedback loops",
+        "Spatial mapping kernels",
+        "World mesh buffers",
+        "Environmental reconstruction pipelines"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "id": "vulnerability--weak-slam-integrity-checks",
+      "created": "2025-11-20T13:27:00.000Z",
+      "name": "Weak SLAM Integrity Validation",
+      "description": "Lack of validation in SLAM loop updates allows adversaries to inject malformed meshes or corrupted feedback signals."
+    },
+    {
+      "type": "indicator",
+      "id": "indicator--spatial-feedback-loop-corruption",
+      "created": "2025-11-20T13:28:00.000Z",
+      "name": "Indicators of SLAM Loop Corruption",
+      "description": "Mesh vertices shifting unpredictably, self-colliding geometry, or non-deterministic SLAM update frequency.",
+      "pattern": "[x-slam:mesh-state = 'drift' OR x-slam:update-frequency < 0.5]",
+      "valid_from": "2025-11-20T13:28:00.000Z"
+    },
+    {
+      "type": "course-of-action",
+      "id": "course-of-action--slam-loop-hardening",
+      "created": "2025-11-20T13:30:00.000Z",
+      "name": "Mitigation for Spatial Feedback Loop Corruption",
+      "description": "Implement strict SLAM integrity validation, use multi-sensor redundancy, verify mesh evolution consistency, and apply checksum-based scene updates."
+    },
+    {
+      "type": "impact-assessment",
+      "id": "impact-assessment--spatial-feedback-loop-impact",
+      "impact": "Spatial drift, mesh instability, world reconstruction failure",
+      "description": "Corrupted SLAM loops can cause severe environmental distortion, leading to motion sickness, unsafe navigation, and scene instability."
+    },
+    {
+      "type": "external-reference",
+      "id": "external-reference--slam-loop-history",
+      "source_name": "Historical Context",
+      "description": "Research on SLAM poisoning attacks in robotics and XR demonstrates susceptibility of mapping pipelines to corrupted feedback input."
+    },
+    {
+      "type": "detection-method",
+      "id": "detection-method--slam-loop-anomaly-detection",
+      "created": "2025-11-20T13:32:00.000Z",
+      "name": "Detection Mechanisms for SLAM Loop Corruption",
+      "description": "Monitor mesh coherence, validate SLAM feedback consistency, and detect anomalous spatial mapping frequencies."
+    }
+  ]
+}
