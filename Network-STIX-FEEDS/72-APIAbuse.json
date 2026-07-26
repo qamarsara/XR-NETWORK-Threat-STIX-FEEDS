@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--api-abuse",
+            "created": "2025-02-04T14:00:00.000Z",
+            "name": "API Abuse Attackers",
+            "description": "Attackers exploit APIs through excessive requests, unauthorized access, or business logic abuse.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "data-theft",
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--api-abuse",
+            "created": "2025-02-04T14:01:00.000Z",
+            "name": "API Abuse"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--api-abuse",
+            "created": "2025-02-04T14:02:00.000Z",
+            "name": "API Abuse Indicators",
+            "description": "Excessive API requests and abnormal endpoint access.",
+            "pattern": "[network-traffic:dst_port = 443]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--api-abuse",
+            "created": "2025-02-04T14:03:00.000Z",
+            "name": "Mitigation for API Abuse",
+            "description": "Implement rate limiting, API authentication, authorization checks, logging, monitoring, and API gateways."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--api-abuse",
+            "created": "2025-02-04T14:04:00.000Z",
+            "name": "Weak API Access Control",
+            "description": "API lacks sufficient authentication or authorization controls."
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--xss",
+            "created": "2025-02-03T11:00:00.000Z",
+            "name": "Cross-Site Scripting Attackers",
+            "description": "Attackers inject malicious JavaScript into web pages viewed by users.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "credential-theft",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--xss",
+            "created": "2025-02-03T11:01:00.000Z",
+            "name": "Cross-Site Scripting",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-63"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--xss",
+            "created": "2025-02-03T11:02:00.000Z",
+            "name": "XSS Indicators",
+            "description": "Injected JavaScript observed in HTTP responses.",
+            "pattern": "[artifact:payload_bin MATCHES '.*<script>.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--xss",
+            "created": "2025-02-03T11:03:00.000Z",
+            "name": "Mitigation for Cross-Site Scripting",
+            "description": "Validate user input, encode output, implement Content Security Policy (CSP), sanitize HTML, and use secure frameworks."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--xss",
+            "created": "2025-02-03T11:04:00.000Z",
+            "name": "Improper Output Encoding",
+            "description": "Application renders untrusted user input without proper escaping."
+        }
+    ]
+}

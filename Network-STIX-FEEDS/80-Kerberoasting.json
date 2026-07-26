@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--kerberoasting",
+            "created": "2025-02-07T16:00:00.000Z",
+            "name": "Kerberoasting Attackers",
+            "description": "Attackers request Kerberos service tickets and crack them offline to obtain service account passwords.",
+            "threat_actor_types": [
+                "hacker",
+                "crime-syndicate"
+            ],
+            "primary_motivation": "privilege-escalation",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--kerberoasting",
+            "created": "2025-02-07T16:01:00.000Z",
+            "name": "Kerberoasting"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--kerberoasting",
+            "created": "2025-02-07T16:02:00.000Z",
+            "name": "Kerberoasting Indicators",
+            "description": "Abnormal Kerberos service ticket requests.",
+            "pattern": "[windows-registry-key:key MATCHES '.*Kerberos.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--kerberoasting",
+            "created": "2025-02-07T16:03:00.000Z",
+            "name": "Mitigation for Kerberoasting",
+            "description": "Use strong service account passwords, deploy managed service accounts (gMSA), monitor Kerberos ticket requests, and enforce least privilege."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--kerberoasting",
+            "created": "2025-02-07T16:04:00.000Z",
+            "name": "Weak Service Account Passwords",
+            "description": "Kerberos service account credentials can be cracked offline."
+        }
+    ]
+}

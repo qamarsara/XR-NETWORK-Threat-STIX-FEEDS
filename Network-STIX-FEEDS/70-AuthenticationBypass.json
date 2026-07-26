@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--authentication-bypass",
+            "created": "2025-02-04T12:00:00.000Z",
+            "name": "Authentication Bypass Attackers",
+            "description": "Attackers circumvent authentication controls to gain unauthorized access.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "unauthorized-access",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--authentication-bypass",
+            "created": "2025-02-04T12:01:00.000Z",
+            "name": "Authentication Bypass"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--authentication-bypass",
+            "created": "2025-02-04T12:02:00.000Z",
+            "name": "Authentication Bypass Indicators",
+            "description": "Successful access without valid authentication tokens.",
+            "pattern": "[user-account:is_privileged = true]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--authentication-bypass",
+            "created": "2025-02-04T12:03:00.000Z",
+            "name": "Mitigation for Authentication Bypass",
+            "description": "Implement strong authentication, MFA, secure session validation, regular security testing, and patch authentication vulnerabilities."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--authentication-bypass",
+            "created": "2025-02-04T12:04:00.000Z",
+            "name": "Broken Authentication Logic",
+            "description": "Application improperly validates authentication credentials."
+        }
+    ]
+}

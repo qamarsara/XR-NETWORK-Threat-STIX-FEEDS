@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--lotl",
+            "created": "2025-02-08T14:00:00.000Z",
+            "name": "Living-off-the-Land Attackers",
+            "description": "Attackers abuse legitimate system utilities such as PowerShell, WMI, CertUtil, or PsExec to avoid detection.",
+            "threat_actor_types": [
+                "advanced-persistent-threat"
+            ],
+            "primary_motivation": "stealth",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--lotl",
+            "created": "2025-02-08T14:01:00.000Z",
+            "name": "Living-off-the-Land"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--lotl",
+            "created": "2025-02-08T14:02:00.000Z",
+            "name": "LotL Indicators",
+            "description": "Abnormal PowerShell, WMI, or CertUtil execution.",
+            "pattern": "[process:name = 'powershell.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--lotl",
+            "created": "2025-02-08T14:03:00.000Z",
+            "name": "Mitigation for Living-off-the-Land",
+            "description": "Enable PowerShell logging, deploy application control, monitor LOLBins, restrict scripting, and use EDR."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--trusted-system-tools",
+            "created": "2025-02-08T14:04:00.000Z",
+            "name": "Trusted Administrative Tools",
+            "description": "Legitimate administrative utilities can be abused by attackers."
+        }
+    ]
+}

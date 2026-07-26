@@ -1,0 +1,61 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--plugx",
+            "created": "2025-02-01T17:00:00.000Z",
+            "name": "PlugX Operators",
+            "description": "Advanced persistent threat groups using PlugX for espionage and long-term persistence.",
+            "threat_actor_types": [
+                "nation-state"
+            ],
+            "primary_motivation": "espionage",
+            "aliases": [
+                "Korplug",
+                "PlugX"
+            ],
+            "sophistication": "advanced",
+            "confidence": 98
+        },
+        {
+            "type": "malware",
+            "id": "malware--plugx",
+            "created": "2025-02-01T17:01:00.000Z",
+            "name": "PlugX RAT",
+            "is_family": true,
+            "malware_types": [
+                "remote-access-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--plugx",
+            "created": "2025-02-01T17:02:00.000Z",
+            "name": "PlugX Indicators",
+            "description": "DLL side-loading and encrypted C2 communication.",
+            "pattern": "[file:hashes.'SHA-256' MATCHES '.+']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--plugx",
+            "created": "2025-02-01T17:03:00.000Z",
+            "name": "Mitigation for PlugX",
+            "description": "Monitor DLL side-loading, deploy EDR, enforce application control, segment networks, and continuously monitor C2 traffic."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--plugx",
+            "created": "2025-02-01T17:04:00.000Z",
+            "name": "DLL Side-Loading Weakness",
+            "description": "Unsigned DLLs loaded by trusted applications allow PlugX execution.",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-471"
+                }
+            ]
+        }
+    ]
+}

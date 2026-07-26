@@ -1,0 +1,59 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--nanocore",
+            "created": "2025-02-01T13:00:00.000Z",
+            "name": "NanoCore RAT Operators",
+            "description": "Attackers using NanoCore RAT for espionage and remote administration.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "credential-theft",
+            "aliases": [
+                "NanoCore"
+            ],
+            "confidence": 93
+        },
+        {
+            "type": "malware",
+            "id": "malware--nanocore",
+            "created": "2025-02-01T13:01:00.000Z",
+            "name": "NanoCore RAT",
+            "is_family": true,
+            "malware_types": [
+                "remote-access-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--nanocore",
+            "created": "2025-02-01T13:02:00.000Z",
+            "name": "NanoCore Indicators",
+            "description": "Unexpected remote desktop sessions and encrypted C2 traffic.",
+            "pattern": "[process:name = 'NanoCore.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--nanocore",
+            "created": "2025-02-01T13:03:00.000Z",
+            "name": "Mitigation for NanoCore RAT",
+            "description": "Disable Office macros, apply endpoint protection, monitor PowerShell execution, and isolate infected hosts."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--office-macros",
+            "created": "2025-02-01T13:04:00.000Z",
+            "name": "Malicious Office Macros",
+            "description": "Execution of embedded VBA macros enables NanoCore infection.",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-173"
+                }
+            ]
+        }
+    ]
+}

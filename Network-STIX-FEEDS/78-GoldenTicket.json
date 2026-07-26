@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--golden-ticket",
+            "created": "2025-02-07T18:00:00.000Z",
+            "name": "Golden Ticket Attackers",
+            "description": "Attackers forge Kerberos Ticket Granting Tickets (TGTs) using the KRBTGT account hash to obtain persistent domain-wide access.",
+            "threat_actor_types": [
+                "advanced-persistent-threat",
+                "crime-syndicate"
+            ],
+            "primary_motivation": "privilege-escalation",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--golden-ticket",
+            "created": "2025-02-07T18:01:00.000Z",
+            "name": "Golden Ticket"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--golden-ticket",
+            "created": "2025-02-07T18:02:00.000Z",
+            "name": "Golden Ticket Indicators",
+            "description": "Forged Kerberos TGTs with abnormal lifetimes or privileges.",
+            "pattern": "[process:name = 'lsass.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--golden-ticket",
+            "created": "2025-02-07T18:03:00.000Z",
+            "name": "Mitigation for Golden Ticket",
+            "description": "Protect Domain Controllers, rotate the KRBTGT account password twice after compromise, enable privileged access management, monitor Kerberos anomalies, and enforce least privilege."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--golden-ticket",
+            "created": "2025-02-07T18:04:00.000Z",
+            "name": "Compromised KRBTGT Account",
+            "description": "Compromise of the KRBTGT account enables attackers to forge Kerberos tickets."
+        }
+    ]
+}

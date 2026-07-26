@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--syn-flood",
+            "created": "2025-02-05T09:00:00.000Z",
+            "name": "SYN Flood Attackers",
+            "description": "Attackers overwhelm a target by sending numerous TCP SYN packets, exhausting server resources and preventing legitimate connections.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--syn-flood",
+            "created": "2025-02-05T09:01:00.000Z",
+            "name": "TCP SYN Flood",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-125"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--syn-flood",
+            "created": "2025-02-05T09:02:00.000Z",
+            "name": "SYN Flood Indicators",
+            "description": "Large volume of half-open TCP connections.",
+            "pattern": "[network-traffic:protocols[*] = 'tcp']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--syn-flood",
+            "created": "2025-02-05T09:03:00.000Z",
+            "name": "Mitigation for SYN Flood",
+            "description": "Enable SYN cookies, configure rate limiting, deploy DDoS protection, use load balancing, and monitor abnormal TCP connection rates."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--syn-flood",
+            "created": "2025-02-05T09:04:00.000Z",
+            "name": "Insufficient TCP Connection Protection",
+            "description": "Server resources can be exhausted by excessive incomplete TCP handshakes."
+        }
+    ]
+}

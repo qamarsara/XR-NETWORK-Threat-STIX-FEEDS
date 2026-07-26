@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--udp-flood",
+            "created": "2025-02-05T10:00:00.000Z",
+            "name": "UDP Flood Attackers",
+            "description": "Attackers flood the target with UDP packets to consume bandwidth and processing resources.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--udp-flood",
+            "created": "2025-02-05T10:01:00.000Z",
+            "name": "UDP Flood"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--udp-flood",
+            "created": "2025-02-05T10:02:00.000Z",
+            "name": "UDP Flood Indicators",
+            "description": "Abnormally high UDP traffic volume.",
+            "pattern": "[network-traffic:protocols[*] = 'udp']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--udp-flood",
+            "created": "2025-02-05T10:03:00.000Z",
+            "name": "Mitigation for UDP Flood",
+            "description": "Implement rate limiting, configure firewall filtering, deploy DDoS mitigation services, and monitor UDP traffic anomalies."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--udp-flood",
+            "created": "2025-02-05T10:04:00.000Z",
+            "name": "Unrestricted UDP Services",
+            "description": "Open UDP services can be abused to exhaust network resources."
+        }
+    ]
+}

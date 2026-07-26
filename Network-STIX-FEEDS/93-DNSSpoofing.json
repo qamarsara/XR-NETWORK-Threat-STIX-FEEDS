@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--dns-spoofing",
+            "created": "2025-02-05T14:00:00.000Z",
+            "name": "DNS Spoofing Attackers",
+            "description": "Attackers forge DNS responses to redirect victims to malicious destinations.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "credential-theft",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--dns-spoofing",
+            "created": "2025-02-05T14:01:00.000Z",
+            "name": "DNS Spoofing"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--dns-spoofing",
+            "created": "2025-02-05T14:02:00.000Z",
+            "name": "DNS Spoofing Indicators",
+            "description": "Unexpected DNS responses and altered DNS cache entries.",
+            "pattern": "[network-traffic:dst_port = 53]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--dns-spoofing",
+            "created": "2025-02-05T14:03:00.000Z",
+            "name": "Mitigation for DNS Spoofing",
+            "description": "Deploy DNSSEC, use encrypted DNS (DoH/DoT), secure DNS servers, monitor DNS records, and validate DNS responses."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--dns-spoofing",
+            "created": "2025-02-05T14:04:00.000Z",
+            "name": "DNS Cache Poisoning Weakness",
+            "description": "DNS resolver accepts forged or malicious DNS responses."
+        }
+    ]
+}

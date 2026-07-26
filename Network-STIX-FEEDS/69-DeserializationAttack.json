@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--xxe",
+            "created": "2025-02-04T10:00:00.000Z",
+            "name": "XXE Attackers",
+            "description": "Attackers exploit XML parsers that process external entities to disclose files or perform SSRF.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "data-theft",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--xxe",
+            "created": "2025-02-04T10:01:00.000Z",
+            "name": "XML External Entity Injection",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-611"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--xxe",
+            "created": "2025-02-04T10:02:00.000Z",
+            "name": "XXE Indicators",
+            "description": "XML requests containing external entity declarations.",
+            "pattern": "[artifact:payload_bin MATCHES '.*<!ENTITY.*SYSTEM.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--xxe",
+            "created": "2025-02-04T10:03:00.000Z",
+            "name": "Mitigation for XXE",
+            "description": "Disable external entity processing, use secure XML parsers, validate XML input, and implement least-privilege access."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--xxe",
+            "created": "2025-02-04T10:04:00.000Z",
+            "name": "Unsafe XML Parser Configuration",
+            "description": "XML parser allows processing of external entities."
+        }
+    ]
+}

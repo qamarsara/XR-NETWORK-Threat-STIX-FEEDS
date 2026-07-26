@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--xss-operators",
+            "created": "2025-06-01T12:00:00.000Z",
+            "name": "Web Session Hijackers",
+            "description": "Attackers injecting malicious scripts into web applications.",
+            "roles": [
+                "criminal"
+            ],
+            "primary_motivation": "credential-theft"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--xss",
+            "created": "2025-06-01T12:01:00.000Z",
+            "name": "Cross-Site Scripting",
+            "description": "Execution of attacker-controlled JavaScript within victim browsers.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-63"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--script-tags",
+            "created": "2025-06-01T12:02:00.000Z",
+            "name": "Malicious Script Injection",
+            "description": "Unexpected script tags appearing in user-generated content.",
+            "pattern": "[url:value MATCHES '.*<script>.*']"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--output-encoding",
+            "created": "2025-06-01T12:03:00.000Z",
+            "name": "Missing Output Encoding",
+            "description": "Application renders user input without sanitization."
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--sanitize-output",
+            "created": "2025-06-01T12:04:00.000Z",
+            "name": "Prevent XSS",
+            "description": "Sanitize user inputs, encode outputs, implement Content Security Policy, and validate user-generated content."
+        }
+    ]
+}

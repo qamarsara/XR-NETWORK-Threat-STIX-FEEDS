@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--stored-xss",
+            "created": "2025-02-03T12:00:00.000Z",
+            "name": "Stored XSS Attackers",
+            "description": "Attackers permanently store malicious JavaScript in a vulnerable application.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "credential-theft",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--stored-xss",
+            "created": "2025-02-03T12:01:00.000Z",
+            "name": "Stored Cross-Site Scripting",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-63"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--stored-xss",
+            "created": "2025-02-03T12:02:00.000Z",
+            "name": "Stored XSS Indicators",
+            "description": "Persistent malicious scripts served from the application database.",
+            "pattern": "[artifact:payload_bin MATCHES '.*<script>.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--stored-xss",
+            "created": "2025-02-03T12:03:00.000Z",
+            "name": "Mitigation for Stored XSS",
+            "description": "Sanitize user inputs before storage, encode output, enforce CSP, and validate HTML content."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--stored-xss",
+            "created": "2025-02-03T12:04:00.000Z",
+            "name": "Persistent User Input",
+            "description": "Application stores unsanitized user-supplied content."
+        }
+    ]
+}

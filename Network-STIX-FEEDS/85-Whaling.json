@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--whaling",
+            "created": "2025-02-07T11:00:00.000Z",
+            "name": "Whaling Attackers",
+            "description": "Attackers target executives and senior management with customized phishing campaigns.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--whaling",
+            "created": "2025-02-07T11:01:00.000Z",
+            "name": "Whaling"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--whaling",
+            "created": "2025-02-07T11:02:00.000Z",
+            "name": "Whaling Indicators",
+            "description": "Emails impersonating executives or business partners.",
+            "pattern": "[email-message:subject MATCHES '.*Urgent Payment.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--whaling",
+            "created": "2025-02-07T11:03:00.000Z",
+            "name": "Mitigation for Whaling",
+            "description": "Train executives, require verification of financial requests, enforce MFA, and deploy email authentication technologies."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--whaling",
+            "created": "2025-02-07T11:04:00.000Z",
+            "name": "Executive Trust Exploitation",
+            "description": "Senior personnel are targeted using convincing social engineering."
+        }
+    ]
+}

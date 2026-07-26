@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--apt",
+            "created": "2025-02-08T15:00:00.000Z",
+            "name": "Advanced Persistent Threat",
+            "description": "Highly skilled adversaries conduct long-term targeted campaigns for espionage or sabotage.",
+            "threat_actor_types": [
+                "advanced-persistent-threat",
+                "nation-state"
+            ],
+            "primary_motivation": "espionage",
+            "confidence": 100
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--apt",
+            "created": "2025-02-08T15:01:00.000Z",
+            "name": "Advanced Persistent Threat"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--apt",
+            "created": "2025-02-08T15:02:00.000Z",
+            "name": "APT Indicators",
+            "description": "Long-term persistence, beaconing, privilege escalation, and lateral movement.",
+            "pattern": "[network-traffic:dst_port = 443]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--apt",
+            "created": "2025-02-08T15:03:00.000Z",
+            "name": "Mitigation for APT",
+            "description": "Implement Zero Trust, continuous monitoring, EDR/XDR, threat hunting, network segmentation, and incident response."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--advanced-targeting",
+            "created": "2025-02-08T15:04:00.000Z",
+            "name": "Insufficient Advanced Threat Detection",
+            "description": "Organizations lack capabilities to detect stealthy long-term attacks."
+        }
+    ]
+}

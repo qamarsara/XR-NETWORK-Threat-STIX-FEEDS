@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--mitm",
+            "created": "2025-02-06T10:00:00.000Z",
+            "name": "Man-in-the-Middle Attackers",
+            "description": "Attackers intercept and manipulate communications between two parties.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "credential-theft",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--mitm",
+            "created": "2025-02-06T10:01:00.000Z",
+            "name": "Man-in-the-Middle"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--mitm",
+            "created": "2025-02-06T10:02:00.000Z",
+            "name": "MITM Indicators",
+            "description": "Unexpected certificate changes and modified network traffic.",
+            "pattern": "[network-traffic:protocols[*] = 'tls']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--mitm",
+            "created": "2025-02-06T10:03:00.000Z",
+            "name": "Mitigation for Man-in-the-Middle",
+            "description": "Use TLS, certificate pinning, VPNs, mutual authentication, and encrypted communication channels."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--mitm",
+            "created": "2025-02-06T10:04:00.000Z",
+            "name": "Unencrypted Network Communication",
+            "description": "Sensitive traffic is transmitted without encryption."
+        }
+    ]
+}

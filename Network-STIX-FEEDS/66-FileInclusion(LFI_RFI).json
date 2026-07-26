@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--file-inclusion",
+            "created": "2025-02-03T14:00:00.000Z",
+            "name": "File Inclusion Attackers",
+            "description": "Attackers exploit Local or Remote File Inclusion vulnerabilities to execute arbitrary code or disclose files.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "unauthorized-access",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--file-inclusion",
+            "created": "2025-02-03T14:01:00.000Z",
+            "name": "File Inclusion",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-252"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--file-inclusion",
+            "created": "2025-02-03T14:02:00.000Z",
+            "name": "File Inclusion Indicators",
+            "description": "Unexpected inclusion of local or remote files.",
+            "pattern": "[url:value MATCHES '.*\\.\\./.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--file-inclusion",
+            "created": "2025-02-03T14:03:00.000Z",
+            "name": "Mitigation for File Inclusion",
+            "description": "Validate file paths, use allowlists, disable remote file inclusion, restrict file permissions, and sanitize inputs."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--file-inclusion",
+            "created": "2025-02-03T14:04:00.000Z",
+            "name": "Improper File Path Validation",
+            "description": "Application loads files specified by untrusted user input."
+        }
+    ]
+}

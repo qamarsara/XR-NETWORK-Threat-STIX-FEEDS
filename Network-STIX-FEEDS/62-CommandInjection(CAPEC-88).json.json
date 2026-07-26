@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--command-injection",
+            "created": "2025-02-03T10:00:00.000Z",
+            "name": "Command Injection Attackers",
+            "description": "Attackers execute arbitrary operating system commands through vulnerable applications.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "unauthorized-access",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--command-injection",
+            "created": "2025-02-03T10:01:00.000Z",
+            "name": "Command Injection",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-88"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--command-injection",
+            "created": "2025-02-03T10:02:00.000Z",
+            "name": "Command Injection Indicators",
+            "description": "Unexpected shell execution and OS command invocation.",
+            "pattern": "[process:name = 'cmd.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--command-injection",
+            "created": "2025-02-03T10:03:00.000Z",
+            "name": "Mitigation for Command Injection",
+            "description": "Avoid shell execution, validate all inputs, use allowlists, execute commands with least privilege, and deploy a WAF."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--command-injection",
+            "created": "2025-02-03T10:04:00.000Z",
+            "name": "Unsanitized Command Input",
+            "description": "User input is directly passed to operating system commands."
+        }
+    ]
+}

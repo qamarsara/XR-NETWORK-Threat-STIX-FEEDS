@@ -1,0 +1,38 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--web-attacker",
+            "name": "Web Application Attacker",
+            "primary_motivation": "data-theft"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--sql-injection",
+            "name": "SQL Injection",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-66"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--sql-errors",
+            "pattern": "[network-traffic:extensions.http-request-ext.request_method='POST']"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--input-validation",
+            "name": "Improper Input Validation"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--sqli-defense",
+            "description": "Use parameterized queries, input validation, and web application firewalls."
+        }
+    ]
+}

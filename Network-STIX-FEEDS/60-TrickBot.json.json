@@ -1,0 +1,54 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--trickbot",
+            "created": "2025-02-02T14:00:00.000Z",
+            "name": "TrickBot Operators",
+            "description": "Cybercriminals using TrickBot to steal credentials, move laterally, and deploy ransomware.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "TrickBot"
+            ],
+            "confidence": 98
+        },
+        {
+            "type": "malware",
+            "id": "malware--trickbot",
+            "created": "2025-02-02T14:01:00.000Z",
+            "name": "TrickBot",
+            "is_family": true,
+            "malware_types": [
+                "banking-trojan",
+                "downloader"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--trickbot",
+            "created": "2025-02-02T14:02:00.000Z",
+            "name": "TrickBot Indicators",
+            "description": "Credential dumping, SMB scanning, and suspicious PowerShell execution.",
+            "pattern": "[process:name = 'powershell.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--trickbot",
+            "created": "2025-02-02T14:03:00.000Z",
+            "name": "Mitigation for TrickBot",
+            "description": "Restrict PowerShell, enable MFA, deploy EDR, monitor SMB traffic, apply security patches, and isolate infected systems."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--trickbot",
+            "created": "2025-02-02T14:04:00.000Z",
+            "name": "Weak Credential Security",
+            "description": "Compromised credentials facilitate lateral movement and malware deployment."
+        }
+    ]
+}

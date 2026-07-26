@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--dridex",
+            "created": "2025-02-01T20:00:00.000Z",
+            "name": "Dridex Operators",
+            "description": "Organized cybercriminals distributing Dridex banking malware.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Bugat"
+            ],
+            "confidence": 97
+        },
+        {
+            "type": "malware",
+            "id": "malware--dridex",
+            "created": "2025-02-01T20:01:00.000Z",
+            "name": "Dridex",
+            "is_family": true,
+            "malware_types": [
+                "banking-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--dridex",
+            "created": "2025-02-01T20:02:00.000Z",
+            "name": "Dridex Indicators",
+            "description": "Malicious macro execution and suspicious banking traffic.",
+            "pattern": "[process:name = 'excel.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--dridex",
+            "created": "2025-02-01T20:03:00.000Z",
+            "name": "Mitigation for Dridex",
+            "description": "Disable Office macros, deploy endpoint protection, apply email filtering, and restrict execution of unsigned scripts."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--dridex",
+            "created": "2025-02-01T20:04:00.000Z",
+            "name": "Macro-enabled Office Documents",
+            "description": "Execution of malicious VBA macros."
+        }
+    ]
+}

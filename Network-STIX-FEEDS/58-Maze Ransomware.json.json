@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--maze",
+            "created": "2025-02-02T12:00:00.000Z",
+            "name": "Maze Operators",
+            "description": "Cybercriminals conducting double-extortion ransomware attacks using Maze.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Maze Team"
+            ],
+            "confidence": 97
+        },
+        {
+            "type": "malware",
+            "id": "malware--maze",
+            "created": "2025-02-02T12:01:00.000Z",
+            "name": "Maze",
+            "is_family": true,
+            "malware_types": [
+                "ransomware"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--maze",
+            "created": "2025-02-02T12:02:00.000Z",
+            "name": "Maze Indicators",
+            "description": "Large-scale file encryption and data exfiltration.",
+            "pattern": "[network-traffic:dst_port = 443]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--maze",
+            "created": "2025-02-02T12:03:00.000Z",
+            "name": "Mitigation for Maze",
+            "description": "Monitor outbound traffic, implement DLP, maintain offline backups, deploy EDR, and patch known vulnerabilities."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--maze",
+            "created": "2025-02-02T12:04:00.000Z",
+            "name": "Unpatched Enterprise Systems",
+            "description": "Outdated systems provide initial access for attackers."
+        }
+    ]
+}

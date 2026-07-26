@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--ssrf",
+            "created": "2025-02-04T09:00:00.000Z",
+            "name": "SSRF Attackers",
+            "description": "Attackers exploit server-side request functionality to access internal systems and cloud metadata services.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "unauthorized-access",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--ssrf",
+            "created": "2025-02-04T09:01:00.000Z",
+            "name": "Server-Side Request Forgery",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-664"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--ssrf",
+            "created": "2025-02-04T09:02:00.000Z",
+            "name": "SSRF Indicators",
+            "description": "Unexpected outbound HTTP requests from application servers.",
+            "pattern": "[network-traffic:dst_ref.value MATCHES '169.254.169.254']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--ssrf",
+            "created": "2025-02-04T09:03:00.000Z",
+            "name": "Mitigation for SSRF",
+            "description": "Validate URLs, implement allowlists, block access to internal networks and cloud metadata services, and use network segmentation."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--ssrf",
+            "created": "2025-02-04T09:04:00.000Z",
+            "name": "Unvalidated URL Requests",
+            "description": "Application performs server-side requests using user-controlled URLs."
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--session-fixation",
+            "created": "2025-02-04T13:00:00.000Z",
+            "name": "Session Fixation Attackers",
+            "description": "Attackers force victims to use predetermined session identifiers.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "account-compromise",
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--session-fixation",
+            "created": "2025-02-04T13:01:00.000Z",
+            "name": "Session Fixation"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--session-fixation",
+            "created": "2025-02-04T13:02:00.000Z",
+            "name": "Session Fixation Indicators",
+            "description": "Identical session identifiers before and after authentication.",
+            "pattern": "[network-traffic:protocols[*] = 'http']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--session-fixation",
+            "created": "2025-02-04T13:03:00.000Z",
+            "name": "Mitigation for Session Fixation",
+            "description": "Regenerate session IDs after authentication, enforce secure cookies, invalidate old sessions, and enable HTTPS."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--session-fixation",
+            "created": "2025-02-04T13:04:00.000Z",
+            "name": "Improper Session Management",
+            "description": "Application fails to issue a new session identifier after login."
+        }
+    ]
+}

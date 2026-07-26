@@ -1,0 +1,60 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--redline",
+            "created": "2025-02-01T12:00:00.000Z",
+            "name": "RedLine Stealer Operators",
+            "description": "Cybercriminals distributing RedLine malware to steal credentials, browser data, cryptocurrency wallets, and system information.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "RedLine"
+            ],
+            "sophistication": "intermediate",
+            "confidence": 95
+        },
+        {
+            "type": "malware",
+            "id": "malware--redline",
+            "created": "2025-02-01T12:01:00.000Z",
+            "name": "RedLine Stealer",
+            "is_family": true,
+            "malware_types": [
+                "stealer"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--redline",
+            "created": "2025-02-01T12:02:00.000Z",
+            "name": "RedLine Activity",
+            "description": "Detection of credential theft and suspicious outbound C2 communication.",
+            "pattern": "[network-traffic:dst_port = 443]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--redline",
+            "created": "2025-02-01T12:03:00.000Z",
+            "name": "Mitigation for RedLine",
+            "description": "Deploy EDR, block malicious domains, enable MFA, restrict macro execution, and monitor credential dumping behavior."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--redline-phishing",
+            "created": "2025-02-01T12:04:00.000Z",
+            "name": "Phishing and Malicious Downloads",
+            "description": "Users executing malicious attachments or fake software installers.",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-98"
+                }
+            ]
+        }
+    ]
+}

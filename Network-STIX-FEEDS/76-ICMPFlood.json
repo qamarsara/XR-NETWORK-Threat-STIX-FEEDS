@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--icmp-flood",
+            "created": "2025-02-05T11:00:00.000Z",
+            "name": "ICMP Flood Attackers",
+            "description": "Attackers overwhelm systems using excessive ICMP Echo Requests (ping flood).",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--icmp-flood",
+            "created": "2025-02-05T11:01:00.000Z",
+            "name": "ICMP Flood"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--icmp-flood",
+            "created": "2025-02-05T11:02:00.000Z",
+            "name": "ICMP Flood Indicators",
+            "description": "Excessive ICMP Echo Request packets.",
+            "pattern": "[network-traffic:protocols[*] = 'icmp']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--icmp-flood",
+            "created": "2025-02-05T11:03:00.000Z",
+            "name": "Mitigation for ICMP Flood",
+            "description": "Limit ICMP traffic, configure firewall rules, deploy DDoS protection, and monitor abnormal ICMP traffic volumes."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--icmp-flood",
+            "created": "2025-02-05T11:04:00.000Z",
+            "name": "Excessive ICMP Exposure",
+            "description": "Network infrastructure permits unrestricted ICMP traffic."
+        }
+    ]
+}

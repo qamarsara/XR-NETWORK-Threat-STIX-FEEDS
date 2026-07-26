@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--conti",
+            "created": "2025-02-02T13:00:00.000Z",
+            "name": "Conti Operators",
+            "description": "Organized cybercriminal group deploying Conti ransomware against enterprises.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Conti Group"
+            ],
+            "confidence": 99
+        },
+        {
+            "type": "malware",
+            "id": "malware--conti",
+            "created": "2025-02-02T13:01:00.000Z",
+            "name": "Conti",
+            "is_family": true,
+            "malware_types": [
+                "ransomware"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--conti",
+            "created": "2025-02-02T13:02:00.000Z",
+            "name": "Conti Indicators",
+            "description": "Lateral movement using SMB and ransomware execution.",
+            "pattern": "[network-traffic:dst_port = 445]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--conti",
+            "created": "2025-02-02T13:03:00.000Z",
+            "name": "Mitigation for Conti",
+            "description": "Implement network segmentation, monitor lateral movement, enable MFA, maintain offline backups, and deploy endpoint protection."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--conti",
+            "created": "2025-02-02T13:04:00.000Z",
+            "name": "Compromised Administrative Accounts",
+            "description": "Stolen administrator credentials enable ransomware deployment."
+        }
+    ]
+}

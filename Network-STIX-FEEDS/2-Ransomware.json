@@ -1,0 +1,42 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--ransomware-group",
+            "name": "Ransomware Operators",
+            "description": "Cybercriminals deploying ransomware to encrypt enterprise data.",
+            "primary_motivation": "financial-gain"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--ransomware-execution",
+            "name": "Ransomware Deployment",
+            "description": "Malware execution resulting in file encryption.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-549"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--mass-file-encryption",
+            "name": "Rapid File Encryption",
+            "pattern": "[file:extensions MATCHES 'encrypted']"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--cve-2023-23397",
+            "name": "Microsoft Outlook Elevation Vulnerability",
+            "description": "Exploitation of CVE-2023-23397."
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--ransomware-mitigation",
+            "description": "Apply security patches, maintain offline backups, and deploy endpoint detection systems."
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--darkcomet",
+            "created": "2025-02-01T14:00:00.000Z",
+            "name": "DarkComet Operators",
+            "description": "Attackers using DarkComet RAT for surveillance and remote control.",
+            "threat_actor_types": [
+                "nation-state",
+                "crime-syndicate"
+            ],
+            "primary_motivation": "espionage",
+            "aliases": [
+                "DarkComet RAT"
+            ],
+            "confidence": 94
+        },
+        {
+            "type": "malware",
+            "id": "malware--darkcomet",
+            "created": "2025-02-01T14:01:00.000Z",
+            "name": "DarkComet RAT",
+            "is_family": true,
+            "malware_types": [
+                "remote-access-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--darkcomet",
+            "created": "2025-02-01T14:02:00.000Z",
+            "name": "DarkComet Indicators",
+            "description": "Registry persistence and webcam access attempts.",
+            "pattern": "[windows-registry-key:key = 'HKCU\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--darkcomet",
+            "created": "2025-02-01T14:03:00.000Z",
+            "name": "Mitigation for DarkComet",
+            "description": "Restrict administrative privileges, monitor persistence mechanisms, deploy EDR, and block unauthorized remote access."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--phishing-darkcomet",
+            "created": "2025-02-01T14:04:00.000Z",
+            "name": "Spear Phishing",
+            "description": "Malicious attachments delivering DarkComet RAT."
+        }
+    ]
+}

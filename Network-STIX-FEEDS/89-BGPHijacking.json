@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--bgp-hijacking",
+            "created": "2025-02-06T13:00:00.000Z",
+            "name": "BGP Hijacking Attackers",
+            "description": "Attackers announce fraudulent BGP routes to redirect or intercept Internet traffic.",
+            "threat_actor_types": [
+                "nation-state",
+                "hacker"
+            ],
+            "primary_motivation": "espionage",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--bgp-hijacking",
+            "created": "2025-02-06T13:01:00.000Z",
+            "name": "BGP Hijacking"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--bgp-hijacking",
+            "created": "2025-02-06T13:02:00.000Z",
+            "name": "BGP Hijacking Indicators",
+            "description": "Unexpected BGP route advertisements.",
+            "pattern": "[autonomous-system:number > 0]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--bgp-hijacking",
+            "created": "2025-02-06T13:03:00.000Z",
+            "name": "Mitigation for BGP Hijacking",
+            "description": "Implement RPKI, validate BGP routes, monitor routing changes, and deploy route filtering."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--bgp-hijacking",
+            "created": "2025-02-06T13:04:00.000Z",
+            "name": "Unvalidated BGP Announcements",
+            "description": "Routers accept unauthorized route advertisements."
+        }
+    ]
+}

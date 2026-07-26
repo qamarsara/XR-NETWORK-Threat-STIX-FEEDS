@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--path-traversal",
+            "created": "2025-02-03T15:00:00.000Z",
+            "name": "Path Traversal Attackers",
+            "description": "Attackers exploit directory traversal vulnerabilities to access unauthorized files and directories.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "data-theft",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--path-traversal",
+            "created": "2025-02-03T15:01:00.000Z",
+            "name": "Path Traversal",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-126"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--path-traversal",
+            "created": "2025-02-03T15:02:00.000Z",
+            "name": "Path Traversal Indicators",
+            "description": "Requests containing '../' sequences or encoded directory traversal payloads.",
+            "pattern": "[url:value MATCHES '.*\\.\\./.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--path-traversal",
+            "created": "2025-02-03T15:03:00.000Z",
+            "name": "Mitigation for Path Traversal",
+            "description": "Normalize file paths, validate filenames using allowlists, restrict file system permissions, and isolate sensitive directories."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--path-traversal",
+            "created": "2025-02-03T15:04:00.000Z",
+            "name": "Directory Traversal Vulnerability",
+            "description": "Improper validation of file path input enables unauthorized file access."
+        }
+    ]
+}

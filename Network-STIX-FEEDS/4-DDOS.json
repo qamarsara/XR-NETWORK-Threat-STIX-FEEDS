@@ -1,0 +1,37 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--botnet",
+            "name": "Botnet Operator"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--ddos",
+            "name": "Distributed Denial of Service",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-125"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--traffic-spike",
+            "pattern": "[network-traffic:src_port > 10000]"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--exposed-service",
+            "name": "Publicly Accessible Service"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--ddos-mitigation",
+            "description": "Apply rate limiting, traffic filtering, and cloud DDoS protection."
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--asyncrat",
+            "created": "2025-02-01T16:00:00.000Z",
+            "name": "AsyncRAT Operators",
+            "description": "Cybercriminals using AsyncRAT for remote administration, credential theft, and surveillance.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "AsyncRAT"
+            ],
+            "confidence": 96
+        },
+        {
+            "type": "malware",
+            "id": "malware--asyncrat",
+            "created": "2025-02-01T16:01:00.000Z",
+            "name": "AsyncRAT",
+            "is_family": true,
+            "malware_types": [
+                "remote-access-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--asyncrat",
+            "created": "2025-02-01T16:02:00.000Z",
+            "name": "AsyncRAT Indicators",
+            "description": "Encrypted TCP communication and persistence.",
+            "pattern": "[network-traffic:protocols[*] = 'tcp']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--asyncrat",
+            "created": "2025-02-01T16:03:00.000Z",
+            "name": "Mitigation for AsyncRAT",
+            "description": "Use endpoint protection, restrict script execution, monitor registry changes, and apply network segmentation."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--asyncrat",
+            "created": "2025-02-01T16:04:00.000Z",
+            "name": "Malicious Script Execution",
+            "description": "PowerShell and .NET scripts delivering AsyncRAT."
+        }
+    ]
+}

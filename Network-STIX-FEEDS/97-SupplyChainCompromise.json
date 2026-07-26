@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--upply-chain",
+            "created": "2025-02-08T16:00:00.000Z",
+            "name": "Supply Chain Compromise",
+            "description": "Attackers compromise trusted software vendors or third-party suppliers to distribute malicious code.",
+            "threat_actor_types": [
+                "advanced-persistent-threat",
+                "nation-state"
+            ],
+            "primary_motivation": "espionage",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--supply-chain",
+            "created": "2025-02-08T16:01:00.000Z",
+            "name": "Supply Chain Compromise"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--supply-chain",
+            "created": "2025-02-08T16:02:00.000Z",
+            "name": "Supply Chain Indicators",
+            "description": "Unexpected software updates or modified signed binaries.",
+            "pattern": "[file:hashes.'SHA-256' MATCHES '.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--supply-chain",
+            "created": "2025-02-08T16:03:00.000Z",
+            "name": "Mitigation for Supply Chain Compromise",
+            "description": "Verify software integrity, require code signing, assess third-party vendors, maintain SBOMs, and continuously monitor software updates."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--third-party-risk",
+            "created": "2025-02-08T16:04:00.000Z",
+            "name": "Third-Party Trust Relationships",
+            "description": "Compromised suppliers introduce malicious code into trusted environments."
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "type": "bundle",
+    "id": "bundle--latest-network-attacks-2026",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--api-token-theft",
+            "name": "API Token Theft and Replay",
+            "created": "2026-06-05T10:05:00.000Z",
+            "description": "Stealing API tokens from browsers, logs, or memory and reusing them for unauthorized access.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-207"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--token-reuse-anomaly",
+            "name": "Same Token Used From Multiple Locations",
+            "pattern": "[api:token_reuse = true AND authentication:geo_anomaly = true]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--token-protection",
+            "name": "Short-Lived Tokens and Device Binding",
+            "description": "Use OAuth short-lived tokens, rotate credentials, and bind tokens to device fingerprints."
+        }
+    ]
+}

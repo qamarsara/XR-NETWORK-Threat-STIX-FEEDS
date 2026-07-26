@@ -1,0 +1,28 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--insider-threat",
+            "name": "Malicious Insider"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--privilege-escalation",
+            "name": "Privilege Escalation",
+            "capec_id": "CAPEC-233"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--misconfigured-roles",
+            "name": "Misconfigured Access Control"
+        },
+        {
+            "type": "course-of-action",
+            "id": "coa--privilege-mitigation",
+            "name": "Role-based access control",
+            "description": "Enforce least privilege and access audits."
+        }
+    ]
+}

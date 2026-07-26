@@ -1,0 +1,80 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--ryuk-operators",
+            "created": "2025-04-04T10:00:00.000Z",
+            "name": "ryuk Operators",
+            "description": "Threat actors responsible for deploying WannaCry ransomware through SMB exploitation and worm propagation.",
+            "primary_motivation": "financial gain",
+            "aliases": [
+                "ryuk Group",
+                "ryuk Operators"
+            ],
+            "sophistication": "intermediate",
+            "confidence": 90
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--eternalblue-ransomware",
+            "created": "2025-04-04T10:05:00.000Z",
+            "name": "SMB Exploitation and Ransomware Propagation",
+            "description": "Attackers exploit SMB vulnerabilities using EternalBlue to propagate ransomware and encrypt files."
+        },
+        {
+            "type": "target",
+            "id": "target--windows-systems",
+            "created": "2025-04-04T10:06:00.000Z",
+            "assets": [
+                "Windows workstations",
+                "File servers",
+                "Shared network drives",
+                "Critical enterprise systems"
+            ]
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--cve-2017-0144",
+            "created": "2025-04-04T10:07:00.000Z",
+            "name": "CVE-2017-0144 (EternalBlue)",
+            "description": "A remote code execution vulnerability in Microsoft SMBv1 exploited by WannaCry for worm-like propagation."
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--wannacry-encryption",
+            "created": "2025-04-04T10:08:00.000Z",
+            "name": "WannaCry Encryption Activity",
+            "description": "Presence of encrypted files, SMB scanning behaviour, and ransom notes indicating WannaCry infection.",
+            "pattern": "[file:extensions = '.WNCRY' OR network-traffic:dst_port = 445]",
+            "valid_from": "2025-04-04T10:08:00.000Z"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--wannacry-mitigation",
+            "created": "2025-04-04T10:30:00.000Z",
+            "name": "Mitigation for WannaCry Ransomware",
+            "description": "Apply MS17-010 security patches, disable SMBv1, isolate infected hosts, block TCP port 445, maintain offline backups, deploy endpoint protection, and restore systems from verified backups."
+        },
+        {
+            "type": "impact-assessment",
+            "id": "impact-assessment--wannacry",
+            "impact": "File encryption, operational disruption, financial losses, service unavailability",
+            "description": "WannaCry can cause widespread encryption of enterprise systems, interrupt critical services, and lead to significant financial damage."
+        },
+        {
+            "type": "external-reference",
+            "id": "external-reference--wannacry-history",
+            "source_name": "Historical Context",
+            "description": "WannaCry caused a global ransomware outbreak in 2017 affecting healthcare, government, and enterprise sectors."
+        },
+        {
+            "type": "detection-method",
+            "id": "detection-method--wannacry",
+            "created": "2025-04-04T10:35:00.000Z",
+            "name": "Detection Mechanism for WannaCry",
+            "description": "Monitor SMB scanning activity, abnormal file encryption, creation of ransom notes, and mass modifications of files with .WNCRY extensions."
+        }
+    ]
+}

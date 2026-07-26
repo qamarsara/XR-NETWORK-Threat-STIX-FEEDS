@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--rat-campaign",
+            "created": "2025-02-08T18:00:00.000Z",
+            "name": "Remote Access Trojan Campaign",
+            "description": "Attackers deploy Remote Access Trojans to maintain remote control over compromised systems and conduct espionage or data theft.",
+            "threat_actor_types": [
+                "crime-syndicate",
+                "advanced-persistent-threat"
+            ],
+            "primary_motivation": "espionage",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--rat-campaign",
+            "created": "2025-02-08T18:01:00.000Z",
+            "name": "Remote Access Trojan Campaign"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--rat-campaign",
+            "created": "2025-02-08T18:02:00.000Z",
+            "name": "RAT Campaign Indicators",
+            "description": "Persistent outbound C2 connections, suspicious processes, and remote administration activity.",
+            "pattern": "[process:name = 'svchost.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--rat-campaign",
+            "created": "2025-02-08T18:03:00.000Z",
+            "name": "Mitigation for RAT Campaign",
+            "description": "Deploy EDR, block known C2 infrastructure, implement application allowlisting, monitor outbound connections, isolate infected hosts, and regularly update endpoint security."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--endpoint-compromise",
+            "created": "2025-02-08T18:04:00.000Z",
+            "name": "Endpoint Security Weakness",
+            "description": "Endpoints lack sufficient protection against malware installation and remote control."
+        }
+    ]
+}

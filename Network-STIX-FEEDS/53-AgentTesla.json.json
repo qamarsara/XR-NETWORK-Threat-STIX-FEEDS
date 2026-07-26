@@ -1,0 +1,54 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--agenttesla",
+            "created": "2025-02-01T22:00:00.000Z",
+            "name": "Agent Tesla Operators",
+            "description": "Attackers using Agent Tesla to steal credentials, keystrokes, and clipboard data.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "credential-theft",
+            "aliases": [
+                "Agent Tesla"
+            ],
+            "confidence": 96
+        },
+        {
+            "type": "malware",
+            "id": "malware--agenttesla",
+            "created": "2025-02-01T22:01:00.000Z",
+            "name": "Agent Tesla",
+            "is_family": true,
+            "malware_types": [
+                "spyware",
+                "keylogger"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--agenttesla",
+            "created": "2025-02-01T22:02:00.000Z",
+            "name": "Agent Tesla Indicators",
+            "description": "Keylogging behavior and outbound SMTP communication.",
+            "pattern": "[network-traffic:dst_port = 587]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--agenttesla",
+            "created": "2025-02-01T22:03:00.000Z",
+            "name": "Mitigation for Agent Tesla",
+            "description": "Deploy EDR, enable email filtering, monitor SMTP traffic, restrict macro execution, and enforce MFA."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--agenttesla",
+            "created": "2025-02-01T22:04:00.000Z",
+            "name": "Malicious Email Attachments",
+            "description": "Phishing emails carrying Agent Tesla payloads."
+        }
+    ]
+}

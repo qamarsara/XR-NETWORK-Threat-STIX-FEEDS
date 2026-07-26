@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--persistence",
+            "created": "2025-02-08T13:00:00.000Z",
+            "name": "Persistence Mechanism",
+            "description": "Attackers establish long-term access by modifying startup processes, services, scheduled tasks, or registry keys.",
+            "threat_actor_types": [
+                "advanced-persistent-threat"
+            ],
+            "primary_motivation": "persistence",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--persistence",
+            "created": "2025-02-08T13:01:00.000Z",
+            "name": "Persistence Mechanism"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--persistence",
+            "created": "2025-02-08T13:02:00.000Z",
+            "name": "Persistence Indicators",
+            "description": "Unauthorized scheduled tasks, registry modifications, or startup services.",
+            "pattern": "[windows-registry-key:key MATCHES '.*Run.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--persistence",
+            "created": "2025-02-08T13:03:00.000Z",
+            "name": "Mitigation for Persistence",
+            "description": "Monitor startup locations, enforce application control, deploy EDR, and regularly audit persistence mechanisms."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--startup-modification",
+            "created": "2025-02-08T13:04:00.000Z",
+            "name": "Unprotected Startup Configuration",
+            "description": "Attackers can modify startup entries to maintain access."
+        }
+    ]
+}

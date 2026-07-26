@@ -1,0 +1,56 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--blind-sqli",
+            "created": "2025-02-03T09:00:00.000Z",
+            "name": "Blind SQL Injection Attackers",
+            "description": "Attackers exploit SQL injection vulnerabilities by inferring database responses without directly viewing query results.",
+            "threat_actor_types": [
+                "crime-syndicate",
+                "hacker"
+            ],
+            "primary_motivation": "data-theft",
+            "aliases": [
+                "Blind SQLi"
+            ],
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--blind-sqli",
+            "created": "2025-02-03T09:01:00.000Z",
+            "name": "Blind SQL Injection",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-7"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--blind-sqli",
+            "created": "2025-02-03T09:02:00.000Z",
+            "name": "Blind SQL Injection Indicators",
+            "description": "Repeated boolean or time-delay SQL queries.",
+            "pattern": "[url:value MATCHES '.*(sleep|waitfor delay).*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--blind-sqli",
+            "created": "2025-02-03T09:03:00.000Z",
+            "name": "Mitigation for Blind SQL Injection",
+            "description": "Use parameterized queries, prepared statements, input validation, least-privilege database accounts, and deploy a WAF."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--blind-sqli",
+            "created": "2025-02-03T09:04:00.000Z",
+            "name": "Improper Input Validation",
+            "description": "Application fails to sanitize SQL inputs before executing database queries."
+        }
+    ]
+}

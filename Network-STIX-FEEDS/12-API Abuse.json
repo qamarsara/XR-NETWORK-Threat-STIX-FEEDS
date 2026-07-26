@@ -1,0 +1,28 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--api-abuse-group",
+            "name": "API Exploitation Actors"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--api-abuse",
+            "name": "API Abuse",
+            "capec_id": "CAPEC-272"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--weak-authentication",
+            "name": "Weak API Authentication"
+        },
+        {
+            "type": "course-of-action",
+            "id": "coa--api-mitigation",
+            "name": "API security hardening",
+            "description": "Use API keys, OAuth, and rate limiting."
+        }
+    ]
+}

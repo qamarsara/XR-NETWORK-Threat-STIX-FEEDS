@@ -1,0 +1,54 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--lockbit",
+            "created": "2025-02-02T09:00:00.000Z",
+            "name": "LockBit Operators",
+            "description": "Cybercriminal group operating LockBit ransomware-as-a-service (RaaS) to encrypt systems and extort victims.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "LockBit"
+            ],
+            "sophistication": "advanced",
+            "confidence": 99
+        },
+        {
+            "type": "malware",
+            "id": "malware--lockbit",
+            "created": "2025-02-02T09:01:00.000Z",
+            "name": "LockBit",
+            "is_family": true,
+            "malware_types": [
+                "ransomware"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--lockbit",
+            "created": "2025-02-02T09:02:00.000Z",
+            "name": "LockBit Indicators",
+            "description": "Mass file encryption and deletion of shadow copies.",
+            "pattern": "[process:name = 'vssadmin.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--lockbit",
+            "created": "2025-02-02T09:03:00.000Z",
+            "name": "Mitigation for LockBit",
+            "description": "Maintain offline backups, patch vulnerable systems, deploy EDR, enforce MFA, segment networks, and monitor lateral movement."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--lockbit",
+            "created": "2025-02-02T09:04:00.000Z",
+            "name": "Exposed Remote Services",
+            "description": "Compromised VPNs and RDP services enable LockBit deployment."
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--brute-force",
+            "created": "2025-02-07T14:00:00.000Z",
+            "name": "Brute Force Attackers",
+            "description": "Attackers repeatedly guess passwords until successful.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "unauthorized-access",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--brute-force",
+            "created": "2025-02-07T14:01:00.000Z",
+            "name": "Brute Force"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--brute-force",
+            "created": "2025-02-07T14:02:00.000Z",
+            "name": "Brute Force Indicators",
+            "description": "Large number of failed authentication attempts.",
+            "pattern": "[user-account:account_login MATCHES '.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--brute-force",
+            "created": "2025-02-07T14:03:00.000Z",
+            "name": "Mitigation for Brute Force",
+            "description": "Implement account lockout, CAPTCHA, MFA, rate limiting, and strong password policies."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--brute-force",
+            "created": "2025-02-07T14:04:00.000Z",
+            "name": "Weak Authentication Controls",
+            "description": "Authentication mechanisms permit unlimited login attempts."
+        }
+    ]
+}

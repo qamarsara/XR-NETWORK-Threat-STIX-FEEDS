@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--arp-spoofing",
+            "created": "2025-02-05T13:00:00.000Z",
+            "name": "ARP Spoofing Attackers",
+            "description": "Attackers forge ARP messages to intercept or modify network traffic.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "man-in-the-middle",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--arp-spoofing",
+            "created": "2025-02-05T13:01:00.000Z",
+            "name": "ARP Spoofing"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--arp-spoofing",
+            "created": "2025-02-05T13:02:00.000Z",
+            "name": "ARP Spoofing Indicators",
+            "description": "Duplicate IP-to-MAC address mappings detected.",
+            "pattern": "[network-traffic:protocols[*] = 'arp']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--arp-spoofing",
+            "created": "2025-02-05T13:03:00.000Z",
+            "name": "Mitigation for ARP Spoofing",
+            "description": "Enable Dynamic ARP Inspection (DAI), use static ARP entries where appropriate, deploy network segmentation, and monitor ARP tables."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--arp-spoofing",
+            "created": "2025-02-05T13:04:00.000Z",
+            "name": "Unprotected ARP Protocol",
+            "description": "ARP lacks authentication, allowing forged address mappings."
+        }
+    ]
+}

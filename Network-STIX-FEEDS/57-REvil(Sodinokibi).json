@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--revil",
+            "created": "2025-02-02T11:00:00.000Z",
+            "name": "REvil Operators",
+            "description": "Cybercriminals operating the REvil ransomware-as-a-service platform.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Sodinokibi"
+            ],
+            "confidence": 99
+        },
+        {
+            "type": "malware",
+            "id": "malware--revil",
+            "created": "2025-02-02T11:01:00.000Z",
+            "name": "REvil",
+            "is_family": true,
+            "malware_types": [
+                "ransomware"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--revil",
+            "created": "2025-02-02T11:02:00.000Z",
+            "name": "REvil Indicators",
+            "description": "Encrypted files with ransom notes and outbound C2 traffic.",
+            "pattern": "[file:extensions = 'locked']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--revil",
+            "created": "2025-02-02T11:03:00.000Z",
+            "name": "Mitigation for REvil",
+            "description": "Patch internet-facing systems, deploy EDR, maintain offline backups, restrict RDP access, and monitor privilege escalation."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--revil",
+            "created": "2025-02-02T11:04:00.000Z",
+            "name": "Remote Desktop Exposure",
+            "description": "Weakly protected RDP services facilitate ransomware deployment."
+        }
+    ]
+}

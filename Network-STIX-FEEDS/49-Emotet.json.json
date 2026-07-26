@@ -1,0 +1,60 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--emotet",
+            "created": "2025-02-01T18:00:00.000Z",
+            "name": "Emotet Operators",
+            "description": "Cybercriminals distributing Emotet through phishing emails to establish initial access and deliver additional malware.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Emotet"
+            ],
+            "sophistication": "advanced",
+            "confidence": 98
+        },
+        {
+            "type": "malware",
+            "id": "malware--emotet",
+            "created": "2025-02-01T18:01:00.000Z",
+            "name": "Emotet",
+            "is_family": true,
+            "malware_types": [
+                "trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--emotet",
+            "created": "2025-02-01T18:02:00.000Z",
+            "name": "Emotet Indicators",
+            "description": "Suspicious Office macro execution and outbound C2 communication.",
+            "pattern": "[process:name = 'winword.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--emotet",
+            "created": "2025-02-01T18:03:00.000Z",
+            "name": "Mitigation for Emotet",
+            "description": "Disable Office macros, deploy EDR, enable email filtering, apply MFA, and monitor abnormal PowerShell activity."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--emotet-phishing",
+            "created": "2025-02-01T18:04:00.000Z",
+            "name": "Phishing Email Execution",
+            "description": "Users execute malicious Office documents delivered through phishing.",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-98"
+                }
+            ]
+        }
+    ]
+}

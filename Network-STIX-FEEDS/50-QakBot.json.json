@@ -1,0 +1,54 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--qakbot",
+            "created": "2025-02-01T19:00:00.000Z",
+            "name": "QakBot Operators",
+            "description": "Cybercriminals using QakBot to steal banking credentials and deploy ransomware.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "QBot",
+                "Pinkslipbot"
+            ],
+            "confidence": 97
+        },
+        {
+            "type": "malware",
+            "id": "malware--qakbot",
+            "created": "2025-02-01T19:01:00.000Z",
+            "name": "QakBot",
+            "is_family": true,
+            "malware_types": [
+                "banking-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--qakbot",
+            "created": "2025-02-01T19:02:00.000Z",
+            "name": "QakBot Indicators",
+            "description": "Abnormal SMB traffic and credential harvesting.",
+            "pattern": "[network-traffic:dst_port = 445]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--qakbot",
+            "created": "2025-02-01T19:03:00.000Z",
+            "name": "Mitigation for QakBot",
+            "description": "Segment internal networks, enable MFA, block malicious attachments, monitor SMB traffic, and deploy EDR."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--qakbot",
+            "created": "2025-02-01T19:04:00.000Z",
+            "name": "Malicious Email Attachments",
+            "description": "Office documents with embedded scripts used to infect victims."
+        }
+    ]
+}

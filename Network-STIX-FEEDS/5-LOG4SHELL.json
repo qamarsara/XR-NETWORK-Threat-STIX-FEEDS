@@ -1,0 +1,64 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--opportunistic-rce-operators",
+            "created": "2025-05-21T09:00:00.000Z",
+            "name": "Remote Code Execution Operators",
+            "description": "Threat actors scanning internet-facing applications for vulnerable Apache Log4j instances to achieve remote code execution and deploy malware or establish persistence.",
+            "roles": [
+                "attacker",
+                "malware-operator"
+            ],
+            "primary_motivation": "financial-gain"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--log4shell-exploitation",
+            "created": "2025-05-21T09:01:00.000Z",
+            "name": "Log4Shell Exploitation",
+            "description": "Attackers exploit the JNDI lookup functionality in vulnerable Apache Log4j versions to trigger remote code execution through crafted log messages.",
+            "kill_chain_phases": [
+                {
+                    "kill_chain_name": "cyber-kill-chain",
+                    "phase_name": "exploitation"
+                }
+            ],
+            "external_references": [
+                {
+                    "source_name": "CVE",
+                    "external_id": "CVE-2021-44228"
+                },
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-242"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--jndi-lookup-pattern",
+            "created": "2025-05-21T09:02:00.000Z",
+            "name": "Suspicious JNDI Lookup Requests",
+            "description": "Detection of malicious JNDI lookup strings commonly associated with Log4Shell exploitation attempts.",
+            "pattern": "[network-traffic:extensions.http-request-ext.request_header MATCHES '.*\\$\\{jndi:.*\\}.*']",
+            "valid_from": "2025-05-21T09:02:00.000Z"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--cve-2021-44228",
+            "created": "2025-05-21T09:03:00.000Z",
+            "name": "Apache Log4j Remote Code Execution",
+            "description": "Apache Log4j versions prior to 2.17.0 allow remote attackers to execute arbitrary code through crafted JNDI lookup requests. CVE-2021-44228."
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--log4shell-mitigation",
+            "created": "2025-05-21T09:04:00.000Z",
+            "name": "Log4Shell Mitigation Strategy",
+            "description": "Upgrade Apache Log4j to a patched version, disable JNDI lookup functionality where possible, deploy web application firewall rules to detect exploitation attempts, continuously monitor logs for suspicious JNDI patterns, restrict outbound connections from vulnerable servers, and conduct vulnerability scanning to identify affected systems."
+        }
+    ]
+}

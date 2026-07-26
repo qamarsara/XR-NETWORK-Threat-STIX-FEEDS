@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--dhcp-starvation",
+            "created": "2025-02-06T09:00:00.000Z",
+            "name": "DHCP Starvation Attackers",
+            "description": "Attackers exhaust the DHCP address pool by sending numerous fake DHCP requests.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 96
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--dhcp-starvation",
+            "created": "2025-02-06T09:01:00.000Z",
+            "name": "DHCP Starvation"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--dhcp-starvation",
+            "created": "2025-02-06T09:02:00.000Z",
+            "name": "DHCP Starvation Indicators",
+            "description": "Large number of DHCP DISCOVER requests from different MAC addresses.",
+            "pattern": "[network-traffic:dst_port = 67]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--dhcp-starvation",
+            "created": "2025-02-06T09:03:00.000Z",
+            "name": "Mitigation for DHCP Starvation",
+            "description": "Enable DHCP Snooping, implement port security, limit MAC addresses per port, and monitor DHCP requests."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--dhcp-starvation",
+            "created": "2025-02-06T09:04:00.000Z",
+            "name": "Unprotected DHCP Service",
+            "description": "DHCP server does not restrict excessive lease requests."
+        }
+    ]
+}

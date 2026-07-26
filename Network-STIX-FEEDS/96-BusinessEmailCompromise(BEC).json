@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--bec",
+            "created": "2025-02-08T17:00:00.000Z",
+            "name": "Business Email Compromise",
+            "description": "Attackers impersonate executives or trusted partners to manipulate financial transactions.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "confidence": 99
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--bec",
+            "created": "2025-02-08T17:01:00.000Z",
+            "name": "Business Email Compromise"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--bec",
+            "created": "2025-02-08T17:02:00.000Z",
+            "name": "BEC Indicators",
+            "description": "Spoofed executive emails requesting urgent financial transfers.",
+            "pattern": "[email-message:subject MATCHES '.*Urgent Payment.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--bec",
+            "created": "2025-02-08T17:03:00.000Z",
+            "name": "Mitigation for Business Email Compromise",
+            "description": "Deploy SPF, DKIM, DMARC, require financial approval workflows, verify payment requests through secondary channels, and provide employee awareness training."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--email-spoofing",
+            "created": "2025-02-08T17:04:00.000Z",
+            "name": "Email Trust Exploitation",
+            "description": "Organizations rely on email communications without sufficient verification."
+        }
+    ]
+}

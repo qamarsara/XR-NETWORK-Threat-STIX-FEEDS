@@ -1,0 +1,47 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--pass-the-hash",
+            "created": "2025-02-07T17:00:00.000Z",
+            "name": "Pass-the-Hash Attackers",
+            "description": "Attackers authenticate using stolen NTLM password hashes instead of plaintext passwords.",
+            "threat_actor_types": [
+                "crime-syndicate",
+                "hacker"
+            ],
+            "primary_motivation": "lateral-movement",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--pass-the-hash",
+            "created": "2025-02-07T17:01:00.000Z",
+            "name": "Pass-the-Hash"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--pass-the-hash",
+            "created": "2025-02-07T17:02:00.000Z",
+            "name": "Pass-the-Hash Indicators",
+            "description": "NTLM authentication from unusual hosts.",
+            "pattern": "[process:name = 'lsass.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--pass-the-hash",
+            "created": "2025-02-07T17:03:00.000Z",
+            "name": "Mitigation for Pass-the-Hash",
+            "description": "Enable Credential Guard, restrict administrative privileges, disable NTLM where possible, use Kerberos, and monitor credential usage."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--pass-the-hash",
+            "created": "2025-02-07T17:04:00.000Z",
+            "name": "Credential Hash Exposure",
+            "description": "Password hashes stored in memory can be stolen and reused."
+        }
+    ]
+}

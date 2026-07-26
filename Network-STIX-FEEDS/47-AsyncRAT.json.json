@@ -1,0 +1,50 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--remcos",
+            "created": "2025-02-01T15:00:00.000Z",
+            "name": "Remcos Operators",
+            "description": "Threat actors using Remcos RAT for surveillance, credential theft, and persistence.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "confidence": 95
+        },
+        {
+            "type": "malware",
+            "id": "malware--remcos",
+            "created": "2025-02-01T15:01:00.000Z",
+            "name": "Remcos RAT",
+            "is_family": true,
+            "malware_types": [
+                "remote-access-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--remcos",
+            "created": "2025-02-01T15:02:00.000Z",
+            "name": "Remcos Activity",
+            "description": "Persistence via scheduled tasks and registry keys.",
+            "pattern": "[process:name = 'remcos.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--remcos",
+            "created": "2025-02-01T15:03:00.000Z",
+            "name": "Mitigation for Remcos RAT",
+            "description": "Enable application whitelisting, monitor persistence, restrict PowerShell, and deploy endpoint detection."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--email-remcos",
+            "created": "2025-02-01T15:04:00.000Z",
+            "name": "Email Attachment Execution",
+            "description": "Execution of malicious email attachments."
+        }
+    ]
+}

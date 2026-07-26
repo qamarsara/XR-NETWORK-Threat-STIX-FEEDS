@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--route-poisoning",
+            "created": "2025-02-06T14:00:00.000Z",
+            "name": "Route Poisoning Attackers",
+            "description": "Attackers inject false routing information to disrupt or redirect network traffic.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--route-poisoning",
+            "created": "2025-02-06T14:01:00.000Z",
+            "name": "Route Poisoning"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--route-poisoning",
+            "created": "2025-02-06T14:02:00.000Z",
+            "name": "Route Poisoning Indicators",
+            "description": "Unexpected routing updates and unstable routing tables.",
+            "pattern": "[network-traffic:protocols[*] = 'rip']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--route-poisoning",
+            "created": "2025-02-06T14:03:00.000Z",
+            "name": "Mitigation for Route Poisoning",
+            "description": "Authenticate routing protocols, validate routing updates, deploy secure routing protocols, and monitor routing anomalies."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--route-poisoning",
+            "created": "2025-02-06T14:04:00.000Z",
+            "name": "Unauthenticated Routing Updates",
+            "description": "Routing protocols accept forged routing information."
+        }
+    ]
+}

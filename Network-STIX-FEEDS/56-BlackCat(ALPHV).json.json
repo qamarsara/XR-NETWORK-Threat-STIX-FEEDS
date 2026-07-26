@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--blackcat",
+            "created": "2025-02-02T10:00:00.000Z",
+            "name": "BlackCat Operators",
+            "description": "Threat actors operating the BlackCat (ALPHV) ransomware-as-a-service platform.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "ALPHV"
+            ],
+            "confidence": 98
+        },
+        {
+            "type": "malware",
+            "id": "malware--blackcat",
+            "created": "2025-02-02T10:01:00.000Z",
+            "name": "BlackCat",
+            "is_family": true,
+            "malware_types": [
+                "ransomware"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--blackcat",
+            "created": "2025-02-02T10:02:00.000Z",
+            "name": "BlackCat Indicators",
+            "description": "Rapid encryption and suspicious SMB activity.",
+            "pattern": "[network-traffic:dst_port = 445]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--blackcat",
+            "created": "2025-02-02T10:03:00.000Z",
+            "name": "Mitigation for BlackCat",
+            "description": "Enable MFA, restrict administrative privileges, maintain offline backups, deploy EDR, and monitor ransomware behaviors."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--blackcat",
+            "created": "2025-02-02T10:04:00.000Z",
+            "name": "Compromised VPN Credentials",
+            "description": "Stolen VPN accounts allow unauthorized access."
+        }
+    ]
+}

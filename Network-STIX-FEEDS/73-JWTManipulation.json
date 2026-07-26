@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--jwt-manipulation",
+            "created": "2025-02-04T15:00:00.000Z",
+            "name": "JWT Manipulation Attackers",
+            "description": "Attackers tamper with JSON Web Tokens to gain unauthorized access or escalate privileges.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "privilege-escalation",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--jwt-manipulation",
+            "created": "2025-02-04T15:01:00.000Z",
+            "name": "JWT Manipulation"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--jwt-manipulation",
+            "created": "2025-02-04T15:02:00.000Z",
+            "name": "JWT Manipulation Indicators",
+            "description": "Modified JWT claims or invalid token signatures.",
+            "pattern": "[artifact:mime_type = 'application/jwt']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--jwt-manipulation",
+            "created": "2025-02-04T15:03:00.000Z",
+            "name": "Mitigation for JWT Manipulation",
+            "description": "Use strong signing algorithms, validate token signatures, verify issuer and audience claims, rotate signing keys, and avoid accepting unsigned tokens."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--jwt-manipulation",
+            "created": "2025-02-04T15:04:00.000Z",
+            "name": "Improper JWT Validation",
+            "description": "Application fails to properly verify JWT signatures or claims."
+        }
+    ]
+}

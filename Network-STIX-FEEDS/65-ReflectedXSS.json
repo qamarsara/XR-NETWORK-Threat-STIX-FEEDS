@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--reflected-xss",
+            "created": "2025-02-03T13:00:00.000Z",
+            "name": "Reflected XSS Attackers",
+            "description": "Attackers craft malicious URLs that reflect injected scripts back to victims.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "credential-theft",
+            "confidence": 97
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--reflected-xss",
+            "created": "2025-02-03T13:01:00.000Z",
+            "name": "Reflected Cross-Site Scripting",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-63"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--reflected-xss",
+            "created": "2025-02-03T13:02:00.000Z",
+            "name": "Reflected XSS Indicators",
+            "description": "JavaScript embedded in URL parameters.",
+            "pattern": "[url:value MATCHES '.*<script>.*']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--reflected-xss",
+            "created": "2025-02-03T13:03:00.000Z",
+            "name": "Mitigation for Reflected XSS",
+            "description": "Validate all URL parameters, perform output encoding, deploy CSP, and sanitize request data."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--reflected-xss",
+            "created": "2025-02-03T13:04:00.000Z",
+            "name": "Unsanitized Request Parameters",
+            "description": "User-controlled request data is reflected into web pages."
+        }
+    ]
+}

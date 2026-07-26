@@ -1,0 +1,32 @@
+{
+    "type": "bundle",
+    "id": "bundle--latest-network-attacks-2026",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--lotl-network-abuse",
+            "name": "Living-off-the-Land Network Abuse",
+            "created": "2026-06-05T10:04:00.000Z",
+            "description": "Attackers use legitimate system tools like PowerShell, curl, and WMI for network communication and data exfiltration.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-551"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--powershell-exfiltration",
+            "name": "Suspicious PowerShell Network Call",
+            "pattern": "[process:name = 'powershell.exe' AND network-traffic:external_connection = true]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--lotl-detection",
+            "name": "Application Whitelisting and EDR Monitoring",
+            "description": "Restrict script execution, monitor LOLBIN usage, and apply behavioral detection."
+        }
+    ]
+}

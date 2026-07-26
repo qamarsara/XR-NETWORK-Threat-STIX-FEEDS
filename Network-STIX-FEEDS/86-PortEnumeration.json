@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--port-enumeration",
+            "created": "2025-02-06T16:00:00.000Z",
+            "name": "Port Enumeration Attackers",
+            "description": "Attackers identify open ports and services to discover exploitable systems.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "reconnaissance",
+            "confidence": 95
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--port-enumeration",
+            "created": "2025-02-06T16:01:00.000Z",
+            "name": "Port Enumeration"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--port-enumeration",
+            "created": "2025-02-06T16:02:00.000Z",
+            "name": "Port Enumeration Indicators",
+            "description": "Rapid sequential connection attempts to multiple ports on a target.",
+            "pattern": "[network-traffic:dst_port > 0]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--port-enumeration",
+            "created": "2025-02-06T16:03:00.000Z",
+            "name": "Mitigation for Port Enumeration",
+            "description": "Restrict unnecessary open ports, deploy IDS/IPS, configure firewall rules, implement rate limiting, and monitor scanning activities."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--port-enumeration",
+            "created": "2025-02-06T16:04:00.000Z",
+            "name": "Exposed Network Ports",
+            "description": "Open and unnecessary ports expose additional attack vectors."
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--zeus",
+            "created": "2025-02-01T21:00:00.000Z",
+            "name": "Zeus Operators",
+            "description": "Cybercriminals using Zeus banking trojan to steal financial credentials.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "Zbot"
+            ],
+            "confidence": 98
+        },
+        {
+            "type": "malware",
+            "id": "malware--zeus",
+            "created": "2025-02-01T21:01:00.000Z",
+            "name": "Zeus",
+            "is_family": true,
+            "malware_types": [
+                "banking-trojan"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--zeus",
+            "created": "2025-02-01T21:02:00.000Z",
+            "name": "Zeus Indicators",
+            "description": "Credential interception and suspicious HTTP POST requests.",
+            "pattern": "[network-traffic:protocols[*] = 'http']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--zeus",
+            "created": "2025-02-01T21:03:00.000Z",
+            "name": "Mitigation for Zeus",
+            "description": "Enable MFA, monitor banking sessions, deploy EDR, update antivirus signatures, and block malicious domains."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--zeus",
+            "created": "2025-02-01T21:04:00.000Z",
+            "name": "Phishing and Drive-by Downloads",
+            "description": "Malicious websites and phishing emails distributing Zeus."
+        }
+    ]
+}

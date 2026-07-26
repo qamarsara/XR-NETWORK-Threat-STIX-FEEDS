@@ -1,0 +1,60 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--formbook",
+            "created": "2025-02-01T23:00:00.000Z",
+            "name": "FormBook Operators",
+            "description": "Cybercriminals distributing FormBook to steal credentials and capture keystrokes.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "financial-gain",
+            "aliases": [
+                "XLoader"
+            ],
+            "confidence": 96
+        },
+        {
+            "type": "malware",
+            "id": "malware--formbook",
+            "created": "2025-02-01T23:01:00.000Z",
+            "name": "FormBook",
+            "is_family": true,
+            "malware_types": [
+                "infostealer",
+                "keylogger"
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--formbook",
+            "created": "2025-02-01T23:02:00.000Z",
+            "name": "FormBook Indicators",
+            "description": "Credential theft and suspicious HTTP POST requests.",
+            "pattern": "[process:name = 'formbook.exe']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--formbook",
+            "created": "2025-02-01T23:03:00.000Z",
+            "name": "Mitigation for FormBook",
+            "description": "Use endpoint protection, disable Office macros, monitor credential access, apply email filtering, and block malicious domains."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--formbook",
+            "created": "2025-02-01T23:04:00.000Z",
+            "name": "Phishing Document Execution",
+            "description": "Malicious Office documents used to deliver FormBook malware.",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-98"
+                }
+            ]
+        }
+    ]
+}

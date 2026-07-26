@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--mfa-fatigue",
+            "created": "2025-02-07T15:00:00.000Z",
+            "name": "MFA Fatigue Attackers",
+            "description": "Attackers repeatedly send MFA push requests until the victim approves one.",
+            "threat_actor_types": [
+                "crime-syndicate"
+            ],
+            "primary_motivation": "account-compromise",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--mfa-fatigue",
+            "created": "2025-02-07T15:01:00.000Z",
+            "name": "MFA Fatigue"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--mfa-fatigue",
+            "created": "2025-02-07T15:02:00.000Z",
+            "name": "MFA Fatigue Indicators",
+            "description": "Multiple repeated MFA push notifications.",
+            "pattern": "[user-account:account_type = 'user']"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--mfa-fatigue",
+            "created": "2025-02-07T15:03:00.000Z",
+            "name": "Mitigation for MFA Fatigue",
+            "description": "Use number matching, limit push requests, enable risk-based authentication, and educate users to deny unexpected prompts."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--mfa-fatigue",
+            "created": "2025-02-07T15:04:00.000Z",
+            "name": "Push-Based MFA Abuse",
+            "description": "Repeated MFA requests can pressure users into approving unauthorized access."
+        }
+    ]
+}

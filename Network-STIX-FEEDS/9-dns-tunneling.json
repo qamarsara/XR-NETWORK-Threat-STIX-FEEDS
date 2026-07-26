@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--dns-abuse-group",
+            "created": "2025-06-01T15:00:00.000Z",
+            "name": "Covert Communication Operators",
+            "description": "Attackers using DNS channels for command and control.",
+            "roles": [
+                "apt"
+            ],
+            "primary_motivation": "espionage"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--dns-tunneling",
+            "created": "2025-06-01T15:01:00.000Z",
+            "name": "DNS Tunneling",
+            "description": "Use of DNS queries for covert communication.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-559"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--long-dns-queries",
+            "created": "2025-06-01T15:02:00.000Z",
+            "name": "Abnormally Long DNS Requests",
+            "description": "DNS requests containing encoded payloads.",
+            "pattern": "[domain-name:value LENGTH > threshold]"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--dns-monitoring",
+            "created": "2025-06-01T15:03:00.000Z",
+            "name": "Insufficient DNS Monitoring",
+            "description": "Lack of visibility into DNS traffic."
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--dns-security",
+            "created": "2025-06-01T15:04:00.000Z",
+            "name": "Mitigate DNS Tunneling",
+            "description": "Monitor DNS traffic, block suspicious domains, inspect query lengths, and restrict outbound DNS usage."
+        }
+    ]
+}

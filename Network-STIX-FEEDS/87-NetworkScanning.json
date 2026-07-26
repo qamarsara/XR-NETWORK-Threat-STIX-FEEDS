@@ -1,0 +1,46 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--network-scanning",
+            "created": "2025-02-06T15:00:00.000Z",
+            "name": "Network Scanning Attackers",
+            "description": "Attackers scan hosts and services to identify potential attack targets.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "reconnaissance",
+            "confidence": 95
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--network-scanning",
+            "created": "2025-02-06T15:01:00.000Z",
+            "name": "Network Scanning"
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--network-scanning",
+            "created": "2025-02-06T15:02:00.000Z",
+            "name": "Network Scanning Indicators",
+            "description": "Sequential connection attempts across multiple IP addresses.",
+            "pattern": "[network-traffic:dst_port > 0]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--network-scanning",
+            "created": "2025-02-06T15:03:00.000Z",
+            "name": "Mitigation for Network Scanning",
+            "description": "Deploy IDS/IPS, enable firewall logging, restrict unnecessary services, implement rate limiting, and monitor reconnaissance activities."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--network-scanning",
+            "created": "2025-02-06T15:04:00.000Z",
+            "name": "Exposed Network Services",
+            "description": "Unnecessary network services increase the attack surface."
+        }
+    ]
+}

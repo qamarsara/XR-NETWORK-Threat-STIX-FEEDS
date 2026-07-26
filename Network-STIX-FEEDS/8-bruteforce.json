@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--credential-attackers",
+            "created": "2025-06-01T14:00:00.000Z",
+            "name": "Credential Attackers",
+            "description": "Attackers attempting repeated password guesses.",
+            "roles": [
+                "criminal"
+            ],
+            "primary_motivation": "account-compromise"
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--bruteforce",
+            "created": "2025-06-01T14:01:00.000Z",
+            "name": "Password Brute Force",
+            "description": "Repeated login attempts to discover valid credentials.",
+            "external_references": [
+                {
+                    "source_name": "capec",
+                    "external_id": "CAPEC-49"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--failed-logins",
+            "created": "2025-06-01T14:02:00.000Z",
+            "name": "Repeated Login Failures",
+            "description": "Large number of failed login attempts.",
+            "pattern": "[user-account:account_login > threshold]"
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--weak-passwords",
+            "created": "2025-06-01T14:03:00.000Z",
+            "name": "Weak Authentication Controls",
+            "description": "Weak passwords and lack of rate limiting."
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--strong-auth",
+            "created": "2025-06-01T14:04:00.000Z",
+            "name": "Prevent Brute Force",
+            "description": "Implement MFA, account lockout policies, strong password requirements, and login rate limiting."
+        }
+    ]
+}

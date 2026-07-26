@@ -1,0 +1,52 @@
+{
+    "type": "bundle",
+    "spec_version": "2.1",
+    "objects": [
+        {
+            "type": "threat-actor",
+            "id": "threat-actor--dns-amplification",
+            "created": "2025-02-05T12:00:00.000Z",
+            "name": "DNS Amplification Attackers",
+            "description": "Attackers abuse open DNS resolvers to amplify denial-of-service attacks.",
+            "threat_actor_types": [
+                "hacker"
+            ],
+            "primary_motivation": "disruption",
+            "confidence": 98
+        },
+        {
+            "type": "attack-pattern",
+            "id": "attack-pattern--dns-amplification",
+            "created": "2025-02-05T12:01:00.000Z",
+            "name": "DNS Amplification",
+            "external_references": [
+                {
+                    "source_name": "CAPEC",
+                    "external_id": "CAPEC-490"
+                }
+            ]
+        },
+        {
+            "type": "indicator",
+            "id": "indicator--dns-amplification",
+            "created": "2025-02-05T12:02:00.000Z",
+            "name": "DNS Amplification Indicators",
+            "description": "Large DNS responses with spoofed source addresses.",
+            "pattern": "[network-traffic:dst_port = 53]"
+        },
+        {
+            "type": "course-of-action",
+            "id": "course-of-action--dns-amplification",
+            "created": "2025-02-05T12:03:00.000Z",
+            "name": "Mitigation for DNS Amplification",
+            "description": "Disable open recursive DNS resolvers, implement response rate limiting, deploy DDoS protection, and apply ingress/egress filtering."
+        },
+        {
+            "type": "vulnerability",
+            "id": "vulnerability--dns-amplification",
+            "created": "2025-02-05T12:04:00.000Z",
+            "name": "Open Recursive DNS Resolver",
+            "description": "Public DNS resolvers respond to recursive queries from any source."
+        }
+    ]
+}
