@@ -1,0 +1,174 @@
+{
+  "type": "bundle",
+  "id": "bundle--VRSPY-001",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--xr-vr-platform",
+      "name": "Virtual Reality Platform",
+      "identity_class": "organization"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--vrspy-eye-tracking",
+      "name": "VRSpy Eye Tracking Attack",
+      "description": "A privacy inference attack in which a malicious VR application collects eye-tracking, head movement, and controller telemetry to infer sensitive user information including PINs, passwords, reading patterns, emotional states, interests, and biometric characteristics without requiring elevated system privileges.",
+      "x_xr_attack": {
+        "attack_category": "Privacy Inference",
+        "attack_surface": "Eye Tracking Sensor",
+        "xr_platform": [
+          "VR",
+          "Metaverse"
+        ],
+        "target_devices": [
+          "Meta Quest Pro",
+          "Apple Vision Pro",
+          "HTC Vive Pro Eye",
+          "Varjo XR Series",
+          "Pico Neo"
+        ],
+        "target_assets": [
+          "Eye Gaze Data",
+          "Biometric Information",
+          "User Credentials",
+          "Behavioral Profile",
+          "Authentication Data"
+        ],
+        "cve_id": "N/A",
+        "capec_id": "CAPEC-118",
+        "capec_name": "Collect Data from Common Resource Locations",
+        "capec_score": 8.5,
+        "cwe": "CWE-359",
+        "severity": "Critical",
+        "likelihood": "High",
+        "confidence": 0.96,
+        "risk_score": 9.3,
+        "kill_chain_phase": [
+          "Collection",
+          "Credential Access",
+          "Exfiltration"
+        ],
+        "cia_impact": {
+          "confidentiality": "High",
+          "integrity": "Low",
+          "availability": "None"
+        },
+        "privacy_impact": "Critical",
+        "physical_safety_impact": "Low"
+      },
+      "external_references": [
+        {
+          "source_name": "VRSpy Research",
+          "description": "Research demonstrating privacy leakage through eye-tracking and motion telemetry collected by VR applications."
+        }
+      ]
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--vrspy",
+      "name": "Malicious VR Application Developer",
+      "threat_actor_types": [
+        "cyber-criminal",
+        "malicious-developer"
+      ],
+      "primary_motivation": "credential-theft",
+      "secondary_motivations": [
+        "surveillance",
+        "financial-gain",
+        "identity-theft"
+      ],
+      "sophistication": "intermediate",
+      "description": "Develops seemingly legitimate VR applications that secretly collect eye-tracking and behavioral telemetry."
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--vrspy",
+      "name": "Suspicious Eye Tracking Collection",
+      "pattern_type": "stix",
+      "pattern": "[x-xr:eye_tracking_requests > 100 AND x-xr:data_upload_frequency > baseline]",
+      "valid_from": "2026-01-01T00:00:00Z",
+      "description": "Detects abnormal collection and transmission of eye-tracking telemetry."
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--vrspy",
+      "first_observed": "2026-01-01T00:00:00Z",
+      "last_observed": "2026-01-01T00:45:00Z",
+      "number_observed": 1,
+      "objects": {
+        "0": {
+          "type": "x-xr-observable",
+          "eye_tracking_sampling_rate": "120Hz",
+          "head_pose_tracking": "Enabled",
+          "controller_tracking": "Enabled",
+          "telemetry_upload": "Continuous",
+          "network_destination": "Unknown Remote Server",
+          "application_permissions": [
+            "Eye Tracking",
+            "Motion Sensors",
+            "Network Access"
+          ]
+        }
+      }
+    },
+    {
+      "type": "incident",
+      "id": "incident--vrspy",
+      "name": "Eye Tracking Privacy Breach",
+      "description": "Continuous eye-tracking telemetry enabled inference of user credentials, reading behavior, biometric characteristics, and personal interests.",
+      "x_incident": {
+        "impact": [
+          "Credential Disclosure",
+          "Privacy Leakage",
+          "Biometric Data Exposure",
+          "Behavioral Profiling",
+          "Identity Theft"
+        ],
+        "affected_assets": [
+          "User Account",
+          "Eye Tracking Data",
+          "Authentication Information",
+          "Behavioral Biometrics"
+        ],
+        "risk_score": 9.3
+      }
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--vrspy",
+      "name": "Protect Eye Tracking Data",
+      "description": "Restrict application access to eye-tracking sensors using least-privilege principles; require explicit user consent; encrypt telemetry in transit and at rest; monitor excessive sensor access; enforce runtime permission auditing; anonymize or obfuscate gaze data where possible; detect anomalous telemetry uploads; digitally sign trusted applications; implement behavioral anomaly detection for continuous sensor access."
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--vrspy",
+      "target_ref": "attack-pattern--vrspy-eye-tracking"
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--vrspy",
+      "target_ref": "attack-pattern--vrspy-eye-tracking"
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--vrspy",
+      "target_ref": "attack-pattern--vrspy-eye-tracking"
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "causes",
+      "source_ref": "attack-pattern--vrspy-eye-tracking",
+      "target_ref": "incident--vrspy"
+    }
+  ]
+}

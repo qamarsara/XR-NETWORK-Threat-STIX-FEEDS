@@ -1,0 +1,120 @@
+{
+  "type": "bundle",
+  "id": "bundle--HJA-001",
+  "spec_version": "2.1",
+  "objects": [
+    {
+      "type": "identity",
+      "spec_version": "2.1",
+      "id": "identity--xr-platform",
+      "name": "Virtual Reality Collaboration Platform",
+      "identity_class": "organization"
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--human-joystick",
+      "name": "Human Joystick Attack",
+      "description": "An attacker subtly manipulates a victim's virtual environment by continuously adjusting visual cues, causing unconscious physical movement toward attacker-controlled locations or hazardous real-world areas without the victim noticing.",
+      "x_xr_attack": {
+        "attack_surface": "Virtual Environment",
+        "xr_platform": "VR",
+        "target_device": [
+          "Meta Quest",
+          "HTC Vive",
+          "Valve Index"
+        ],
+        "cve_id": "N/A",
+        "capec_id": "CAPEC-441",
+        "capec_name": "Malicious Logic Manipulation",
+        "capec_score": 7.8,
+        "cwe": "CWE-345",
+        "severity": "High",
+        "likelihood": "Medium",
+        "confidence": 0.91,
+        "kill_chain_phase": [
+          "Initial Access",
+          "Execution",
+          "Impact"
+        ]
+      },
+      "external_references": [
+        {
+          "source_name": "XR Security Research",
+          "description": "Human Joystick attack demonstrated against room-scale VR users."
+        }
+      ]
+    },
+    {
+      "type": "threat-actor",
+      "spec_version": "2.1",
+      "id": "threat-actor--human-joystick",
+      "name": "Malicious Multiplayer User",
+      "threat_actor_types": [
+        "insider",
+        "cyber-criminal"
+      ],
+      "primary_motivation": "sabotage",
+      "description": "Manipulates victim movement within immersive virtual environments."
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--human-joystick",
+      "name": "Abnormal Environmental Manipulation",
+      "pattern_type": "stix",
+      "pattern": "[x-xr:scene_rotation_changes > 15 AND x-xr:user_position_drift > threshold]",
+      "valid_from": "2026-01-01T00:00:00Z"
+    },
+    {
+      "type": "observed-data",
+      "spec_version": "2.1",
+      "id": "observed-data--human-joystick",
+      "first_observed": "2026-01-01T00:00:00Z",
+      "last_observed": "2026-01-01T00:30:00Z",
+      "number_observed": 1,
+      "objects": {
+        "0": {
+          "type": "x-xr-observable",
+          "user_drift": "2.4 meters",
+          "head_rotation_offset": "18 degrees",
+          "scene_alignment": "Modified",
+          "guardian_events": 3
+        }
+      }
+    },
+    {
+      "type": "incident",
+      "id": "incident--human-joystick",
+      "name": "Physical User Manipulation",
+      "description": "Victim unknowingly walked toward unsafe physical locations while remaining immersed.",
+      "x_incident": {
+        "impact": [
+          "Physical Injury",
+          "Loss of Orientation",
+          "User Safety Risk"
+        ],
+        "risk_score": 8.9
+      }
+    },
+    {
+      "type": "course-of-action",
+      "spec_version": "2.1",
+      "id": "course-of-action--human-joystick",
+      "name": "Prevent Human Joystick Attack",
+      "description": "Implement guardian boundary verification, continuous spatial validation, visual integrity monitoring, scene consistency checks, anomaly detection on environmental modifications, authenticated world updates, and user movement deviation alerts."
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "uses",
+      "source_ref": "threat-actor--human-joystick",
+      "target_ref": "attack-pattern--human-joystick"
+    },
+    {
+      "type": "relationship",
+      "relationship_type": "mitigates",
+      "source_ref": "course-of-action--human-joystick",
+      "target_ref": "attack-pattern--human-joystick"
+    }
+  ]
+}
